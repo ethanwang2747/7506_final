@@ -41,6 +41,10 @@ The headline is a measurement correction, not a new module.
 | LoRA changes both towers | 96 text tensors, 108 vision tensors; cross-task subspace cosine 0.19 vs random 0.05 | `lora_profile.py` |
 | L15 carries a causal direction | alpha=1 restores +0.51 corrupted margin; random -0.09, sign-flipped -0.47; cosine with position axis 0.06 | `stage3_steering.py` |
 | Pairwise training learns comparison but breaks calibration | QP pair preference 1.000, natural AUC 0.527; CE on the same data is the mirror image (0.502 / 0.768) | `sft_qp_pairwise.py` |
+| No single objective gets both | combo 1.000/0.524; margin reg 1.000/0.496; natural+QP 1.000/0.540 | `sft_qp_pairwise.py` |
+| Blank-margin calibration helps base only | direction 0.570 -> 0.589 (base), 0.498 -> 0.513 (full) | `calibrate_qp.py` |
+| Confirm set replicates the QP drop | base 0.550 [0.506, 0.594] -> full 0.463 [0.419, 0.506] | `run_confirm.sh` |
+| Qwen is stronger but also fails QP | natural AUC 0.826, QP 0.496, blank 0.667 | `qwen_qp_blank.py` |
 | Input cues do not fix it | boxes 0.610 vs 0.615; dual crop 0.660 vs random-box 0.633 | `input_cue.py` |
 
 Position-controlled main table: `results/stage3/main_table.md`.
@@ -60,6 +64,10 @@ export SMOLVLM_MODEL=$PWD/models/SmolVLM2-2.2B-Instruct HF_HUB_OFFLINE=1
 .venv/bin/python experiments/blank_qp.py --tag blank_base
 .venv/bin/python experiments/crop_reencode.py
 .venv/bin/python experiments/input_cue.py --tag base
+.venv/bin/python experiments/calibrate_qp.py
+.venv/bin/python experiments/sft_qp_pairwise.py --mode pairwise --blank-reg 1 --max-steps 2000 --out results/sft/adapter_qp_pair
+.venv/bin/python experiments/qwen_qp_blank.py --model models/Qwen2-VL-2B-Instruct
+bash experiments/run_confirm.sh
 ```
 
 ## Repository layout
