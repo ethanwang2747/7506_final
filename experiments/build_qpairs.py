@@ -1,13 +1,15 @@
 """Same-image question pairs: identical image and boxes, opposite relation word.
 
-For each image in the test pairs we ask both the group question and its
+For each image in the pair file we ask both the group question and its
 opposite (left <-> right). Labels are opposite by construction, while the
 target's absolute position is identical. A position-only rule is therefore at
 chance by construction.
 
-Output: data/derived/spatial_qpairs_test.jsonl
+Usage:
+    python experiments/build_qpairs.py --pairs data/derived/spatial_pairs_test.jsonl \
+        --out data/derived/spatial_qpairs_test.jsonl
 """
-import json, sys
+import argparse, json, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from experiments.common import ROOT
@@ -18,12 +20,18 @@ GROUPS = ["chair|to the left of|table", "man|to the left of|person",
 OPP = {"to the left of": "to the right of", "to the right of": "to the left of",
        "above": "below", "below": "above"}
 
-rows = [json.loads(l) for l in open(ROOT / "data/derived/spatial_pairs_test.jsonl")]
+ap = argparse.ArgumentParser()
+ap.add_argument("--pairs", default="data/derived/spatial_pairs_test.jsonl")
+ap.add_argument("--max-per-group", type=int, default=40)
+ap.add_argument("--out", default="data/derived/spatial_qpairs_test.jsonl")
+args = ap.parse_args()
+
+rows = [json.loads(l) for l in open(ROOT / args.pairs)]
 rows = [r for r in rows if r["group"] in GROUPS]
 counts, sel = {}, []
 for r in rows:
     n = counts.get(r["group"], 0)
-    if n >= 40:
+    if n >= args.max_per_group:
         continue
     counts[r["group"]] = n + 1
     sel.append(r)
@@ -39,7 +47,7 @@ for r in sel:
             out.append({"pair_id": f"{r['pair_id']}:{role}:{tag}",
                         "group": r["group"], "image_id": iid,
                         "question": q, "label": lab})
-with open(ROOT / "data/derived/spatial_qpairs_test.jsonl", "w") as f:
+with open(ROOT / args.out, "w") as f:
     for r in out:
         f.write(json.dumps(r) + "\n")
 print(f"{len(sel)} records, {len(out)} examples")

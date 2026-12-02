@@ -57,6 +57,7 @@ def main():
     rng = np.random.default_rng(0)
     bs = [np.mean(rng.choice(vals, len(vals))) for _ in range(2000)]
     out = {"adapter": args.adapter, "n_pairs": len(vals),
+           "margins": [float(v) for v in m], "meta": rows,
            "pair_pref": float(np.mean(vals)),
            "pair_pref_ci": [float(np.percentile(bs, 2.5)), float(np.percentile(bs, 97.5))],
            "per_group": {g: {"pref": float(np.mean(v)), "n": len(v)}
