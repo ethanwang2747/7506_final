@@ -224,7 +224,9 @@ repeated the probes, knockout and mediation analyses.
   text-to-target attention gives preference 0.567 against a random-token control
   of 0.617.
 - Causal mediation weakens: patching all heads at layer 15 gives median R 0.336
-  (base 0.499); layer 17 gives 0.197 (base 0.212).
+  (base 0.499); layer 17 gives 0.197 (base 0.212). Steering at layer 15 still
+  works but is weaker: alpha=1 restores +0.383 corrupted margin (base +0.510),
+  against -0.128 for a random direction.
 
 The improvement is therefore representational and readout-side, not a stronger
 attention route or a single mediating layer.

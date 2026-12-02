@@ -107,6 +107,7 @@ confirm 集（图像级隔离）复现同样的方向：base 0.619 → full 0.73
 
 - full 的 target/参照 knockout **仍然不比随机 knockout 更伤**（all:target 0.567 vs random 0.617）。SFT 没有把答案更多地路由到 text→object attention 上。
 - CMA 的 L15 中介从 0.499 **降到** 0.336。SFT 后 RC 对比更分散，不再集中在一个层。
+- full 的 L15 steering 仍有效，但更弱：α=1 恢复 +0.383（base +0.510），随机方向 −0.128。方向还在，但中介强度下降，和 CMA 的 0.499→0.336 一致。
 - 所以 SFT 的提升主要在**表征可读性与后层几何**，不在 attention 路由或单层中介。这也解释了为什么“找关系 head / 放大 attention”一直不奏效。
 
 ### 4.6 前后：更干净的场景理解测试（新补）

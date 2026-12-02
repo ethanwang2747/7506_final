@@ -28,7 +28,7 @@ from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from experiments.common import (ROOT, load_images, load_model, load_processor,
-                                yes_no_ids)
+                                text_layers, yes_no_ids)
 from experiments.e0_validate import prepare
 
 LAYER = 15
@@ -56,7 +56,7 @@ def select(rows, max_per_group):
 
 
 def oproj(model):
-    return model.model.text_model.layers[LAYER].self_attn.o_proj
+    return text_layers(model)[LAYER].self_attn.o_proj
 
 
 def capture(model, proc, items, yes, no):
@@ -153,6 +153,7 @@ def main():
     ap.add_argument("--alphas", default="0,1,2,4")
     ap.add_argument("--directions", default="d,random,orthogonal,neg")
     ap.add_argument("--layer", type=int, default=15)
+    ap.add_argument("--adapter", default=None)
     ap.add_argument("--out", default=None)
     args = ap.parse_args()
 
@@ -168,11 +169,15 @@ def main():
     sg = json.load(open(ROOT / "data/raw/gqa/val_sceneGraphs.json"))
     proc = load_processor(splitting=False)
     model = load_model(attn="sdpa")
+    if args.adapter:
+        from peft import PeftModel
+        model = PeftModel.from_pretrained(model, str(ROOT / args.adapter))
     yes, no = yes_no_ids(proc)
 
     d, scale, p = estimate_direction(model, proc, dev, images, sg, yes, no)
     torch.save({"d": d, "scale": scale, "p": p, "layer": LAYER},
-               ROOT / f"results/stage3/direction_L{LAYER}.pt")
+               ROOT / (f"results/stage3/direction_L{LAYER}"
+                       + ("_full.pt" if args.adapter else ".pt")))
     rng = np.random.default_rng(0)
     rand = torch.tensor(rng.normal(size=d.shape), dtype=torch.float32)
     rand = rand / rand.norm()
