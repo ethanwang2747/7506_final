@@ -17,7 +17,7 @@ import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from experiments.common import ROOT
 
-TAGS = ["base", "full", "qp_combo"]
+TAGS = ["base", "full", "qp_both"]
 
 
 def boot(vals, n_boot=2000, seed=0):

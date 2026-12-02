@@ -25,16 +25,16 @@ echo "=== full ==="
   --image-dir "$IMG" --scene-graphs "$SG" --adapter results/sft/adapter_full \
   --tag confirm_full --out results/diagnostics/reference_counterfactual_confirm_full.json
 
-echo "=== combo ==="
+echo "=== qp_both ==="
 .venv/bin/python -u experiments/eval_relation.py --pairs "$PAIRS" --image-dir "$IMG" \
-  --adapter results/sft/adapter_qp_combo --tag confirm_qp_combo \
-  --out results/sft/eval_relation_confirm_qp_combo.json
+  --adapter results/sft/adapter_qp_both --tag confirm_qp_both \
+  --out results/sft/eval_relation_confirm_qp_both.json
 .venv/bin/python -u experiments/eval_qpairs.py --pairs "$QP" --image-dir "$IMG" \
-  --adapter results/sft/adapter_qp_combo --tag confirm_qp_combo \
-  --out results/sft/eval_qpairs_confirm_qp_combo.json
+  --adapter results/sft/adapter_qp_both --tag confirm_qp_both \
+  --out results/sft/eval_qpairs_confirm_qp_both.json
 .venv/bin/python -u experiments/reference_counterfactual.py --pairs "$PAIRS" \
-  --image-dir "$IMG" --scene-graphs "$SG" --adapter results/sft/adapter_qp_combo \
-  --tag confirm_qp_combo --out results/diagnostics/reference_counterfactual_confirm_qp_combo.json
+  --image-dir "$IMG" --scene-graphs "$SG" --adapter results/sft/adapter_qp_both \
+  --tag confirm_qp_both --out results/diagnostics/reference_counterfactual_confirm_qp_both.json
 
 echo "=== table ==="
 .venv/bin/python experiments/confirm_table.py
