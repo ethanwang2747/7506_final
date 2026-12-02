@@ -382,7 +382,15 @@ clean = 原图，corrupted = 参照物移到另一侧；把 clean 的 o_proj 输
 - **CE 正好相反**：yes/no 校准保住了（QP acc 0.690、自然 AUC 0.768），但同图排序仍是随机（0.502）。
 - 这是一个干净的**双分离**：`比较` 与 `绝对 yes/no 决策` 可以由不同目标分别优化，原来的 SFT 只优化了后者。
 
-自然结论：**只用 pairwise 不够，只用 CE 也不够；需要把两者加起来**（pairwise + CE + 空白正则）。combo adapter 正在训练，结果待补。
+**combo（pairwise + 0.5·CE + 空白正则）的结果**：QP 排序仍是 1.000，但 QP acc 0.511、自然 AUC 0.524、RC gap −0.083。CE 项**没有**把 margin 拉回来（平均差仍为 14.0）。
+
+原因很清楚：CE 对“正确类”没有上界——如果标签是 yes，分数越高损失越小。它只约束符号，不约束幅度，所以无法对抗 pairwise 的 margin 增长。要校准，必须显式加 **margin 正则**：
+
+$$
+\mathcal{L} = \mathcal{L}_{\text{pair}} + \beta (m_{\text{true}}^2 + m_{\text{opp}}^2) + \lambda_{\text{blank}} \mathcal{L}_{\text{blank}}
+$$
+
+`qp_cal`（β=0.05）正在训练，用来验证“有界 margin + 比较”能否同时成立。
 
 ---
 
