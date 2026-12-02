@@ -74,10 +74,11 @@ def geometry(rows, sg):
     return geo
 
 
-def fit_predict(Xtr, ytr, Xte, alpha=10.0):
+def fit_predict(Xtr, ytr, Xte, alpha=1000.0):
+    mu, sd = Xtr.mean(0), Xtr.std(0) + 1e-6
     m = Ridge(alpha=alpha)
-    m.fit(Xtr, ytr)
-    return m.predict(Xte), m.coef_
+    m.fit((Xtr - mu) / sd, ytr)
+    return m.predict((Xte - mu) / sd), m.coef_
 
 
 def cv_scores(X, y, groups, kind, n_splits=5):
@@ -166,11 +167,13 @@ def main():
     comp_scores = np.zeros(len(X))
     resid_scores = {"left_of": np.zeros(len(X)), "same_half": np.zeros(len(X))}
     for tr, te in gkf.split(X, y["left_of"], groups):
-        _, w_t = fit_predict(X[tr], y["target_cx"][tr], X[tr])
-        _, w_r = fit_predict(X[tr], y["ref_cx"][tr], X[tr])
-        comp_scores[te] = X[te] @ (w_t - w_r)
+        pred_t, _ = fit_predict(X[tr], y["target_cx"][tr], X[te])
+        pred_r, _ = fit_predict(X[tr], y["ref_cx"][tr], X[te])
+        comp_scores[te] = pred_r - pred_t
         coords = np.stack([y["target_cx"], y["ref_cx"]], axis=1)
-        Rtr, Rte = residualize(X[tr], X[te], coords[tr], coords[te])
+        mu, sd = X[tr].mean(0), X[tr].std(0) + 1e-6
+        Rtr, Rte = residualize((X[tr] - mu) / sd, (X[te] - mu) / sd,
+                               coords[tr], coords[te])
         for name in ("left_of", "same_half"):
             pred, _ = fit_predict(Rtr, y[name][tr], Rte)
             resid_scores[name][te] = pred
@@ -188,7 +191,9 @@ def main():
     rd = np.zeros(len(X))
     for tr, te in gkf.split(X, y["delta"], groups):
         coords = np.stack([y["target_cx"], y["ref_cx"]], axis=1)
-        Rtr, Rte = residualize(X[tr], X[te], coords[tr], coords[te])
+        mu, sd = X[tr].mean(0), X[tr].std(0) + 1e-6
+        Rtr, Rte = residualize((X[tr] - mu) / sd, (X[te] - mu) / sd,
+                               coords[tr], coords[te])
         pred, _ = fit_predict(Rtr, y["delta"][tr], Rte)
         rd[te] = pred
     out["identification"]["residual_delta_r2"] = float(r2_score(y["delta"], rd))
