@@ -29,6 +29,8 @@ EVALS = {
     "relation_only": "results/sft/eval_relation_relation_only.json",
     "full": "results/sft/eval_relation_full.json",
     "full_s1": "results/sft/eval_relation_full_s1.json",
+    "qp_pair": "results/sft/eval_relation_qp_pair.json",
+    "qp_ce": "results/sft/eval_relation_qp_ce.json",
 }
 
 

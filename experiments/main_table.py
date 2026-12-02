@@ -31,6 +31,12 @@ ADAPTERS = {
     "full": {"qp": "results/sft/eval_qpairs_full.json",
              "rc": "results/diagnostics/reference_counterfactual_full.json",
              "rel": "results/sft/eval_relation_full.json"},
+    "qp_pair": {"qp": "results/sft/eval_qpairs_qp_pair.json",
+                "rc": "results/diagnostics/reference_counterfactual_qp_pair.json",
+                "rel": "results/sft/eval_relation_qp_pair.json"},
+    "qp_ce": {"qp": "results/sft/eval_qpairs_qp_ce.json",
+              "rc": "results/diagnostics/reference_counterfactual_qp_ce.json",
+              "rel": "results/sft/eval_relation_qp_ce.json"},
 }
 
 
@@ -82,6 +88,9 @@ def rc_prefs(path):
 def main():
     out = {}
     for tag, paths in ADAPTERS.items():
+        if not all((ROOT / v).exists() for v in paths.values()):
+            print(f"skip {tag}: missing eval")
+            continue
         rec = {}
         rec["qp_pref"], rec["qp_ci"] = qp_pair_pref(paths["qp"])
         (rec["rc_h"], rec["rc_h_ci"], rec["rc_v"], rec["rc_v_ci"],

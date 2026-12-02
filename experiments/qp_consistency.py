@@ -29,12 +29,16 @@ FILES = {
     "side_only": "results/sft/eval_qpairs_sideonly_only.json",
     "relation_only": "results/sft/eval_qpairs_relation_only.json",
     "full": "results/sft/eval_qpairs_full.json",
+    "qp_pair": "results/sft/eval_qpairs_qp_pair.json",
+    "qp_ce": "results/sft/eval_qpairs_qp_ce.json",
 }
 
 
 def main():
     out = {}
     for tag, path in FILES.items():
+        if not (ROOT / path).exists():
+            continue
         d = json.load(open(ROOT / path))
         by = {}
         for m, mg in zip(d["meta"], d["margins"]):
