@@ -8,8 +8,8 @@ DASE7506 Advanced Machine Learning Methods final project, The University of Hong
 
 This project studies how `HuggingFaceTB/SmolVLM2-2.2B-Instruct` turns visual evidence into yes/no decisions about object relations. The pipeline builds canonical GQA-derived source/target pairs, measures clean behavior and input dependence, and applies stage-wise regional mean replacement and activation patching at five stages of the vision-to-language path. Supporting experiments cover semantic relations, image splitting, question-context binding, coverage, and a same-image flip counterfactual.
 
-- Progress and plan: [`docs/plan_v2.md`](docs/plan_v2.md) (current stage-3 plan), [`docs/progress_and_plan.md`](docs/progress_and_plan.md) (earlier status)
-- Report draft: [`report/report_v6_draft.md`](report/report_v6_draft.md) (English, with Stage 3 addendum), [`report/findings_cn_v2.md`](report/findings_cn_v2.md) (Chinese, current numbers)
+- Progress and plan: [`docs/plan_v2.md`](docs/plan_v2.md)
+- Report: [`report/report_v8_draft.md`](report/report_v8_draft.md) (English), [`report/findings_cn_v3.md`](report/findings_cn_v3.md) (Chinese, corrected)
 - Combined result tables: [`results/summary.md`](results/summary.md)
 - Experiment dashboard: [`results/dashboard.md`](results/dashboard.md)
 - Readout-gap experiments: [`results/readout_summary.md`](results/readout_summary.md) and report section [`report/readout_gap_section.md`](report/readout_gap_section.md) (training-free flip-consistency readout: test AUC 0.600 → 0.690; strict test 0.633 → 0.813)
@@ -29,27 +29,27 @@ This project studies how `HuggingFaceTB/SmolVLM2-2.2B-Instruct` turns visual evi
 
 ## Current findings (2026-12-02)
 
-The headline is a measurement correction, not a new module.
+**Important:** an earlier QP evaluation assumed the original question always has
+label 1. For target-role pairs the label is 0, so all QP pair-preference numbers
+before 2026-12-02 were wrong. The corrected numbers are below; see
+`report/findings_cn_v3.md` and `report/report_v8_draft.md`.
 
 | Claim | Evidence | Script |
 |---|---|---|
-| Benchmark score is explained by the target's absolute side | single-box rule AUC 0.871 / acc 0.804 > full adapter 0.799 / 0.721 | `experiments/single_box_rule.py` |
+| Benchmark admits a strong absolute-position shortcut | single-box rule AUC 0.871 / acc 0.804 > full adapter 0.799 / 0.721; same-half 0.721 vs 0.701 | `single_box_rule.py` |
 | The old "visual 0.95 side code" was token-index leakage | probe 0.949 real -> 0.994 gray -> 0.519 cropped | `probe_arbiter.py`, `crop_reencode.py` |
-| SFT raises natural AUC but not relation behaviour | AUC 0.600 -> 0.799; QP preference 0.615 -> 0.492; consistency 0.237 -> 0.660, direction 0.498 | `main_table.py`, `qp_consistency.py` |
-| SFT moves the model toward the single-box rule | Spearman 0.125 -> 0.486 | `shortcut_alignment.py` |
-| Text prior is "right", vision prior is "left" | blank QP 0.333 (left groups 0, right groups 1); side report 960/960 "left" | `blank_qp.py` |
-| LoRA changes both towers | 96 text tensors, 108 vision tensors; cross-task subspace cosine 0.19 vs random 0.05 | `lora_profile.py` |
-| L15 carries a causal direction | alpha=1 restores +0.51 corrupted margin; random -0.09, sign-flipped -0.47; cosine with position axis 0.06 | `stage3_steering.py` |
-| Pairwise training learns comparison but breaks calibration | QP pair preference 1.000, natural AUC 0.527; CE on the same data is the mirror image (0.502 / 0.768) | `sft_qp_pairwise.py` |
-| No single objective gets both | combo 1.000/0.524; margin reg 1.000/0.496; natural+QP 1.000/0.540 | `sft_qp_pairwise.py` |
-| Blank-margin calibration helps base only | direction 0.570 -> 0.589 (base), 0.498 -> 0.513 (full) | `calibrate_qp.py` |
-| Confirm set replicates the QP drop | base 0.550 [0.506, 0.594] -> full 0.463 [0.419, 0.506] | `run_confirm.sh` |
-| Qwen is stronger but also fails QP | natural AUC 0.826, QP 0.496, blank 0.667 | `qwen_qp_blank.py` |
+| SFT improves natural calibration and same-image comparison | natural 0.600 -> 0.799; QP 0.627 -> 0.725; consistency 0.237 -> 0.660; direction 0.623 -> 0.804 | `main_table.py`, `qp_consistency.py` |
+| There is no predicate prior to remove | blank-image QP = 0.500 for base and full; calibration is unnecessary | `blank_qp.py`, `calibrate_qp.py` |
+| Confirm set replicates the ordering | base 0.619 -> full 0.733 QP; natural 0.531 -> 0.802 | `run_confirm.sh` |
+| Qwen is slightly stronger on both axes | natural 0.826, QP 0.742, direction 0.811, blank 0.500 | `qwen_qp_blank.py` |
+| Same-image data matters more than the loss | CE on QP 0.704 / 0.768; label-aware pairwise 0.692 / 0.694 | `sft_qp_pairwise.py` |
+| L15 carries a causal direction for the reference contrast | alpha=1 restores +0.51 corrupted margin; random -0.09; QP only +0.025 | `stage3_steering.py` |
+| LoRA changes both towers | 96 text tensors + 108 vision tensors; cross-task subspace cosine 0.19 vs random 0.05 | `lora_profile.py` |
 | Input cues do not fix it | boxes 0.610 vs 0.615; dual crop 0.660 vs random-box 0.633 | `input_cue.py` |
 
 Position-controlled main table: `results/stage3/main_table.md`.
-Decision-token decomposition: `results/stage3/rel_decomp.md`.
-L15 steering: `results/stage3/steering_rc.md`.
+Corrected Chinese report: `report/findings_cn_v3.md`. English draft:
+`report/report_v8_draft.md`. Both supersede the earlier v2/v7 files.
 
 Run with the local checkpoint:
 
@@ -64,8 +64,7 @@ export SMOLVLM_MODEL=$PWD/models/SmolVLM2-2.2B-Instruct HF_HUB_OFFLINE=1
 .venv/bin/python experiments/blank_qp.py --tag blank_base
 .venv/bin/python experiments/crop_reencode.py
 .venv/bin/python experiments/input_cue.py --tag base
-.venv/bin/python experiments/calibrate_qp.py
-.venv/bin/python experiments/sft_qp_pairwise.py --mode pairwise --blank-reg 1 --max-steps 2000 --out results/sft/adapter_qp_pair
+.venv/bin/python experiments/sft_qp_pairwise.py --mode pairwise --blank-reg 1 --max-steps 1500 --out results/sft/adapter_qp_pair2
 .venv/bin/python experiments/qwen_qp_blank.py --model models/Qwen2-VL-2B-Instruct
 bash experiments/run_confirm.sh
 ```
