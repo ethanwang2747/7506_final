@@ -30,3 +30,4 @@ results/diagnostics/*.pt
 results/sft/adapter*/
 results/stage3/*.pt
 !results/stage3/direction_L*.pt
+results/pta/*.pt

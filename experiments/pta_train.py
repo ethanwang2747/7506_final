@@ -119,7 +119,7 @@ def main():
     # connector output width is the text hidden size
     coord_dim = 2 if args.no_depth else 3
     pta = PTA(hidden, coord_dim=coord_dim).to("cuda")
-    pos_head = nn.Linear(hidden, 3).to("cuda")
+    pos_head = nn.Linear(hidden, coord_dim).to("cuda")
     rel_head = nn.Linear(hidden, 2).to("cuda")
     params = list(pta.parameters()) + list(pos_head.parameters()) + list(rel_head.parameters())
     opt = torch.optim.AdamW(params, lr=args.lr, weight_decay=0.0)
