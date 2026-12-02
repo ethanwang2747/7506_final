@@ -1,49 +1,36 @@
 # Seeing Is Not Answering: Diagnosing and Improving Spatial Readout in a Small Vision-Language Model
 
-*Draft v6 — consolidated report. All numbers are from the local SmolVLM2-2.2B-Instruct
+*Draft v7 — consolidated report. All numbers are from the local SmolVLM2-2.2B-Instruct
 runs; raw outputs and reproduction commands are listed in Section 10.*
 
 ## Abstract
 
-Small vision-language models can describe an image yet fail on simple spatial
-questions. We ask where that failure lives. Using GQA scene graphs we build
-controlled same-question pairs: two images, one where the queried relation holds
-and one where it does not, with the same unique target and reference objects.
-On these pairs the label is almost fully determined by the two bounding boxes
-(a per-group geometry reader reaches AUC 0.991), but the model's own margin
-reaches only 0.600 and is nearly uncorrelated with that geometry (Spearman
-0.18). A staged diagnostic chain locates the gap. Object identity is linearly
-decodable from single visual tokens (name pointing 0.54-0.62 vs chance 0.21),
-and pooled target-region tokens appear to decode an object's horizontal side at
-AUC 0.95. A gray-image arbiter overturns that reading: the same probe reaches
-0.994 on a uniform gray image and 0.983 on shuffled patches, so it decodes the
-oracle box's location, not object content. The last-token side probe is a
-different and weaker measurement (target-left 0.65, reference-left 0.56).
-When asked directly, the model cannot report a side at all (horizontal answers
-are a constant "left"; vertical answers follow a "top" prior and fall below the
-truth majority baseline). Yet when the true sides are supplied in the prompt,
-relation accuracy rises to 0.76 overall and 0.92 when the two objects are in
-different halves, and swapped sides flip the answer. Text-side composition is
-therefore available; the dominant failure is the path from object
-localization/binding to the side representation and its text readout.
+Small vision-language models can describe an image yet fail simple spatial
+questions. We ask a sharper question than whether the relation is decodable:
+is what is decoded the relation, or the two absolute positions? Using GQA scene
+graphs we build controlled same-image question pairs and reference
+counterfactuals, and audit every measurement against position-only and
+blank-image baselines.
 
-We test this with a small LoRA intervention. Training only on side questions,
-with no relation labels, raises relation AUC from 0.600 to 0.717; a second seed
-gives 0.705. Relation-only training does not teach side reporting. A full-epoch
-mixed adapter reaches 0.721 accuracy / 0.799 AUC on the development test and
-0.700 / 0.802 on a fresh image-disjoint confirmation set (delta AUC +0.271,
-95% paired bootstrap [0.215, 0.328]); a second seed gives 0.708 / 0.804 on the
-confirmation set. The adapter's logit lens makes the signal readable earlier and stronger, but
-the peak remains at layer 23 (0.860). POPE improves, fine-grained attribute/behavior tasks are
-stable, and TIFA exposes a trade-off: cued recall rises while free-form
-description coverage falls, mostly because the adapter follows the
-"one-or-two-sentences" instruction and writes much shorter captions. A same-size check (Qwen2-VL-2B, 2.2B) on the same 480 examples reaches 0.746
-accuracy / 0.826 AUC, reports sides at 0.746/0.802, and is only partly swayed by
-swapped side statements (0.562 vs our model's 0.120). The weakness is therefore family/training-specific in this single-checkpoint
-comparison, not a general limitation of small VLMs; token budgets (81 vs 165)
-are not matched. We conclude
-that the contribution is a controlled diagnostic chain plus intervention
-evidence for a spatial readout bottleneck, not a claim of a unique mechanism.
+Three results. (1) **Benchmark validity**: a rule that uses only the target
+box's absolute x, never the reference, reaches AUC 0.871 / accuracy 0.804,
+above the best LoRA adapter (0.799 / 0.721); on the same-half subset it reaches
+0.721. (2) **Measurement validity**: a probe on oracle-box visual tokens reaches
+0.949 on real images, 0.994 on gray images, and 0.519 on cropped objects
+re-encoded without coordinates; content features carry neither position nor
+relation. At the decision token, coordinate R^2 is about 0.03 and the same-half
+(XOR) label is at chance. (3) **Training validity**: LoRA raises natural AUC
+from 0.600 to 0.799 but moves same-image question preference to chance
+(0.615 to 0.492), raises answer consistency from 0.237 to 0.660 while direction
+accuracy stays at 0.498, and aligns the margin with the single-box rule
+(Spearman 0.125 to 0.486). A blank-image control shows a predicate prior
+("right") in text and a "left" bias in vision; after SFT the question-pair
+preference is indistinguishable from the blank-image prior (0.492 vs 0.500).
+
+We conclude that the benchmark score is explained by predicate prior, visual
+left bias, and absolute position, not by comparison. We recommend an evaluation
+triad (single-box baseline, same-image questions, blank image) and training with
+a contrastive same-image objective plus a blank-image regulariser.
 
 ## Correction after review (2026-11-18)
 
