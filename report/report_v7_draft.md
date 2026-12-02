@@ -414,10 +414,12 @@ can be absolute-position readout rather than comparison.
 
 ## 11. Limitations
 
-- One model family. A same-size Qwen2-VL-2B check reaches 0.746/0.826 on the
-  natural task and reports sides at 0.746/0.802, so the weakness is family- and
-  training-specific in this single-checkpoint comparison; token budgets (81 vs
-  165) are not matched.
+- One model family for the training experiments. A same-size Qwen2-VL-2B check
+  reaches 0.746/0.826 on the natural task, but its same-image QP preference is
+  0.496 (blank image 0.667): the stronger model also fails the comparison. The
+  natural-task advantage is therefore cross-image calibration, not comparison.
+  Token budgets (81 vs 165) are not matched, and only one Qwen checkpoint was
+  tested.
 - The core test set has been used for several model comparisons. On the
   image-disjoint confirmation set the QP drop replicates (base 0.550
   [0.506, 0.594], full 0.463 [0.419, 0.506]), and the pairwise adapter's
