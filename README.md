@@ -8,8 +8,8 @@ DASE7506 Advanced Machine Learning Methods final project, The University of Hong
 
 This project studies how `HuggingFaceTB/SmolVLM2-2.2B-Instruct` turns visual evidence into yes/no decisions about object relations. The pipeline builds canonical GQA-derived source/target pairs, measures clean behavior and input dependence, and applies stage-wise regional mean replacement and activation patching at five stages of the vision-to-language path. Supporting experiments cover semantic relations, image splitting, question-context binding, coverage, and a same-image flip counterfactual.
 
-- Progress and plan: [`docs/progress_and_plan.md`](docs/progress_and_plan.md) (current status, diagnostic conclusions, next steps)
-- Report draft: [`report/report_v5_draft.md`](report/report_v5_draft.md)
+- Progress and plan: [`docs/plan_v2.md`](docs/plan_v2.md) (current stage-3 plan), [`docs/progress_and_plan.md`](docs/progress_and_plan.md) (earlier status)
+- Report draft: [`report/report_v6_draft.md`](report/report_v6_draft.md) (English, with Stage 3 addendum), [`report/findings_cn_v2.md`](report/findings_cn_v2.md) (Chinese, current numbers)
 - Combined result tables: [`results/summary.md`](results/summary.md)
 - Experiment dashboard: [`results/dashboard.md`](results/dashboard.md)
 - Readout-gap experiments: [`results/readout_summary.md`](results/readout_summary.md) and report section [`report/readout_gap_section.md`](report/readout_gap_section.md) (training-free flip-consistency readout: test AUC 0.600 → 0.690; strict test 0.633 → 0.813)
@@ -26,6 +26,39 @@ This project studies how `HuggingFaceTB/SmolVLM2-2.2B-Instruct` turns visual evi
 - Latent steering test: [`results/latent_steering_summary.md`](results/latent_steering_summary.md) (linear source−target direction has no robust gain)
 - Learnable region reader: [`results/region_reader_summary.md`](results/region_reader_summary.md) (token-mask supervision does not learn transferable localization)
 - Full experiment commands: [`experiments/README.md`](experiments/README.md)
+
+## Current findings (2026-12-02)
+
+The headline is a measurement correction, not a new module.
+
+| Claim | Evidence | Script |
+|---|---|---|
+| Benchmark score is explained by the target's absolute side | single-box rule AUC 0.871 / acc 0.804 > full adapter 0.799 / 0.721 | `experiments/single_box_rule.py` |
+| The old "visual 0.95 side code" was token-index leakage | probe 0.949 real -> 0.994 gray -> 0.519 cropped | `probe_arbiter.py`, `crop_reencode.py` |
+| SFT raises natural AUC but not relation behaviour | AUC 0.600 -> 0.799; QP preference 0.615 -> 0.492; consistency 0.237 -> 0.660, direction 0.498 | `main_table.py`, `qp_consistency.py` |
+| SFT moves the model toward the single-box rule | Spearman 0.125 -> 0.486 | `shortcut_alignment.py` |
+| Text prior is "right", vision prior is "left" | blank QP 0.333 (left groups 0, right groups 1); side report 960/960 "left" | `blank_qp.py` |
+| LoRA changes both towers | 96 text tensors, 108 vision tensors; cross-task subspace cosine 0.19 vs random 0.05 | `lora_profile.py` |
+| Input cues do not fix it | boxes 0.610 vs 0.615; dual crop 0.660 vs random-box 0.633 | `input_cue.py` |
+
+Position-controlled main table: `results/stage3/main_table.md`.
+Decision-token decomposition: `results/stage3/rel_decomp.md`.
+L15 steering: `results/stage3/steering_rc.md` (when present).
+
+Run with the local checkpoint:
+
+```bash
+export SMOLVLM_MODEL=$PWD/models/SmolVLM2-2.2B-Instruct HF_HUB_OFFLINE=1
+.venv/bin/python experiments/single_box_rule.py
+.venv/bin/python experiments/main_table.py
+.venv/bin/python experiments/qp_consistency.py
+.venv/bin/python experiments/shortcut_alignment.py
+.venv/bin/python experiments/rel_decomp.py
+.venv/bin/python experiments/lora_profile.py
+.venv/bin/python experiments/blank_qp.py --tag blank_base
+.venv/bin/python experiments/crop_reencode.py
+.venv/bin/python experiments/input_cue.py --tag base
+```
 
 ## Repository layout
 
