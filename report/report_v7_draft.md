@@ -418,9 +418,12 @@ can be absolute-position readout rather than comparison.
   natural task and reports sides at 0.746/0.802, so the weakness is family- and
   training-specific in this single-checkpoint comparison; token budgets (81 vs
   165) are not matched.
-- The core test set has been used for several model comparisons. The Stage 3
-  results are on that set; a confirmation-set rerun is reported separately when
-  available.
+- The core test set has been used for several model comparisons. On the
+  image-disjoint confirmation set the QP drop replicates (base 0.550
+  [0.506, 0.594], full 0.463 [0.419, 0.506]), and the pairwise adapter's
+  comparison transfers perfectly (1.000); natural AUC on the confirmation set is
+  0.531 for base and 0.802 for full. RC cannot be run on the confirmation file
+  because it stores no bounding boxes.
 - Layer-15 steering is diagnostic: it needs clean/corrupted pairs to estimate
   the direction and is not deployable.
 - The contrastive training experiment is small (3,600 pairs, one seed); it tests
