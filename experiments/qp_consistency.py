@@ -32,6 +32,8 @@ FILES = {
     "qp_pair": "results/sft/eval_qpairs_qp_pair.json",
     "qp_ce": "results/sft/eval_qpairs_qp_ce.json",
     "qp_combo": "results/sft/eval_qpairs_qp_combo.json",
+    "qp_cal": "results/sft/eval_qpairs_qp_cal.json",
+    "qp_both": "results/sft/eval_qpairs_qp_both.json",
 }
 
 

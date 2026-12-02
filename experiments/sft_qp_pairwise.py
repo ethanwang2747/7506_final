@@ -67,7 +67,9 @@ def main():
     ap.add_argument("--pairs", default="data/derived/qpairs_train.jsonl")
     ap.add_argument("--images", default="data/derived/sft_images.parquet")
     ap.add_argument("--out", default="results/sft/adapter_qp_pair")
-    ap.add_argument("--mode", choices=["ce", "pairwise", "combo"], default="pairwise")
+    ap.add_argument("--mode", choices=["ce", "pairwise", "combo", "both"], default="pairwise")
+    ap.add_argument("--natural-examples", default="data/derived/sft_examples.jsonl")
+    ap.add_argument("--natural-weight", type=float, default=0.5)
     ap.add_argument("--ce-weight", type=float, default=0.5)
     ap.add_argument("--margin-reg", type=float, default=0.0)
     ap.add_argument("--blank-reg", type=int, default=1)
@@ -87,7 +89,10 @@ def main():
     torch.manual_seed(args.seed)
 
     pairs = read_jsonl(ROOT / args.pairs)
+    natural = [e for e in read_jsonl(ROOT / args.natural_examples)
+               if e["task"] == "relation"]
     rng = random.Random(args.seed)
+    rng.shuffle(natural)
     rng.shuffle(pairs)
     val_imgs = {p["image_id"] for p in pairs[: args.val_pairs]}
     train = [p for p in pairs if p["image_id"] not in val_imgs]
@@ -122,15 +127,13 @@ def main():
     for step in range(1, total + 1):
         e = train[step - 1]
         img = images[e["image_id"]]
-        if args.mode in ("pairwise", "combo"):
+        if args.mode in ("pairwise", "combo", "both"):
             m_t = margin(proc, model, e["question_true"], img, yes, no)
             m_o = margin(proc, model, e["question_opp"], img, yes, no)
             loss = F.softplus(-(m_t - m_o))
-            (loss / args.grad_accum).backward()
             if args.margin_reg:
-                reg = args.margin_reg * (m_t ** 2 + m_o ** 2)
-                (reg / args.grad_accum).backward()
-                loss = loss + float(reg.detach())
+                loss = loss + args.margin_reg * (m_t ** 2 + m_o ** 2)
+            (loss / args.grad_accum).backward()
             if args.blank_reg:
                 m_tb = margin(proc, model, e["question_true"], blank, yes, no)
                 m_ob = margin(proc, model, e["question_opp"], blank, yes, no)
@@ -146,6 +149,13 @@ def main():
                     (args.ce_weight * l / args.grad_accum).backward()
                     ce_loss = ce_loss + float(l.detach())
                 loss = loss + args.ce_weight * ce_loss
+            if args.mode == "both":
+                ne = natural[(step - 1) % len(natural)]
+                inp, labels = ce_inputs(proc, ne["question"], ne["answer"],
+                                        images[ne["image_id"]])
+                l = model(**inp, labels=labels).loss
+                (args.natural_weight * l / args.grad_accum).backward()
+                loss = loss + args.natural_weight * float(l.detach())
         else:
             loss = 0.0
             for q, lab in ((e["question_true"], e["label_true"]),

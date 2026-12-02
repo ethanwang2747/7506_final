@@ -40,6 +40,12 @@ ADAPTERS = {
     "qp_combo": {"qp": "results/sft/eval_qpairs_qp_combo.json",
                  "rc": "results/diagnostics/reference_counterfactual_qp_combo.json",
                  "rel": "results/sft/eval_relation_qp_combo.json"},
+    "qp_cal": {"qp": "results/sft/eval_qpairs_qp_cal.json",
+               "rc": "results/diagnostics/reference_counterfactual_qp_cal.json",
+               "rel": "results/sft/eval_relation_qp_cal.json"},
+    "qp_both": {"qp": "results/sft/eval_qpairs_qp_both.json",
+                "rc": "results/diagnostics/reference_counterfactual_qp_both.json",
+                "rel": "results/sft/eval_relation_qp_both.json"},
 }
 
 
