@@ -21,9 +21,10 @@ short = json.load(open(ROOT / "results/stage3/shortcut_alignment.json"))
 blank_b = json.load(open(ROOT / "results/stage3/blank_qp_base.json"))
 blank_f = json.load(open(ROOT / "results/stage3/blank_qp_full.json"))
 
-tags = ["base", "side_only", "relation_only", "full"]
-labels = ["base", "side-only", "relation-only", "full"]
-colors = ["#888888", "#4C78A8", "#F58518", "#54A24B"]
+tags = [t for t in ["base", "side_only", "relation_only", "full", "qp_ce", "qp_pair"]
+        if t in main]
+labels = [t.replace("_", "-") for t in tags]
+colors = ["#888888", "#4C78A8", "#F58518", "#54A24B", "#B279A2", "#E45756"][:len(tags)]
 
 fig, axes = plt.subplots(2, 2, figsize=(9.2, 7.2))
 
@@ -43,12 +44,12 @@ ax.set_ylim(0.44, 0.66)
 ax = axes[0, 1]
 x = np.arange(len(tags))
 w = 0.36
-cons = [qp[t]["consistency"] for t in tags]
-cons_lo = [qp[t]["consistency_ci"][0] for t in tags]
-cons_hi = [qp[t]["consistency_ci"][1] for t in tags]
-dirs = [qp[t]["direction_accuracy"] for t in tags]
-dir_lo = [qp[t]["direction_ci"][0] for t in tags]
-dir_hi = [qp[t]["direction_ci"][1] for t in tags]
+cons = [qp.get(t, {}).get("consistency", 0) for t in tags]
+cons_lo = [qp.get(t, {}).get("consistency_ci", [0, 0])[0] for t in tags]
+cons_hi = [qp.get(t, {}).get("consistency_ci", [0, 0])[1] for t in tags]
+dirs = [qp.get(t, {}).get("direction_accuracy", 0) for t in tags]
+dir_lo = [qp.get(t, {}).get("direction_ci", [0, 0])[0] for t in tags]
+dir_hi = [qp.get(t, {}).get("direction_ci", [0, 0])[1] for t in tags]
 ax.bar(x - w / 2, cons, w, yerr=[np.array(cons) - np.array(cons_lo), np.array(cons_hi) - np.array(cons)],
        color="#4C78A8", label="一致性（两问答相反）", capsize=3)
 ax.bar(x + w / 2, dirs, w, yerr=[np.array(dirs) - np.array(dir_lo), np.array(dir_hi) - np.array(dirs)],
@@ -61,7 +62,7 @@ ax.set_title("(b) SFT 学会一致，但没学会方向", fontsize=10)
 
 # (c) shortcut alignment
 ax = axes[1, 0]
-vals = [short[t]["spearman_margin_vs_rule"] for t in tags]
+vals = [short.get(t, {}).get("spearman_margin_vs_rule", 0) for t in tags]
 ax.bar(range(len(tags)), vals, color=colors)
 ax.set_xticks(range(len(tags)), labels, fontsize=8)
 ax.set_ylabel("Spearman(margin, 单框规则)")
