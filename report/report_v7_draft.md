@@ -84,7 +84,9 @@ Image-level splits are by `sha1(image_id) % 5`.
 
 The six core groups are chair/table, man/person, man/woman, person/man,
 tree/building, and woman/man, all left/right. The confirmation set is built from
-71,302 GQA train images that appear in no pair file and no SFT batch.
+71,302 GQA train images that appear in no pair file and no SFT batch. The QP
+training corpus uses 2,954 GQA train images; its intersection with the 305 test
+images and the 444 confirmation images is empty.
 
 Three controls define the evaluation triad.
 

@@ -353,7 +353,7 @@ clean = 原图，corrupted = 参照物移到另一侧；把 clean 的 o_proj 输
 
 ### 2.16 对比式训练：修好了“比较”，弄坏了“yes/no 校准”
 
-用 3,600 个同图问题对（GQA train，6 组各 600 对，图像级隔离）训练 LoRA，比较两种损失：
+用 3,600 个同图问题对（GQA train，6 组各 600 对，2,954 张图）训练 LoRA。训练图与 test 的 305 张、confirm 的 444 张交集均为 0（`results/stage3/data_isolation.json`）。比较两种损失：
 
 - **pairwise**：Bradley-Terry，直接优化 `m_true > m_opp`，外加空白正则；
 - **CE**：同一批数据、同一个图像，标准 answer-token 交叉熵。
