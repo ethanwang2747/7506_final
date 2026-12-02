@@ -18,11 +18,14 @@ ap.add_argument("--pairs", default="data/derived/spatial_qpairs_test.jsonl")
 ap.add_argument("--adapter", default=None)
 ap.add_argument("--tag", default="base")
 ap.add_argument("--batch-size", type=int, default=8)
+ap.add_argument("--image-dir", default=None)
 ap.add_argument("--out", default=None)
 args = ap.parse_args()
 
 rows = [json.loads(l) for l in open(ROOT / args.pairs)]
-images = load_images(sorted({r["image_id"] for r in rows}))
+image_ids = sorted({r["image_id"] for r in rows})
+images = (load_images(image_ids, image_dir=ROOT / args.image_dir) if args.image_dir
+          else load_images(image_ids))
 proc = load_processor(splitting=False)
 model = load_model(attn="sdpa")
 if args.adapter:

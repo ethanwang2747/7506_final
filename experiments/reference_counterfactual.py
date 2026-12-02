@@ -29,6 +29,8 @@ ap.add_argument("--pairs", default="data/derived/spatial_pairs_test.jsonl")
 ap.add_argument("--adapter", default=None)
 ap.add_argument("--tag", default="base")
 ap.add_argument("--max-per-group", type=int, default=40)
+ap.add_argument("--image-dir", default=None)
+ap.add_argument("--scene-graphs", default="data/raw/gqa/val_sceneGraphs.json")
 ap.add_argument("--out", default=None)
 args = ap.parse_args()
 
@@ -41,8 +43,10 @@ for r in rows:
         continue
     counts[r["group"]] = n + 1
     sel.append(r)
-sg = json.load(open(ROOT / "data/raw/gqa/val_sceneGraphs.json"))
-images = load_images(sorted({r["source_image_id"] for r in sel}))
+sg = json.load(open(ROOT / args.scene_graphs))
+image_ids = sorted({r["source_image_id"] for r in sel})
+images = (load_images(image_ids, image_dir=ROOT / args.image_dir) if args.image_dir
+          else load_images(image_ids))
 proc = load_processor(splitting=False)
 model = load_model(attn="sdpa")
 if args.adapter:
