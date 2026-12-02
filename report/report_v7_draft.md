@@ -29,8 +29,10 @@ preference is indistinguishable from the blank-image prior (0.492 vs 0.500).
 
 We conclude that the benchmark score is explained by predicate prior, visual
 left bias, and absolute position, not by comparison. We recommend an evaluation
-triad (single-box baseline, same-image questions, blank image) and training with
-a contrastive same-image objective plus a blank-image regulariser.
+triad (single-box baseline, same-image questions, blank image) and a training
+objective that combines a contrastive same-image term (for comparison), a
+standard answer-token CE term (for yes/no calibration), and a blank-image
+regulariser (for the predicate prior).
 
 ## 1. Introduction
 
