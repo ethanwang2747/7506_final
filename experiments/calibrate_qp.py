@@ -23,6 +23,8 @@ from experiments.common import ROOT
 FILES = {
     "base": ("results/sft/eval_qpairs_base.json", "results/stage3/blank_qp_base.json"),
     "full": ("results/sft/eval_qpairs_full.json", "results/stage3/blank_qp_full.json"),
+    "qp_pair": ("results/sft/eval_qpairs_qp_pair.json", "results/stage3/blank_qp_qp_pair.json"),
+    "qp_ce": ("results/sft/eval_qpairs_qp_ce.json", "results/stage3/blank_qp_qp_ce.json"),
 }
 
 
@@ -74,6 +76,8 @@ def boot(rows, n_boot=2000, seed=0):
 def main():
     out = {}
     for tag, (real_path, blank_path) in FILES.items():
+        if not (ROOT / real_path).exists() or not (ROOT / blank_path).exists():
+            continue
         real, real_meta = load(real_path)
         blank, _ = load(blank_path)
         ids = [m["pair_id"] for m in real_meta]
