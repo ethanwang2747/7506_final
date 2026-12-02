@@ -373,7 +373,7 @@ clean = 原图，corrupted = 参照物移到另一侧；把 clean 的 o_proj 输
 | adapter | QP pair pref | QP acc | QP AUC | 自然 AUC | RC 特异性 gap |
 |---|---:|---:|---:|---:|---:|
 | qp_pair（pairwise） | **1.000** | 0.503 | 0.508 | 0.527（same 0.553 / diff 0.508） | −0.033 |
-| qp_ce（CE） | 0.502 | 0.690 | 0.754 | 0.768（same 0.667 / diff 0.836） | 待补 |
+| qp_ce（CE） | 0.502 | 0.690 | 0.754 | 0.768（same 0.667 / diff 0.836） | 0.067 |
 
 读法：
 
