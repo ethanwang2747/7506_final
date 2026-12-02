@@ -1,3 +1,7 @@
+> **Superseded**: the QP numbers in this draft assume the original question always
+> has label 1. For target-role pairs it is 0. The corrected report is
+> `report/report_v8_draft.md`. This file is kept as a record of the correction.
+
 # Seeing Is Not Answering: Predicate Priors, Absolute Position, and What SFT Learns in a Small VLM
 
 *Draft v7 — 2026-12-02. All numbers are from local SmolVLM2-2.2B-Instruct runs;
