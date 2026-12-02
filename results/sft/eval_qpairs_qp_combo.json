@@ -7687,8 +7687,8 @@
  ],
  "acc": 0.5114583333333333,
  "auc": 0.5057378472222223,
- "pair_pref_acc": 1.0,
- "mean_delta": 13.981538247937957,
+ "pair_pref_acc": 0.5,
+ "mean_delta": 0.16728208333333344,
  "per_group": {
   "chair|to the left of|table": {
    "n": 160,

@@ -21,7 +21,7 @@ from experiments.common import ROOT
 matplotlib.rcParams["font.sans-serif"] = ["Noto Sans CJK SC", "DejaVu Sans"]
 matplotlib.rcParams["axes.unicode_minus"] = False
 
-TAGS = ["base", "side_only", "relation_only", "full", "qp_ce", "qp_pair", "qp_combo", "qp_cal", "qp_both"]
+TAGS = ["base", "side_only", "relation_only", "full", "qp_ce", "qp_pair", "qp_combo", "qp_cal", "qp_both", "qp_pair2"]
 LABELS = {"base": "base", "side_only": "side-only", "relation_only": "relation-only",
           "full": "full (SFT)", "qp_ce": "CE on QP", "qp_pair": "pairwise",
           "qp_combo": "combo"}
