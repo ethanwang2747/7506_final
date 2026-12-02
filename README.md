@@ -44,6 +44,9 @@ before 2026-12-02 were wrong. The corrected numbers are below; see
 | Qwen is slightly stronger on both axes | natural 0.826, QP 0.742, direction 0.811, blank 0.500 | `qwen_qp_blank.py` |
 | Same-image data matters more than the loss | CE on QP 0.704 / 0.768; label-aware pairwise 0.692 / 0.694 | `sft_qp_pairwise.py` |
 | L15 carries a causal direction for the reference contrast | alpha=1 restores +0.51 corrupted margin; random -0.09; QP only +0.025 | `stage3_steering.py` |
+| SFT makes the relation linearly readable | decision-token relation probe 0.594 -> 0.754; coordinate R^2 0.03 -> 0.31; XOR 0.544 -> 0.652 | `extract_all_layers.py --adapter`, `rel_decomp.py` |
+| SFT changes late-layer geometry, not routing | CKA 0.74-0.93 for L1-17, 0.42-0.49 for L19-23; knockout still non-specific; L15 mediation 0.499 -> 0.336 | `cka_compare.py`, `stage1_attention_knockout.py --adapter`, `stage2_head_cma.py --adapter` |
+| Front/back is a cleaner scene-understanding probe | 2D proxy 0.667; base 0.661, full 0.792, Qwen 0.899 (168 pairs, human annotations) | `build_frontback_qp.py`, `frontback_proxy.py` |
 | LoRA changes both towers | 96 text tensors + 108 vision tensors; cross-task subspace cosine 0.19 vs random 0.05 | `lora_profile.py` |
 | Input cues do not fix it | boxes 0.610 vs 0.615; dual crop 0.660 vs random-box 0.633 | `input_cue.py` |
 
@@ -67,6 +70,11 @@ export SMOLVLM_MODEL=$PWD/models/SmolVLM2-2.2B-Instruct HF_HUB_OFFLINE=1
 .venv/bin/python experiments/sft_qp_pairwise.py --mode pairwise --blank-reg 1 --max-steps 1500 --out results/sft/adapter_qp_pair2
 .venv/bin/python experiments/qwen_qp_blank.py --model models/Qwen2-VL-2B-Instruct
 bash experiments/run_confirm.sh
+.venv/bin/python experiments/extract_all_layers.py --pairs data/derived/spatial_pairs_test.jsonl --groups "chair|to the left of|table,man|to the left of|person,man|to the right of|woman,person|to the right of|man,tree|to the left of|building,woman|to the left of|man" --max-per-group 40 --adapter results/sft/adapter_full --out results/diagnostics/all_layers_test_full.pt
+.venv/bin/python experiments/rel_decomp.py --features results/diagnostics/all_layers_test_full.pt --out results/stage3/rel_decomp_full.json
+.venv/bin/python experiments/cka_compare.py
+.venv/bin/python experiments/build_frontback_qp.py
+.venv/bin/python experiments/frontback_proxy.py
 ```
 
 ## Repository layout
