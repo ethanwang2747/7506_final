@@ -131,6 +131,27 @@ GQA val 里有 **2,596 条 “in front of” + 2,614 条 “behind”** 人工�
 
 边界：这是 168 对的子集（12 个组），不是全量 2,931 对；GQA 的 “in front of” 有时是宽松的“前景”语义，不一定是严格 3D 深度。结论应写成“前后关系”，不是“深度理解”。
 
+### 4.7 Token budget：把 Qwen 降下来、把 SmolVLM 升上去
+
+同图 QP 上的 token 预算对齐（SmolVLM 原生 81 token；splitting 约 5×；Qwen 384² 约 165，压到 252² 约 81）：
+
+| 模型 / 设置 | 视觉 token | QP pair preference | 前后 QP |
+|---|---:|---:|---:|
+| SmolVLM base | 81 | 0.627 | 0.661 |
+| SmolVLM base + splitting | ~405 | **0.715** | — |
+| SmolVLM full（SFT） | 81 | **0.725** | 0.792 |
+| SmolVLM full + splitting | ~405 | 0.715 | — |
+| Qwen2-VL-2B @384 | ~165 | **0.742** | **0.899** |
+| Qwen2-VL-2B @252（~81 token） | ~81 | **0.673** | 0.875 |
+
+三个结论：
+
+1. **加 token 和做 SFT 是可替代的**：base + splitting 0.627→0.715，full 0.725→0.715，两者叠加没有额外增益。说明它们解的是同一个瓶颈——**决策 token 上可用的位置信息**。
+2. **Qwen 的左右优势有一部分来自 token 预算**：压到 81 token，QP 从 0.742 掉到 0.673（−0.069）；但它仍高于 SmolVLM base（0.627），说明预训练/架构也有贡献。
+3. **Qwen 的前后优势不是 token 预算**：0.899→0.875 只掉 0.024，仍远高于 full 的 0.792。前后依赖的是遮挡/大小/语义等更丰富线索，Qwen 的优势更可能来自预训练数据与架构。
+
+这与文献一致：SmolVLM 用 pixel-shuffle 把图像压到很少的 token（[SmolVLM2](https://pyimagesearch.com/2025/06/23/smolvlm-to-smolvlm2-compact-models-for-multi-image-vqa/)），Qwen2-VL 用动态分辨率 + M-RoPE 显式编码 2D 位置（[Qwen2-VL](https://arxiv.org/html/2409.12191v2)）；视觉 token 数对稠密空间任务有直接影响（[token ablation](https://arxiv.org/html/2504.15415v1)）。
+
 ## 5. 训练：数据格式比损失更重要
 
 修正标签后，重新训练一个 label-aware 的 pairwise adapter（`qp_pair2`，1500 步）：
