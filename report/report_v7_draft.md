@@ -340,14 +340,15 @@ format, decides whether the comparison is learned.
 | adapter | QP pair pref | QP acc | QP AUC | natural AUC | RC specificity gap |
 |---|---:|---:|---:|---:|---:|
 | qp_pair (pairwise) | 1.000 | 0.503 | 0.508 | 0.527 | -0.033 |
-| qp_ce (CE) | 0.502 | 0.690 | 0.754 | 0.768 | pending |
+| qp_ce (CE) | 0.502 | 0.690 | 0.754 | 0.768 | 0.067 |
 
 The pairwise adapter ranks the true question above its opposite on all 480
 pairs, but its mean margin difference is 14.3 log-odds: both questions are
 pushed far above zero, so the absolute yes/no threshold is meaningless. QP
-accuracy is 0.503 and natural AUC falls to 0.527; the RC horizontal and vertical
-mirrors both lower the margin (-0.98 / -0.97), and the flip rate is zero because
-the margins are saturated. The CE adapter is the mirror image: calibration is
+accuracy is 0.503 and natural AUC falls to 0.527, uniformly across halves
+(same-half 0.553, diff-half 0.508). The RC horizontal and vertical mirrors both
+lower the margin (-0.98 / -0.97), and the flip rate is zero because the margins
+are saturated. The CE adapter is the mirror image: calibration is
 preserved (QP accuracy 0.690, natural AUC 0.768) but the same-image ranking is at
 chance (0.502).
 
