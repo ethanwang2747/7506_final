@@ -6,7 +6,15 @@
     "both_yes": 0.22291666666666668,
     "both_no": 0.5395833333333333,
     "consistency": 0.2375,
+    "consistency_ci": [
+      0.2,
+      0.275
+    ],
     "direction_accuracy": 0.5701754385964912,
+    "direction_ci": [
+      0.48075980392156864,
+      0.6579057017543859
+    ],
     "per_group": {
       "chair|to the left of|table": {
         "correct": 0.075,
@@ -59,7 +67,15 @@
     "both_yes": 0.5291666666666667,
     "both_no": 0.10208333333333333,
     "consistency": 0.36875,
+    "consistency_ci": [
+      0.32916666666666666,
+      0.4125
+    ],
     "direction_accuracy": 0.559322033898305,
+    "direction_ci": [
+      0.47826086956521746,
+      0.6333333333333333
+    ],
     "per_group": {
       "chair|to the left of|table": {
         "correct": 0.2375,
@@ -112,7 +128,15 @@
     "both_yes": 0.3,
     "both_no": 0.09583333333333334,
     "consistency": 0.6041666666666666,
+    "consistency_ci": [
+      0.5604166666666667,
+      0.6479166666666667
+    ],
     "direction_accuracy": 0.496551724137931,
+    "direction_ci": [
+      0.437944799270073,
+      0.5551819923371647
+    ],
     "per_group": {
       "chair|to the left of|table": {
         "correct": 0.3375,
@@ -165,7 +189,15 @@
     "both_yes": 0.2833333333333333,
     "both_no": 0.05625,
     "consistency": 0.6604166666666667,
+    "consistency_ci": [
+      0.6166666666666667,
+      0.7
+    ],
     "direction_accuracy": 0.49842271293375395,
+    "direction_ci": [
+      0.4415418447367329,
+      0.5510915482769596
+    ],
     "per_group": {
       "chair|to the left of|table": {
         "correct": 0.3375,

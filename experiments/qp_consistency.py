@@ -17,6 +17,7 @@ Outputs:
 """
 
 import json
+import numpy as np
 import sys
 from pathlib import Path
 
@@ -55,10 +56,28 @@ def main():
             g["n"] += 1
         n = sum(counts.values())
         cons = counts["correct"] + counts["wrong"]
+        rows = []
+        for v in by.values():
+            if "true" not in v or "opp" not in v:
+                continue
+            ty, oy = v["true"] > 0, v["opp"] > 0
+            rows.append((ty != oy, ty and not oy, v.get("image_id")))
+        rng = np.random.default_rng(0)
+        bc, bd = [], []
+        for _ in range(2000):
+            pick = rng.integers(0, len(rows), len(rows))
+            c = np.mean([rows[i][0] for i in pick])
+            d = np.mean([rows[i][1] for i in pick])
+            bc.append(c)
+            bd.append(d / c if c > 0 else np.nan)
         out[tag] = {"n_pairs": n,
                     **{k: v / n for k, v in counts.items()},
                     "consistency": cons / n,
+                    "consistency_ci": [float(np.nanpercentile(bc, 2.5)),
+                                       float(np.nanpercentile(bc, 97.5))],
                     "direction_accuracy": counts["correct"] / cons if cons else None,
+                    "direction_ci": [float(np.nanpercentile(bd, 2.5)),
+                                     float(np.nanpercentile(bd, 97.5))],
                     "per_group": {g: {"correct": v["correct"] / v["n"],
                                       "wrong": v["wrong"] / v["n"],
                                       "both_yes": v["both_yes"] / v["n"],
@@ -75,8 +94,9 @@ def main():
              "|---|---:|---:|---:|---:|---:|---:|"]
     for tag, r in out.items():
         lines.append(f"| {tag} | {r['both_yes']:.3f} | {r['both_no']:.3f} | "
-                     f"{r['correct']:.3f} | {r['wrong']:.3f} | {r['consistency']:.3f} | "
-                     f"{r['direction_accuracy']:.3f} |")
+                     f"{r['correct']:.3f} | {r['wrong']:.3f} | "
+                     f"{r['consistency']:.3f} [{r['consistency_ci'][0]:.3f}, {r['consistency_ci'][1]:.3f}] | "
+                     f"{r['direction_accuracy']:.3f} [{r['direction_ci'][0]:.3f}, {r['direction_ci'][1]:.3f}] |")
     lines += ["", "Consistency = correct + wrong; direction accuracy = correct / (correct + wrong)."]
     md = "\n".join(lines) + "\n"
     outp.with_suffix(".md").write_text(md)
