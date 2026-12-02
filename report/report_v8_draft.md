@@ -227,6 +227,11 @@ repeated the probes, knockout and mediation analyses.
   (base 0.499); layer 17 gives 0.197 (base 0.212). Steering at layer 15 still
   works but is weaker: alpha=1 restores +0.383 corrupted margin (base +0.510),
   against -0.128 for a random direction.
+- Attention mass from the decision token is object-specific at L15/L18 (base
+  0.439 target / 0.301 reference / 0.215 random; SFT 0.479 / 0.196 / 0.223), yet
+  knockout at those layers is no more harmful than random. The model looks at
+  the objects, but the route is redundant: attention is descriptive here, not a
+  causal bottleneck.
 
 The improvement is therefore representational and readout-side, not a stronger
 attention route or a single mediating layer.
