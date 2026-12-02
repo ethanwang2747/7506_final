@@ -334,6 +334,8 @@ tested.
 
 The evidence points to three layers, in order of strength.
 
+![Token budget](../results/figures/token_budget.png)
+
 **Interface.** Position exists only as token index: crop re-encoding is at
 chance (0.519) while the gray-image probe is 0.994. The base decision token has
 almost no coordinate code (target-cx R^2 about 0.03). Changing the token budget

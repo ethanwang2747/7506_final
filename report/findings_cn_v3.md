@@ -169,6 +169,8 @@ GQA val 里有 **2,596 条 “in front of” + 2,614 条 “behind”** 人工�
 | Qwen2-VL-2B @384 | ~165 | **0.742** | **0.899** |
 | Qwen2-VL-2B @252（~81 token） | ~81 | **0.673** | 0.875 |
 
+![Token budget](../results/figures/token_budget.png)
+
 三个结论：
 
 1. **加 token 和做 SFT 是可替代的**：base + splitting 0.627→0.715，full 0.725→0.715，两者叠加没有额外增益。说明它们解的是同一个瓶颈——**决策 token 上可用的位置信息**。
