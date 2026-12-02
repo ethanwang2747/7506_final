@@ -1,0 +1,3116 @@
+{
+ "adapter": "results/sft/adapter_full",
+ "n_pairs": 60,
+ "conditions": {
+  "early:target": {
+   "pair_pref": 0.6833333333333333,
+   "mean_delta": -0.8038572877645492
+  },
+  "early:reference": {
+   "pair_pref": 0.6666666666666666,
+   "mean_delta": -0.7842221468687057
+  },
+  "early:random": {
+   "pair_pref": 0.7,
+   "mean_delta": -0.8027393887440364
+  },
+  "mid:target": {
+   "pair_pref": 0.5166666666666667,
+   "mean_delta": -0.3764152487119039
+  },
+  "mid:reference": {
+   "pair_pref": 0.65,
+   "mean_delta": -0.3896426518758138
+  },
+  "mid:random": {
+   "pair_pref": 0.65,
+   "mean_delta": -0.6560077428817749
+  },
+  "late:target": {
+   "pair_pref": 0.65,
+   "mean_delta": -0.8143312255541484
+  },
+  "late:reference": {
+   "pair_pref": 0.6666666666666666,
+   "mean_delta": -0.8075046504537264
+  },
+  "late:random": {
+   "pair_pref": 0.6666666666666666,
+   "mean_delta": -0.8034688502550125
+  },
+  "all:target": {
+   "pair_pref": 0.5666666666666667,
+   "mean_delta": -0.3731394867102305
+  },
+  "all:reference": {
+   "pair_pref": 0.6333333333333333,
+   "mean_delta": -0.38956067711114883
+  },
+  "all:random": {
+   "pair_pref": 0.6166666666666667,
+   "mean_delta": -0.6300771698355675
+  }
+ },
+ "per_pair": [
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0000",
+   "early:target": {
+    "clean": 3.989595413208008,
+    "moved": 0.8759181499481201
+   },
+   "early:reference": {
+    "clean": 4.242650508880615,
+    "moved": 1.0000284910202026
+   },
+   "early:random": {
+    "clean": 3.986748218536377,
+    "moved": 0.8760359287261963
+   },
+   "mid:target": {
+    "clean": 0.25568610429763794,
+    "moved": 0.25003552436828613
+   },
+   "mid:reference": {
+    "clean": 0.875633180141449,
+    "moved": 0.6256369948387146
+   },
+   "mid:random": {
+    "clean": 2.995051622390747,
+    "moved": 1.0000265836715698
+   },
+   "late:target": {
+    "clean": 3.8645992279052734,
+    "moved": 0.7509230375289917
+   },
+   "late:reference": {
+    "clean": 4.360195159912109,
+    "moved": 1.0000214576721191
+   },
+   "late:random": {
+    "clean": 4.2332916259765625,
+    "moved": 0.8760315179824829
+   },
+   "all:target": {
+    "clean": -0.11856091022491455,
+    "moved": 0.1267232894897461
+   },
+   "all:reference": {
+    "clean": 0.8755615949630737,
+    "moved": 0.5004443526268005
+   },
+   "all:random": {
+    "clean": 2.86445951461792,
+    "moved": 1.1250228881835938
+   }
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0001",
+   "early:target": {
+    "clean": 3.711752414703369,
+    "moved": 2.5982868671417236
+   },
+   "early:reference": {
+    "clean": 3.483074903488159,
+    "moved": 2.6092584133148193
+   },
+   "early:random": {
+    "clean": 3.473022699356079,
+    "moved": 2.4859061241149902
+   },
+   "mid:target": {
+    "clean": 3.723020076751709,
+    "moved": 2.3609039783477783
+   },
+   "mid:reference": {
+    "clean": 2.5980279445648193,
+    "moved": 1.3637527227401733
+   },
+   "mid:random": {
+    "clean": 4.098019599914551,
+    "moved": 2.8451552391052246
+   },
+   "late:target": {
+    "clean": 3.5980241298675537,
+    "moved": 2.4859044551849365
+   },
+   "late:reference": {
+    "clean": 3.7230188846588135,
+    "moved": 2.601123809814453
+   },
+   "late:random": {
+    "clean": 3.598019599914551,
+    "moved": 2.4701530933380127
+   },
+   "all:target": {
+    "clean": 3.72301983833313,
+    "moved": 2.473285675048828
+   },
+   "all:reference": {
+    "clean": 2.594731330871582,
+    "moved": 1.250023603439331
+   },
+   "all:random": {
+    "clean": 3.9620003700256348,
+    "moved": 2.7304906845092773
+   }
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0002",
+   "early:target": {
+    "clean": 2.3744590282440186,
+    "moved": 3.1237099170684814
+   },
+   "early:reference": {
+    "clean": 2.6242125034332275,
+    "moved": 3.25000262260437
+   },
+   "early:random": {
+    "clean": 1.999708652496338,
+    "moved": 2.8753178119659424
+   },
+   "mid:target": {
+    "clean": -1.624420166015625,
+    "moved": -0.9980651140213013
+   },
+   "mid:reference": {
+    "clean": 0.3768634796142578,
+    "moved": 2.001013994216919
+   },
+   "mid:random": {
+    "clean": 1.4809939861297607,
+    "moved": 3.624995470046997
+   },
+   "late:target": {
+    "clean": 2.2495229244232178,
+    "moved": 2.751466751098633
+   },
+   "late:reference": {
+    "clean": 2.6243045330047607,
+    "moved": 3.2472450733184814
+   },
+   "late:random": {
+    "clean": 2.7483415603637695,
+    "moved": 3.2465474605560303
+   },
+   "all:target": {
+    "clean": -1.8744415044784546,
+    "moved": -1.4983158111572266
+   },
+   "all:reference": {
+    "clean": 0.37686705589294434,
+    "moved": 1.626685380935669
+   },
+   "all:random": {
+    "clean": 0.26127517223358154,
+    "moved": 2.8925411701202393
+   }
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0003",
+   "early:target": {
+    "clean": -1.3730344772338867,
+    "moved": -1.8737785816192627
+   },
+   "early:reference": {
+    "clean": -1.247782826423645,
+    "moved": -1.7486381530761719
+   },
+   "early:random": {
+    "clean": -1.372782588005066,
+    "moved": -1.7487796545028687
+   },
+   "mid:target": {
+    "clean": -1.7466211318969727,
+    "moved": -2.3731067180633545
+   },
+   "mid:reference": {
+    "clean": -0.8718947172164917,
+    "moved": -2.1241507530212402
+   },
+   "mid:random": {
+    "clean": -1.1225016117095947,
+    "moved": -2.123685836791992
+   },
+   "late:target": {
+    "clean": -1.4974935054779053,
+    "moved": -1.873779535293579
+   },
+   "late:reference": {
+    "clean": -1.3718829154968262,
+    "moved": -1.7486306428909302
+   },
+   "late:random": {
+    "clean": -1.3722527027130127,
+    "moved": -1.8736728429794312
+   },
+   "all:target": {
+    "clean": -1.8722277879714966,
+    "moved": -2.3734500408172607
+   },
+   "all:reference": {
+    "clean": -0.8723738193511963,
+    "moved": -2.1241517066955566
+   },
+   "all:random": {
+    "clean": -1.3725664615631104,
+    "moved": -2.123814821243286
+   }
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0004",
+   "early:target": {
+    "clean": -0.12370169162750244,
+    "moved": 1.6274454593658447
+   },
+   "early:reference": {
+    "clean": -0.1241798996925354,
+    "moved": 1.5024471282958984
+   },
+   "early:random": {
+    "clean": -0.24815726280212402,
+    "moved": 1.5031304359436035
+   },
+   "mid:target": {
+    "clean": -0.7483696341514587,
+    "moved": 0.7539156675338745
+   },
+   "mid:reference": {
+    "clean": 0.5013250112533569,
+    "moved": 2.126662015914917
+   },
+   "mid:random": {
+    "clean": -0.24869978427886963,
+    "moved": 1.3771668672561646
+   },
+   "late:target": {
+    "clean": -0.24834012985229492,
+    "moved": 1.3777672052383423
+   },
+   "late:reference": {
+    "clean": -0.12334239482879639,
+    "moved": 1.628128170967102
+   },
+   "late:random": {
+    "clean": -0.248529851436615,
+    "moved": 1.5013041496276855
+   },
+   "all:target": {
+    "clean": -0.7485250234603882,
+    "moved": 0.7527732849121094
+   },
+   "all:reference": {
+    "clean": 0.3768709897994995,
+    "moved": 2.250005006790161
+   },
+   "all:random": {
+    "clean": -0.24885088205337524,
+    "moved": 1.5013055801391602
+   }
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0005",
+   "early:target": {
+    "clean": 1.129537582397461,
+    "moved": 1.2524232864379883
+   },
+   "early:reference": {
+    "clean": 0.8771508932113647,
+    "moved": 1.1271510124206543
+   },
+   "early:random": {
+    "clean": 1.130124807357788,
+    "moved": 1.3777329921722412
+   },
+   "mid:target": {
+    "clean": -0.6230517029762268,
+    "moved": -0.24604737758636475
+   },
+   "mid:reference": {
+    "clean": 2.0035440921783447,
+    "moved": 1.7514821290969849
+   },
+   "mid:random": {
+    "clean": 0.6269047260284424,
+    "moved": 0.7540228366851807
+   },
+   "late:target": {
+    "clean": 0.6306748390197754,
+    "moved": 1.0024261474609375
+   },
+   "late:reference": {
+    "clean": 0.7550197839736938,
+    "moved": 0.8806731700897217
+   },
+   "late:random": {
+    "clean": 0.8790168762207031,
+    "moved": 1.2551286220550537
+   },
+   "all:target": {
+    "clean": -0.748469352722168,
+    "moved": -0.49414196610450745
+   },
+   "all:reference": {
+    "clean": 1.8766714334487915,
+    "moved": 1.3774584531784058
+   },
+   "all:random": {
+    "clean": 0.5035589933395386,
+    "moved": 0.7535650730133057
+   }
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0006",
+   "early:target": {
+    "clean": 3.2478911876678467,
+    "moved": 2.750014305114746
+   },
+   "early:reference": {
+    "clean": 1.376139760017395,
+    "moved": 1.1258920431137085
+   },
+   "early:random": {
+    "clean": 3.3719482421875,
+    "moved": 2.7500123977661133
+   },
+   "mid:target": {
+    "clean": 1.1284681558609009,
+    "moved": 0.878066897392273
+   },
+   "mid:reference": {
+    "clean": -0.7691973447799683,
+    "moved": -0.7594836950302124
+   },
+   "mid:random": {
+    "clean": 2.502131700515747,
+    "moved": 1.8781383037567139
+   },
+   "late:target": {
+    "clean": 3.006518840789795,
+    "moved": 2.630114793777466
+   },
+   "late:reference": {
+    "clean": 3.0038952827453613,
+    "moved": 2.7534492015838623
+   },
+   "late:random": {
+    "clean": 3.2500088214874268,
+    "moved": 2.752718210220337
+   },
+   "all:target": {
+    "clean": 1.1284101009368896,
+    "moved": 0.6301512122154236
+   },
+   "all:reference": {
+    "clean": -0.7841437458992004,
+    "moved": -0.7841437458992004
+   },
+   "all:random": {
+    "clean": 2.3785431385040283,
+    "moved": 1.752777338027954
+   }
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0007",
+   "early:target": {
+    "clean": -0.8728699684143066,
+    "moved": -1.3709434270858765
+   },
+   "early:reference": {
+    "clean": -0.7484855055809021,
+    "moved": -1.1209403276443481
+   },
+   "early:random": {
+    "clean": -0.6239647269248962,
+    "moved": -1.3698110580444336
+   },
+   "mid:target": {
+    "clean": -1.3725258111953735,
+    "moved": 1.6307718753814697
+   },
+   "mid:reference": {
+    "clean": -0.6225422620773315,
+    "moved": -0.24614548683166504
+   },
+   "mid:random": {
+    "clean": -0.49807626008987427,
+    "moved": -0.8711318969726562
+   },
+   "late:target": {
+    "clean": -0.7473351955413818,
+    "moved": -1.4959548711776733
+   },
+   "late:reference": {
+    "clean": -1.2460554838180542,
+    "moved": -1.619510293006897
+   },
+   "late:random": {
+    "clean": -0.7476003170013428,
+    "moved": -1.246573805809021
+   },
+   "all:target": {
+    "clean": -1.4969000816345215,
+    "moved": 1.3780698776245117
+   },
+   "all:reference": {
+    "clean": -0.7464250922203064,
+    "moved": -0.4972136616706848
+   },
+   "all:random": {
+    "clean": -0.4980771839618683,
+    "moved": -0.9956191182136536
+   }
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0008",
+   "early:target": {
+    "clean": -0.37326812744140625,
+    "moved": -1.1234569549560547
+   },
+   "early:reference": {
+    "clean": -0.37346893548965454,
+    "moved": -1.1237905025482178
+   },
+   "early:random": {
+    "clean": -0.3740570545196533,
+    "moved": -1.1234564781188965
+   },
+   "mid:target": {
+    "clean": -0.496503621339798,
+    "moved": -0.3740658164024353
+   },
+   "mid:reference": {
+    "clean": 0.12847548723220825,
+    "moved": -0.8733121752738953
+   },
+   "mid:random": {
+    "clean": -0.24804753065109253,
+    "moved": -0.8742494583129883
+   },
+   "late:target": {
+    "clean": -0.374059796333313,
+    "moved": -1.1234533786773682
+   },
+   "late:reference": {
+    "clean": -0.4972592294216156,
+    "moved": -1.123625636100769
+   },
+   "late:random": {
+    "clean": -0.2489446997642517,
+    "moved": -0.9984591007232666
+   },
+   "all:target": {
+    "clean": -0.24612975120544434,
+    "moved": -0.49726375937461853
+   },
+   "all:reference": {
+    "clean": 0.12670713663101196,
+    "moved": -0.8737918734550476
+   },
+   "all:random": {
+    "clean": -0.24804753065109253,
+    "moved": -0.9990475177764893
+   }
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0009",
+   "early:target": {
+    "clean": 5.861485958099365,
+    "moved": 2.123548984527588
+   },
+   "early:reference": {
+    "clean": 4.872933864593506,
+    "moved": 1.0013221502304077
+   },
+   "early:random": {
+    "clean": 5.861299514770508,
+    "moved": 2.3710174560546875
+   },
+   "mid:target": {
+    "clean": 3.489591121673584,
+    "moved": -0.6185762286186218
+   },
+   "mid:reference": {
+    "clean": 4.545436382293701,
+    "moved": -0.36869126558303833
+   },
+   "mid:random": {
+    "clean": 5.857730865478516,
+    "moved": 2.746479034423828
+   },
+   "late:target": {
+    "clean": 5.736187934875488,
+    "moved": 1.5011504888534546
+   },
+   "late:reference": {
+    "clean": 6.109382629394531,
+    "moved": 2.122300386428833
+   },
+   "late:random": {
+    "clean": 5.9864888191223145,
+    "moved": 1.9983551502227783
+   },
+   "all:target": {
+    "clean": 2.9942400455474854,
+    "moved": -0.7449687719345093
+   },
+   "all:reference": {
+    "clean": 2.0112524032592773,
+    "moved": -1.594704031944275
+   },
+   "all:random": {
+    "clean": 5.855844497680664,
+    "moved": 2.995490074157715
+   }
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0000",
+   "early:target": {
+    "clean": 2.5636510848999023,
+    "moved": 2.7595436573028564
+   },
+   "early:reference": {
+    "clean": 2.528470039367676,
+    "moved": 2.7493505477905273
+   },
+   "early:random": {
+    "clean": 2.4887211322784424,
+    "moved": 2.8510918617248535
+   },
+   "mid:target": {
+    "clean": 0.13543438911437988,
+    "moved": 0.13678038120269775
+   },
+   "mid:reference": {
+    "clean": 2.225999116897583,
+    "moved": 2.5284738540649414
+   },
+   "mid:random": {
+    "clean": 2.5382368564605713,
+    "moved": 2.8883755207061768
+   },
+   "late:target": {
+    "clean": 2.2499899864196777,
+    "moved": 2.5305607318878174
+   },
+   "late:reference": {
+    "clean": 2.438655376434326,
+    "moved": 2.794724464416504
+   },
+   "late:random": {
+    "clean": 2.5305569171905518,
+    "moved": 2.9433109760284424
+   },
+   "all:target": {
+    "clean": -0.11184471845626831,
+    "moved": -0.11321252584457397
+   },
+   "all:reference": {
+    "clean": 2.2207746505737305,
+    "moved": 2.4707722663879395
+   },
+   "all:random": {
+    "clean": 2.1249852180480957,
+    "moved": 2.37497615814209
+   }
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0001",
+   "early:target": {
+    "clean": 0.27674293518066406,
+    "moved": 1.2500015497207642
+   },
+   "early:reference": {
+    "clean": 0.17243504524230957,
+    "moved": 1.2500033378601074
+   },
+   "early:random": {
+    "clean": 0.27674829959869385,
+    "moved": 1.2500005960464478
+   },
+   "mid:target": {
+    "clean": 0.29120826721191406,
+    "moved": 1.0000061988830566
+   },
+   "mid:reference": {
+    "clean": 0.2716878056526184,
+    "moved": 1.0898137092590332
+   },
+   "mid:random": {
+    "clean": 0.3925650119781494,
+    "moved": 1.3749923706054688
+   },
+   "late:target": {
+    "clean": 0.29248929023742676,
+    "moved": 1.1634275913238525
+   },
+   "late:reference": {
+    "clean": 0.17243480682373047,
+    "moved": 1.1250113248825073
+   },
+   "late:random": {
+    "clean": 0.2880127429962158,
+    "moved": 1.2499985694885254
+   },
+   "all:target": {
+    "clean": 0.05879175662994385,
+    "moved": 1.0351877212524414
+   },
+   "all:reference": {
+    "clean": 0.1706952452659607,
+    "moved": 1.0000056028366089
+   },
+   "all:random": {
+    "clean": 0.39454424381256104,
+    "moved": 1.4999910593032837
+   }
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0002",
+   "early:target": {
+    "clean": 3.239936113357544,
+    "moved": -1.3714191913604736
+   },
+   "early:reference": {
+    "clean": 3.1160340309143066,
+    "moved": -1.2465715408325195
+   },
+   "early:random": {
+    "clean": 3.242018699645996,
+    "moved": -1.3709524869918823
+   },
+   "mid:target": {
+    "clean": -0.4948481619358063,
+    "moved": -1.2448269128799438
+   },
+   "mid:reference": {
+    "clean": 1.0072214603424072,
+    "moved": -1.3725311756134033
+   },
+   "mid:random": {
+    "clean": 1.8799585103988647,
+    "moved": -0.9956260323524475
+   },
+   "late:target": {
+    "clean": 2.874985694885254,
+    "moved": -1.4964101314544678
+   },
+   "late:reference": {
+    "clean": 3.242900848388672,
+    "moved": -1.3709356784820557
+   },
+   "late:random": {
+    "clean": 2.8749892711639404,
+    "moved": -1.3709356784820557
+   },
+   "all:target": {
+    "clean": -0.6184017062187195,
+    "moved": -1.244154453277588
+   },
+   "all:reference": {
+    "clean": 1.380100965499878,
+    "moved": -1.1218475103378296
+   },
+   "all:random": {
+    "clean": 1.874998927116394,
+    "moved": -0.9961305856704712
+   }
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0003",
+   "early:target": {
+    "clean": 3.977424383163452,
+    "moved": 0.5100939273834229
+   },
+   "early:reference": {
+    "clean": 3.5916781425476074,
+    "moved": 0.5073748826980591
+   },
+   "early:random": {
+    "clean": 3.9034619331359863,
+    "moved": 0.5000413656234741
+   },
+   "mid:target": {
+    "clean": -0.4729902148246765,
+    "moved": -0.4254183769226074
+   },
+   "mid:reference": {
+    "clean": 4.370910167694092,
+    "moved": 1.6816632747650146
+   },
+   "mid:random": {
+    "clean": 3.194246768951416,
+    "moved": 0.26579779386520386
+   },
+   "late:target": {
+    "clean": 3.426359176635742,
+    "moved": 0.2549859881401062
+   },
+   "late:reference": {
+    "clean": 3.8942463397979736,
+    "moved": 0.5089941024780273
+   },
+   "late:random": {
+    "clean": 3.7631256580352783,
+    "moved": 0.38133686780929565
+   },
+   "all:target": {
+    "clean": -0.7116609811782837,
+    "moved": -0.577499508857727
+   },
+   "all:reference": {
+    "clean": 3.9980082511901855,
+    "moved": 1.4999914169311523
+   },
+   "all:random": {
+    "clean": 3.0513675212860107,
+    "moved": 0.26415252685546875
+   }
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0004",
+   "early:target": {
+    "clean": -1.744903802871704,
+    "moved": -0.6183430552482605
+   },
+   "early:reference": {
+    "clean": -1.7459121942520142,
+    "moved": -0.49336886405944824
+   },
+   "early:random": {
+    "clean": -1.7463747262954712,
+    "moved": -0.49337121844291687
+   },
+   "mid:target": {
+    "clean": -2.2468624114990234,
+    "moved": -0.8697892427444458
+   },
+   "mid:reference": {
+    "clean": -0.6199448108673096,
+    "moved": -0.37095922231674194
+   },
+   "mid:random": {
+    "clean": -1.9966108798980713,
+    "moved": -0.7424813508987427
+   },
+   "late:target": {
+    "clean": -1.745490312576294,
+    "moved": -0.6174730062484741
+   },
+   "late:reference": {
+    "clean": -1.7454832792282104,
+    "moved": -0.6191350221633911
+   },
+   "late:random": {
+    "clean": -1.745495319366455,
+    "moved": -0.6183733940124512
+   },
+   "all:target": {
+    "clean": -2.246856689453125,
+    "moved": -0.8683335781097412
+   },
+   "all:reference": {
+    "clean": -0.6214195489883423,
+    "moved": -0.3709399700164795
+   },
+   "all:random": {
+    "clean": -1.9959940910339355,
+    "moved": -0.8674697875976562
+   }
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0005",
+   "early:target": {
+    "clean": 2.4910531044006348,
+    "moved": 1.987400770187378
+   },
+   "early:reference": {
+    "clean": 1.8780673742294312,
+    "moved": 1.2565240859985352
+   },
+   "early:random": {
+    "clean": 1.5021597146987915,
+    "moved": 1.0045279264450073
+   },
+   "mid:target": {
+    "clean": 1.5057778358459473,
+    "moved": 0.6355798840522766
+   },
+   "mid:reference": {
+    "clean": 3.4922032356262207,
+    "moved": 3.08720326423645
+   },
+   "mid:random": {
+    "clean": 1.8750114440917969,
+    "moved": 1.875006914138794
+   },
+   "late:target": {
+    "clean": 2.375011444091797,
+    "moved": 1.7690279483795166
+   },
+   "late:reference": {
+    "clean": 2.385064125061035,
+    "moved": 1.8876354694366455
+   },
+   "late:random": {
+    "clean": 2.375016212463379,
+    "moved": 1.88912832736969
+   },
+   "all:target": {
+    "clean": 1.6280709505081177,
+    "moved": 0.5190005302429199
+   },
+   "all:reference": {
+    "clean": 2.4999935626983643,
+    "moved": 2.1327860355377197
+   },
+   "all:random": {
+    "clean": 0.8378708362579346,
+    "moved": 0.9316672682762146
+   }
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0006",
+   "early:target": {
+    "clean": 1.6850440502166748,
+    "moved": 1.3070441484451294
+   },
+   "early:reference": {
+    "clean": 1.5669583082199097,
+    "moved": 1.4179327487945557
+   },
+   "early:random": {
+    "clean": 1.6778500080108643,
+    "moved": 1.4132786989212036
+   },
+   "mid:target": {
+    "clean": 1.5713266134262085,
+    "moved": 1.1703790426254272
+   },
+   "mid:reference": {
+    "clean": 1.7974282503128052,
+    "moved": 1.298088550567627
+   },
+   "mid:random": {
+    "clean": 1.9224246740341187,
+    "moved": 1.423082709312439
+   },
+   "late:target": {
+    "clean": 1.588627815246582,
+    "moved": 1.329587697982788
+   },
+   "late:reference": {
+    "clean": 1.6850473880767822,
+    "moved": 1.428781509399414
+   },
+   "late:random": {
+    "clean": 1.5537660121917725,
+    "moved": 1.303784728050232
+   },
+   "all:target": {
+    "clean": 1.5669581890106201,
+    "moved": 1.0650196075439453
+   },
+   "all:reference": {
+    "clean": 1.6837754249572754,
+    "moved": 1.3213380575180054
+   },
+   "all:random": {
+    "clean": 1.8087669610977173,
+    "moved": 1.4230821132659912
+   }
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0007",
+   "early:target": {
+    "clean": 1.375024676322937,
+    "moved": 0.7563178539276123
+   },
+   "early:reference": {
+    "clean": 1.375023365020752,
+    "moved": 0.750022292137146
+   },
+   "early:random": {
+    "clean": 1.3750224113464355,
+    "moved": 0.750017523765564
+   },
+   "mid:target": {
+    "clean": 1.1321133375167847,
+    "moved": 1.4937118291854858
+   },
+   "mid:reference": {
+    "clean": 0.628919243812561,
+    "moved": 0.006530344486236572
+   },
+   "mid:random": {
+    "clean": 1.2556121349334717,
+    "moved": 0.7500184178352356
+   },
+   "late:target": {
+    "clean": 1.2500231266021729,
+    "moved": 0.6250208616256714
+   },
+   "late:reference": {
+    "clean": 1.381316065788269,
+    "moved": 0.6306139230728149
+   },
+   "late:random": {
+    "clean": 1.375023365020752,
+    "moved": 0.7549765706062317
+   },
+   "all:target": {
+    "clean": 1.12502121925354,
+    "moved": 1.375009298324585
+   },
+   "all:reference": {
+    "clean": 0.6294243335723877,
+    "moved": 0.010430395603179932
+   },
+   "all:random": {
+    "clean": 1.2556118965148926,
+    "moved": 0.5093779563903809
+   }
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0008",
+   "early:target": {
+    "clean": 1.5083088874816895,
+    "moved": 1.6367595195770264
+   },
+   "early:reference": {
+    "clean": 1.514961838722229,
+    "moved": 1.760413646697998
+   },
+   "early:random": {
+    "clean": 1.5132699012756348,
+    "moved": 1.6342239379882812
+   },
+   "mid:target": {
+    "clean": 0.7655327916145325,
+    "moved": 1.514962077140808
+   },
+   "mid:reference": {
+    "clean": 1.8867530822753906,
+    "moved": 1.7604124546051025
+   },
+   "mid:random": {
+    "clean": 1.6367583274841309,
+    "moved": 1.8823554515838623
+   },
+   "late:target": {
+    "clean": 1.2648226022720337,
+    "moved": 1.7573574781417847
+   },
+   "late:reference": {
+    "clean": 1.5148162841796875,
+    "moved": 1.639814853668213
+   },
+   "late:random": {
+    "clean": 1.5104175806045532,
+    "moved": 1.8823550939559937
+   },
+   "all:target": {
+    "clean": 0.7631393671035767,
+    "moved": 1.5132684707641602
+   },
+   "all:reference": {
+    "clean": 2.008300304412842,
+    "moved": 1.7631194591522217
+   },
+   "all:random": {
+    "clean": 1.5188567638397217,
+    "moved": 1.8807674646377563
+   }
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0009",
+   "early:target": {
+    "clean": 1.8113292455673218,
+    "moved": 1.8236026763916016
+   },
+   "early:reference": {
+    "clean": 1.9422845840454102,
+    "moved": 1.971511960029602
+   },
+   "early:random": {
+    "clean": 1.8113274574279785,
+    "moved": 1.8465096950531006
+   },
+   "mid:target": {
+    "clean": 0.15338319540023804,
+    "moved": 0.28194135427474976
+   },
+   "mid:reference": {
+    "clean": 1.8297368288040161,
+    "moved": 1.9363187551498413
+   },
+   "mid:random": {
+    "clean": 1.8113274574279785,
+    "moved": 1.8113296031951904
+   },
+   "late:target": {
+    "clean": 1.5364633798599243,
+    "moved": 1.634944200515747
+   },
+   "late:reference": {
+    "clean": 1.9307305812835693,
+    "moved": 1.9363257884979248
+   },
+   "late:random": {
+    "clean": 1.837846279144287,
+    "moved": 1.9485994577407837
+   },
+   "all:target": {
+    "clean": 0.031953275203704834,
+    "moved": 0.040409088134765625
+   },
+   "all:reference": {
+    "clean": 1.8113291263580322,
+    "moved": 1.8465099334716797
+   },
+   "all:random": {
+    "clean": 1.5736128091812134,
+    "moved": 1.692293405532837
+   }
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0000",
+   "early:target": {
+    "clean": -0.6204293370246887,
+    "moved": -0.24542254209518433
+   },
+   "early:reference": {
+    "clean": -0.6209397315979004,
+    "moved": -0.1214330792427063
+   },
+   "early:random": {
+    "clean": -0.6214266419410706,
+    "moved": -0.3709504008293152
+   },
+   "mid:target": {
+    "clean": -1.495932698249817,
+    "moved": -1.121422529220581
+   },
+   "mid:reference": {
+    "clean": 0.878937304019928,
+    "moved": 0.628567636013031
+   },
+   "mid:random": {
+    "clean": -0.9964199066162109,
+    "moved": -0.6209478378295898
+   },
+   "late:target": {
+    "clean": -0.6218425035476685,
+    "moved": -0.3714318871498108
+   },
+   "late:reference": {
+    "clean": -0.6209474802017212,
+    "moved": -0.24643474817276
+   },
+   "late:random": {
+    "clean": -0.6209577322006226,
+    "moved": -0.24643182754516602
+   },
+   "all:target": {
+    "clean": -1.370951533317566,
+    "moved": -1.1214227676391602
+   },
+   "all:reference": {
+    "clean": 1.1289368867874146,
+    "moved": 1.0035640001296997
+   },
+   "all:random": {
+    "clean": -1.1205127239227295,
+    "moved": -0.6209453344345093
+   }
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0001",
+   "early:target": {
+    "clean": 3.752988576889038,
+    "moved": 1.3764084577560425
+   },
+   "early:reference": {
+    "clean": 3.752640724182129,
+    "moved": 1.5010284185409546
+   },
+   "early:random": {
+    "clean": 3.7527542114257812,
+    "moved": 1.3760299682617188
+   },
+   "mid:target": {
+    "clean": 0.37745243310928345,
+    "moved": -2.7482924461364746
+   },
+   "mid:reference": {
+    "clean": 1.1273423433303833,
+    "moved": 0.7521187663078308
+   },
+   "mid:random": {
+    "clean": 3.628267765045166,
+    "moved": 1.751800537109375
+   },
+   "late:target": {
+    "clean": 3.753530979156494,
+    "moved": 1.1268706321716309
+   },
+   "late:reference": {
+    "clean": 3.8780457973480225,
+    "moved": 1.5014053583145142
+   },
+   "late:random": {
+    "clean": 3.753268003463745,
+    "moved": 1.501314640045166
+   },
+   "all:target": {
+    "clean": 0.12771612405776978,
+    "moved": -2.997840404510498
+   },
+   "all:reference": {
+    "clean": 1.0035456418991089,
+    "moved": 0.6265014410018921
+   },
+   "all:random": {
+    "clean": 3.3792777061462402,
+    "moved": 1.6263177394866943
+   }
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0002",
+   "early:target": {
+    "clean": 2.5034639835357666,
+    "moved": 2.1289241313934326
+   },
+   "early:reference": {
+    "clean": 2.6284632682800293,
+    "moved": 2.128060817718506
+   },
+   "early:random": {
+    "clean": 2.7527663707733154,
+    "moved": 2.2527692317962646
+   },
+   "mid:target": {
+    "clean": 1.8784657716751099,
+    "moved": 1.6287591457366943
+   },
+   "mid:reference": {
+    "clean": 2.503920555114746,
+    "moved": 2.1277685165405273
+   },
+   "mid:random": {
+    "clean": 2.6277668476104736,
+    "moved": 2.128464937210083
+   },
+   "late:target": {
+    "clean": 2.504248857498169,
+    "moved": 2.1289219856262207
+   },
+   "late:reference": {
+    "clean": 2.6284632682800293,
+    "moved": 2.128136157989502
+   },
+   "late:random": {
+    "clean": 2.7531321048736572,
+    "moved": 2.253133773803711
+   },
+   "all:target": {
+    "clean": 1.8783162832260132,
+    "moved": 1.5040135383605957
+   },
+   "all:reference": {
+    "clean": 2.502767562866211,
+    "moved": 1.8777716159820557
+   },
+   "all:random": {
+    "clean": 2.5034637451171875,
+    "moved": 2.128464698791504
+   }
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0003",
+   "early:target": {
+    "clean": 5.124731540679932,
+    "moved": 5.1246209144592285
+   },
+   "early:reference": {
+    "clean": 5.7499918937683105,
+    "moved": 5.747600078582764
+   },
+   "early:random": {
+    "clean": 5.623915195465088,
+    "moved": 5.3741536140441895
+   },
+   "mid:target": {
+    "clean": 0.000643610954284668,
+    "moved": 0.37304890155792236
+   },
+   "mid:reference": {
+    "clean": 4.265050888061523,
+    "moved": 5.374991416931152
+   },
+   "mid:random": {
+    "clean": 4.431648254394531,
+    "moved": 4.874989986419678
+   },
+   "late:target": {
+    "clean": 5.7499895095825195,
+    "moved": 5.7499895095825195
+   },
+   "late:reference": {
+    "clean": 5.624992847442627,
+    "moved": 5.624993324279785
+   },
+   "late:random": {
+    "clean": 5.628045558929443,
+    "moved": 5.626082420349121
+   },
+   "all:target": {
+    "clean": -0.8369569778442383,
+    "moved": -0.47861745953559875
+   },
+   "all:reference": {
+    "clean": 3.766921281814575,
+    "moved": 5.124989986419678
+   },
+   "all:random": {
+    "clean": 3.4120612144470215,
+    "moved": 3.662065029144287
+   }
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0004",
+   "early:target": {
+    "clean": 3.3770999908447266,
+    "moved": 3.626481533050537
+   },
+   "early:reference": {
+    "clean": 3.626157522201538,
+    "moved": 3.6264827251434326
+   },
+   "early:random": {
+    "clean": 3.626157283782959,
+    "moved": 3.5023744106292725
+   },
+   "mid:target": {
+    "clean": 2.002645254135132,
+    "moved": 2.127758741378784
+   },
+   "mid:reference": {
+    "clean": 3.1283857822418213,
+    "moved": 2.7533867359161377
+   },
+   "mid:random": {
+    "clean": 3.5038976669311523,
+    "moved": 3.627753496170044
+   },
+   "late:target": {
+    "clean": 3.5020976066589355,
+    "moved": 3.502688407897949
+   },
+   "late:reference": {
+    "clean": 3.5020980834960938,
+    "moved": 3.5014841556549072
+   },
+   "late:random": {
+    "clean": 3.50209903717041,
+    "moved": 3.626481771469116
+   },
+   "all:target": {
+    "clean": 1.6277633905410767,
+    "moved": 1.7521560192108154
+   },
+   "all:reference": {
+    "clean": 3.127690315246582,
+    "moved": 2.753387212753296
+   },
+   "all:random": {
+    "clean": 3.5034451484680176,
+    "moved": 3.627434015274048
+   }
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0005",
+   "early:target": {
+    "clean": 1.0045483112335205,
+    "moved": 1.0045504570007324
+   },
+   "early:reference": {
+    "clean": 1.1288529634475708,
+    "moved": 1.1284054517745972
+   },
+   "early:random": {
+    "clean": 0.5018768310546875,
+    "moved": 0.6265007257461548
+   },
+   "mid:target": {
+    "clean": 1.253136396408081,
+    "moved": 1.0031414031982422
+   },
+   "mid:reference": {
+    "clean": 1.2520737648010254,
+    "moved": 1.1280086040496826
+   },
+   "mid:random": {
+    "clean": 2.0319221019744873,
+    "moved": 1.9090867042541504
+   },
+   "late:target": {
+    "clean": 1.0045487880706787,
+    "moved": 1.003406047821045
+   },
+   "late:reference": {
+    "clean": 1.1288528442382812,
+    "moved": 1.128852367401123
+   },
+   "late:random": {
+    "clean": 1.1288553476333618,
+    "moved": 1.0038580894470215
+   },
+   "all:target": {
+    "clean": 1.2520761489868164,
+    "moved": 1.127659797668457
+   },
+   "all:reference": {
+    "clean": 1.3768668174743652,
+    "moved": 1.1276578903198242
+   },
+   "all:random": {
+    "clean": 1.5107625722885132,
+    "moved": 1.5131287574768066
+   }
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0006",
+   "early:target": {
+    "clean": -1.249070644378662,
+    "moved": 1.250382900238037
+   },
+   "early:reference": {
+    "clean": -0.8731462955474854,
+    "moved": 2.0016846656799316
+   },
+   "early:random": {
+    "clean": -0.8731482625007629,
+    "moved": 1.8764885663986206
+   },
+   "mid:target": {
+    "clean": -0.8616920113563538,
+    "moved": 0.7667285203933716
+   },
+   "mid:reference": {
+    "clean": 0.12662100791931152,
+    "moved": 3.501481056213379
+   },
+   "mid:random": {
+    "clean": -0.7481497526168823,
+    "moved": 2.002155065536499
+   },
+   "late:target": {
+    "clean": -0.7483276128768921,
+    "moved": 1.876489520072937
+   },
+   "late:reference": {
+    "clean": -0.8731530904769897,
+    "moved": 1.8763163089752197
+   },
+   "late:random": {
+    "clean": -0.8736945390701294,
+    "moved": 1.8773818016052246
+   },
+   "all:target": {
+    "clean": -0.8646728992462158,
+    "moved": 0.2580639719963074
+   },
+   "all:reference": {
+    "clean": 0.12646269798278809,
+    "moved": 3.5006930828094482
+   },
+   "all:random": {
+    "clean": -0.8729082345962524,
+    "moved": 2.0010156631469727
+   }
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0007",
+   "early:target": {
+    "clean": -1.4982985258102417,
+    "moved": -1.8734784126281738
+   },
+   "early:reference": {
+    "clean": -1.373064398765564,
+    "moved": -1.8730539083480835
+   },
+   "early:random": {
+    "clean": -1.6230717897415161,
+    "moved": -1.748060703277588
+   },
+   "mid:target": {
+    "clean": -1.623494029045105,
+    "moved": -1.8731080293655396
+   },
+   "mid:reference": {
+    "clean": -1.2481470108032227,
+    "moved": -0.9980696439743042
+   },
+   "mid:random": {
+    "clean": -1.6232951879501343,
+    "moved": -1.748659372329712
+   },
+   "late:target": {
+    "clean": -1.4984962940216064,
+    "moved": -1.748659372329712
+   },
+   "late:reference": {
+    "clean": -1.4984947443008423,
+    "moved": -1.873282790184021
+   },
+   "late:random": {
+    "clean": -1.4984947443008423,
+    "moved": -1.8728605508804321
+   },
+   "all:target": {
+    "clean": -1.6232951879501343,
+    "moved": -1.748483657836914
+   },
+   "all:reference": {
+    "clean": -0.9983584880828857,
+    "moved": -0.8732975721359253
+   },
+   "all:random": {
+    "clean": -1.6234931945800781,
+    "moved": -1.748659372329712
+   }
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0008",
+   "early:target": {
+    "clean": -0.8683714866638184,
+    "moved": -0.7425211668014526
+   },
+   "early:reference": {
+    "clean": -0.8667152523994446,
+    "moved": -0.7415198087692261
+   },
+   "early:random": {
+    "clean": -0.8675042390823364,
+    "moved": -0.8665090799331665
+   },
+   "mid:target": {
+    "clean": -0.6176843643188477,
+    "moved": -0.9942721128463745
+   },
+   "mid:reference": {
+    "clean": -0.741721510887146,
+    "moved": -0.6144062280654907
+   },
+   "mid:random": {
+    "clean": -0.7441464066505432,
+    "moved": -0.7415227293968201
+   },
+   "late:target": {
+    "clean": -0.8667211532592773,
+    "moved": -0.866706371307373
+   },
+   "late:reference": {
+    "clean": -0.8675053119659424,
+    "moved": -0.742498517036438
+   },
+   "late:random": {
+    "clean": -0.8667184114456177,
+    "moved": -0.8656235337257385
+   },
+   "all:target": {
+    "clean": -0.7426807880401611,
+    "moved": -1.1185134649276733
+   },
+   "all:reference": {
+    "clean": -0.7417219877243042,
+    "moved": -0.4904114902019501
+   },
+   "all:random": {
+    "clean": -0.8654178380966187,
+    "moved": -0.7415186762809753
+   }
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0009",
+   "early:target": {
+    "clean": 2.1299939155578613,
+    "moved": 2.1281235218048096
+   },
+   "early:reference": {
+    "clean": 2.2549097537994385,
+    "moved": 2.004999876022339
+   },
+   "early:random": {
+    "clean": 1.376157522201538,
+    "moved": 1.1261142492294312
+   },
+   "mid:target": {
+    "clean": 1.6294177770614624,
+    "moved": 2.0062906742095947
+   },
+   "mid:reference": {
+    "clean": 1.0043461322784424,
+    "moved": 1.379349708557129
+   },
+   "mid:random": {
+    "clean": 2.033939838409424,
+    "moved": 2.0267345905303955
+   },
+   "late:target": {
+    "clean": 2.2549915313720703,
+    "moved": 2.00390625
+   },
+   "late:reference": {
+    "clean": 2.2549917697906494,
+    "moved": 2.1274397373199463
+   },
+   "late:random": {
+    "clean": 2.258037805557251,
+    "moved": 2.0062928199768066
+   },
+   "all:target": {
+    "clean": 1.506292700767517,
+    "moved": 2.1285364627838135
+   },
+   "all:reference": {
+    "clean": 0.8799216747283936,
+    "moved": 1.3794240951538086
+   },
+   "all:random": {
+    "clean": 1.1399579048156738,
+    "moved": 1.1355688571929932
+   }
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0000",
+   "early:target": {
+    "clean": 4.250471115112305,
+    "moved": 3.0002312660217285
+   },
+   "early:reference": {
+    "clean": 4.250533580780029,
+    "moved": 2.7507822513580322
+   },
+   "early:random": {
+    "clean": 3.8751060962677,
+    "moved": 2.62522292137146
+   },
+   "mid:target": {
+    "clean": 4.375245571136475,
+    "moved": 2.3757858276367188
+   },
+   "mid:reference": {
+    "clean": 1.50087571144104,
+    "moved": 2.0005276203155518
+   },
+   "mid:random": {
+    "clean": 4.251655101776123,
+    "moved": 3.0014679431915283
+   },
+   "late:target": {
+    "clean": 4.375315189361572,
+    "moved": 3.000523328781128
+   },
+   "late:reference": {
+    "clean": 4.250368118286133,
+    "moved": 3.0004093647003174
+   },
+   "late:random": {
+    "clean": 4.3754048347473145,
+    "moved": 3.0005240440368652
+   },
+   "all:target": {
+    "clean": 4.375245571136475,
+    "moved": 2.5008857250213623
+   },
+   "all:reference": {
+    "clean": 1.6256990432739258,
+    "moved": 1.8758924007415771
+   },
+   "all:random": {
+    "clean": 4.126125335693359,
+    "moved": 2.875905990600586
+   }
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0001",
+   "early:target": {
+    "clean": -0.6218447685241699,
+    "moved": -0.9948306083679199
+   },
+   "early:reference": {
+    "clean": -0.7468425035476685,
+    "moved": -0.9950447082519531
+   },
+   "early:random": {
+    "clean": -0.6218459606170654,
+    "moved": -1.1174818277359009
+   },
+   "mid:target": {
+    "clean": -0.3722156882286072,
+    "moved": -0.9954273700714111
+   },
+   "mid:reference": {
+    "clean": -0.6214221715927124,
+    "moved": -0.870619535446167
+   },
+   "mid:random": {
+    "clean": -0.6209526062011719,
+    "moved": -0.8698266744613647
+   },
+   "late:target": {
+    "clean": -0.7459580898284912,
+    "moved": -0.9959514141082764
+   },
+   "late:reference": {
+    "clean": -0.6223268508911133,
+    "moved": -0.9954272508621216
+   },
+   "late:random": {
+    "clean": -0.746842622756958,
+    "moved": -1.1204205751419067
+   },
+   "all:target": {
+    "clean": -0.4968315064907074,
+    "moved": -0.9954242706298828
+   },
+   "all:reference": {
+    "clean": -0.6225343942642212,
+    "moved": -0.87004554271698
+   },
+   "all:random": {
+    "clean": -0.6214188933372498,
+    "moved": -0.8675181865692139
+   }
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0002",
+   "early:target": {
+    "clean": 3.626554489135742,
+    "moved": 3.6259984970092773
+   },
+   "early:reference": {
+    "clean": 3.501555919647217,
+    "moved": 3.6263723373413086
+   },
+   "early:random": {
+    "clean": 3.1257057189941406,
+    "moved": 3.125457763671875
+   },
+   "mid:target": {
+    "clean": 1.2521743774414062,
+    "moved": 1.252457618713379
+   },
+   "mid:reference": {
+    "clean": 1.627657175064087,
+    "moved": 4.125258445739746
+   },
+   "mid:random": {
+    "clean": 3.5102763175964355,
+    "moved": 3.878058433532715
+   },
+   "late:target": {
+    "clean": 3.5021517276763916,
+    "moved": 3.5016798973083496
+   },
+   "late:reference": {
+    "clean": 3.377444267272949,
+    "moved": 3.6261308193206787
+   },
+   "late:random": {
+    "clean": 3.6269912719726562,
+    "moved": 3.626607894897461
+   },
+   "all:target": {
+    "clean": 1.0024566650390625,
+    "moved": 1.0017006397247314
+   },
+   "all:reference": {
+    "clean": 1.6270750761032104,
+    "moved": 4.000375270843506
+   },
+   "all:random": {
+    "clean": 3.383403778076172,
+    "moved": 3.131568670272827
+   }
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0003",
+   "early:target": {
+    "clean": 4.375509262084961,
+    "moved": 0.12746238708496094
+   },
+   "early:reference": {
+    "clean": 4.377604007720947,
+    "moved": 0.2544642686843872
+   },
+   "early:random": {
+    "clean": 4.1284589767456055,
+    "moved": 0.25547051429748535
+   },
+   "mid:target": {
+    "clean": 5.75433349609375,
+    "moved": 1.6426377296447754
+   },
+   "mid:reference": {
+    "clean": 0.7524007558822632,
+    "moved": -0.744133710861206
+   },
+   "mid:random": {
+    "clean": 4.377813339233398,
+    "moved": 0.6294561624526978
+   },
+   "late:target": {
+    "clean": 4.377913475036621,
+    "moved": 0.13047736883163452
+   },
+   "late:reference": {
+    "clean": 4.377912521362305,
+    "moved": 0.13161700963974
+   },
+   "late:random": {
+    "clean": 4.377696514129639,
+    "moved": 0.13047075271606445
+   },
+   "all:target": {
+    "clean": 6.126672267913818,
+    "moved": 1.8814464807510376
+   },
+   "all:reference": {
+    "clean": 1.003150224685669,
+    "moved": -0.7441182136535645
+   },
+   "all:random": {
+    "clean": 4.377762794494629,
+    "moved": 0.5054746866226196
+   }
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0004",
+   "early:target": {
+    "clean": -0.7449038028717041,
+    "moved": -1.4956817626953125
+   },
+   "early:reference": {
+    "clean": -0.7444791793823242,
+    "moved": -1.6206755638122559
+   },
+   "early:random": {
+    "clean": -0.6204993724822998,
+    "moved": -1.4954954385757446
+   },
+   "mid:target": {
+    "clean": 0.003954112529754639,
+    "moved": -0.9975046515464783
+   },
+   "mid:reference": {
+    "clean": -0.2451358437538147,
+    "moved": -1.36991286277771
+   },
+   "mid:random": {
+    "clean": -0.9944841861724854,
+    "moved": -1.7454882860183716
+   },
+   "late:target": {
+    "clean": -0.7449114322662354,
+    "moved": -1.496009111404419
+   },
+   "late:reference": {
+    "clean": -0.6199095249176025,
+    "moved": -1.620492696762085
+   },
+   "late:random": {
+    "clean": -0.6205052137374878,
+    "moved": -1.4959200620651245
+   },
+   "all:target": {
+    "clean": -0.2464982271194458,
+    "moved": -1.1227805614471436
+   },
+   "all:reference": {
+    "clean": -0.36979931592941284,
+    "moved": -1.3699145317077637
+   },
+   "all:random": {
+    "clean": -0.9954965114593506,
+    "moved": -1.6218183040618896
+   }
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0005",
+   "early:target": {
+    "clean": 1.87571382522583,
+    "moved": 1.6256684064865112
+   },
+   "early:reference": {
+    "clean": 2.1271674633026123,
+    "moved": 2.00180721282959
+   },
+   "early:random": {
+    "clean": 1.8756954669952393,
+    "moved": 1.6256186962127686
+   },
+   "mid:target": {
+    "clean": 3.381568193435669,
+    "moved": 3.2555594444274902
+   },
+   "mid:reference": {
+    "clean": 0.8761687278747559,
+    "moved": 0.8761671781539917
+   },
+   "mid:random": {
+    "clean": 2.7580478191375732,
+    "moved": 2.6372158527374268
+   },
+   "late:target": {
+    "clean": 2.1280691623687744,
+    "moved": 2.0023980140686035
+   },
+   "late:reference": {
+    "clean": 2.252166509628296,
+    "moved": 2.126692056655884
+   },
+   "late:random": {
+    "clean": 2.2525856494903564,
+    "moved": 2.0022871494293213
+   },
+   "all:target": {
+    "clean": 3.004018783569336,
+    "moved": 3.00313401222229
+   },
+   "all:reference": {
+    "clean": 0.6264996528625488,
+    "moved": 0.6264998912811279
+   },
+   "all:random": {
+    "clean": 2.629019260406494,
+    "moved": 2.3785433769226074
+   }
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0006",
+   "early:target": {
+    "clean": 1.631579041481018,
+    "moved": -0.49704432487487793
+   },
+   "early:reference": {
+    "clean": 1.6334511041641235,
+    "moved": -0.4975835680961609
+   },
+   "early:random": {
+    "clean": 1.6308144330978394,
+    "moved": -0.4975847601890564
+   },
+   "mid:target": {
+    "clean": 1.5066027641296387,
+    "moved": -0.49758464097976685
+   },
+   "mid:reference": {
+    "clean": 1.505817174911499,
+    "moved": -0.622383713722229
+   },
+   "mid:random": {
+    "clean": 1.5066040754318237,
+    "moved": -0.49758535623550415
+   },
+   "late:target": {
+    "clean": 1.6334511041641235,
+    "moved": -0.372813880443573
+   },
+   "late:reference": {
+    "clean": 1.6315786838531494,
+    "moved": -0.49726569652557373
+   },
+   "late:random": {
+    "clean": 1.6334494352340698,
+    "moved": -0.37227147817611694
+   },
+   "all:target": {
+    "clean": 1.63160240650177,
+    "moved": -0.49758464097976685
+   },
+   "all:reference": {
+    "clean": 1.3822987079620361,
+    "moved": -0.6220415830612183
+   },
+   "all:random": {
+    "clean": 1.6301387548446655,
+    "moved": -0.6225846409797668
+   }
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0007",
+   "early:target": {
+    "clean": 2.001835346221924,
+    "moved": 1.2513375282287598
+   },
+   "early:reference": {
+    "clean": 2.1262917518615723,
+    "moved": 1.376511812210083
+   },
+   "early:random": {
+    "clean": 2.1264607906341553,
+    "moved": 1.1273598670959473
+   },
+   "mid:target": {
+    "clean": 1.2521706819534302,
+    "moved": -0.37041646242141724
+   },
+   "mid:reference": {
+    "clean": 1.1266952753067017,
+    "moved": 0.5018916130065918
+   },
+   "mid:random": {
+    "clean": 2.0020740032196045,
+    "moved": 1.1271253824234009
+   },
+   "late:target": {
+    "clean": 2.126868486404419,
+    "moved": 1.00386381149292
+   },
+   "late:reference": {
+    "clean": 2.1264607906341553,
+    "moved": 1.25266695022583
+   },
+   "late:random": {
+    "clean": 2.1264586448669434,
+    "moved": 1.1276649236679077
+   },
+   "all:target": {
+    "clean": 1.128154993057251,
+    "moved": -0.36981379985809326
+   },
+   "all:reference": {
+    "clean": 1.1266930103302002,
+    "moved": 0.6276770830154419
+   },
+   "all:random": {
+    "clean": 2.0020761489868164,
+    "moved": 1.1276642084121704
+   }
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0008",
+   "early:target": {
+    "clean": 1.0018750429153442,
+    "moved": 1.2516989707946777
+   },
+   "early:reference": {
+    "clean": 1.1274007558822632,
+    "moved": 1.2516980171203613
+   },
+   "early:random": {
+    "clean": 1.0021246671676636,
+    "moved": 1.25150465965271
+   },
+   "mid:target": {
+    "clean": 1.1266573667526245,
+    "moved": 1.2521229982376099
+   },
+   "mid:reference": {
+    "clean": 0.8766618967056274,
+    "moved": 1.1265047788619995
+   },
+   "mid:random": {
+    "clean": 1.1277186870574951,
+    "moved": 1.376695156097412
+   },
+   "late:target": {
+    "clean": 1.0020325183868408,
+    "moved": 1.3766990900039673
+   },
+   "late:reference": {
+    "clean": 1.1265002489089966,
+    "moved": 1.2517001628875732
+   },
+   "late:random": {
+    "clean": 1.1268742084503174,
+    "moved": 1.3766926527023315
+   },
+   "all:target": {
+    "clean": 1.1266992092132568,
+    "moved": 1.252124547958374
+   },
+   "all:reference": {
+    "clean": 0.7521275281906128,
+    "moved": 1.0017013549804688
+   },
+   "all:random": {
+    "clean": 1.1266999244689941,
+    "moved": 1.2519240379333496
+   }
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0009",
+   "early:target": {
+    "clean": 1.5016846656799316,
+    "moved": -0.8714250922203064
+   },
+   "early:reference": {
+    "clean": 1.5012612342834473,
+    "moved": -0.7476429343223572
+   },
+   "early:random": {
+    "clean": 1.6262606382369995,
+    "moved": -0.8722151517868042
+   },
+   "mid:target": {
+    "clean": 1.5014270544052124,
+    "moved": -0.8704279661178589
+   },
+   "mid:reference": {
+    "clean": -0.3718307614326477,
+    "moved": -1.1209617853164673
+   },
+   "mid:random": {
+    "clean": 1.3761157989501953,
+    "moved": -0.7472190856933594
+   },
+   "late:target": {
+    "clean": 1.5012619495391846,
+    "moved": -0.7473281025886536
+   },
+   "late:reference": {
+    "clean": 1.6258866786956787,
+    "moved": -0.8714282512664795
+   },
+   "late:random": {
+    "clean": 1.5014265775680542,
+    "moved": -0.9959553480148315
+   },
+   "all:target": {
+    "clean": 1.501137375831604,
+    "moved": -0.8714361190795898
+   },
+   "all:reference": {
+    "clean": -0.2464110255241394,
+    "moved": -1.120957374572754
+   },
+   "all:random": {
+    "clean": 1.2514293193817139,
+    "moved": -0.8718392848968506
+   }
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0000",
+   "early:target": {
+    "clean": 5.488243579864502,
+    "moved": -0.11000180244445801
+   },
+   "early:reference": {
+    "clean": 5.239439010620117,
+    "moved": -0.10999494791030884
+   },
+   "early:random": {
+    "clean": 5.361735820770264,
+    "moved": -0.10999643802642822
+   },
+   "mid:target": {
+    "clean": 3.8719446659088135,
+    "moved": 0.14639824628829956
+   },
+   "mid:reference": {
+    "clean": 4.49503231048584,
+    "moved": 0.011784851551055908
+   },
+   "mid:random": {
+    "clean": 5.7287397384643555,
+    "moved": 0.016891956329345703
+   },
+   "late:target": {
+    "clean": 5.356143951416016,
+    "moved": -0.22869586944580078
+   },
+   "late:reference": {
+    "clean": 5.483283519744873,
+    "moved": -0.11169511079788208
+   },
+   "late:random": {
+    "clean": 5.486732482910156,
+    "moved": -0.10999494791030884
+   },
+   "all:target": {
+    "clean": 3.9948973655700684,
+    "moved": 0.14401918649673462
+   },
+   "all:reference": {
+    "clean": 4.2444024085998535,
+    "moved": 0.009400784969329834
+   },
+   "all:random": {
+    "clean": 5.606142044067383,
+    "moved": -0.10370004177093506
+   }
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0001",
+   "early:target": {
+    "clean": 3.60097599029541,
+    "moved": 2.3907630443573
+   },
+   "early:reference": {
+    "clean": 3.8192312717437744,
+    "moved": 2.6445326805114746
+   },
+   "early:random": {
+    "clean": 3.6009790897369385,
+    "moved": 2.265768051147461
+   },
+   "mid:target": {
+    "clean": 1.7974193096160889,
+    "moved": 1.6675013303756714
+   },
+   "mid:reference": {
+    "clean": 3.603313684463501,
+    "moved": 2.15486741065979
+   },
+   "mid:random": {
+    "clean": 3.6249890327453613,
+    "moved": 2.5000195503234863
+   },
+   "late:target": {
+    "clean": 3.4615471363067627,
+    "moved": 2.1250159740448
+   },
+   "late:reference": {
+    "clean": 3.7499728202819824,
+    "moved": 2.6445274353027344
+   },
+   "late:random": {
+    "clean": 3.669710636138916,
+    "moved": 2.396679401397705
+   },
+   "all:target": {
+    "clean": 0.9019976854324341,
+    "moved": 0.7882689237594604
+   },
+   "all:reference": {
+    "clean": 3.6054553985595703,
+    "moved": 2.0267350673675537
+   },
+   "all:random": {
+    "clean": 3.041821241378784,
+    "moved": 1.7821444272994995
+   }
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0002",
+   "early:target": {
+    "clean": 6.230068683624268,
+    "moved": 6.477506637573242
+   },
+   "early:reference": {
+    "clean": 5.861490249633789,
+    "moved": 6.112449645996094
+   },
+   "early:random": {
+    "clean": 6.111170291900635,
+    "moved": 6.474630832672119
+   },
+   "mid:target": {
+    "clean": -0.6174790859222412,
+    "moved": -0.7415047883987427
+   },
+   "mid:reference": {
+    "clean": 4.624993801116943,
+    "moved": 4.7381062507629395
+   },
+   "mid:random": {
+    "clean": 5.948349952697754,
+    "moved": 6.2040324211120605
+   },
+   "late:target": {
+    "clean": 5.984485149383545,
+    "moved": 6.468337535858154
+   },
+   "late:reference": {
+    "clean": 6.236189365386963,
+    "moved": 6.482479572296143
+   },
+   "late:random": {
+    "clean": 6.230086803436279,
+    "moved": 6.605073928833008
+   },
+   "all:target": {
+    "clean": -0.744240403175354,
+    "moved": -0.8664790391921997
+   },
+   "all:reference": {
+    "clean": 3.7530555725097656,
+    "moved": 3.5000033378601074
+   },
+   "all:random": {
+    "clean": 6.093079090118408,
+    "moved": 6.329030990600586
+   }
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0003",
+   "early:target": {
+    "clean": 4.244902610778809,
+    "moved": 2.877131223678589
+   },
+   "early:reference": {
+    "clean": 3.9976110458374023,
+    "moved": 3.000014066696167
+   },
+   "early:random": {
+    "clean": 3.50000262260437,
+    "moved": 2.37664794921875
+   },
+   "mid:target": {
+    "clean": 3.9972991943359375,
+    "moved": 2.8777217864990234
+   },
+   "mid:reference": {
+    "clean": 3.376662492752075,
+    "moved": 3.0000152587890625
+   },
+   "mid:random": {
+    "clean": 4.42780065536499,
+    "moved": 3.000011682510376
+   },
+   "late:target": {
+    "clean": 4.125003337860107,
+    "moved": 2.8795299530029297
+   },
+   "late:reference": {
+    "clean": 4.369900226593018,
+    "moved": 3.125012159347534
+   },
+   "late:random": {
+    "clean": 4.371546745300293,
+    "moved": 3.2469565868377686
+   },
+   "all:target": {
+    "clean": 3.8750040531158447,
+    "moved": 2.629528522491455
+   },
+   "all:reference": {
+    "clean": 3.128127336502075,
+    "moved": 2.8768866062164307
+   },
+   "all:random": {
+    "clean": 3.374997138977051,
+    "moved": 2.166203022003174
+   }
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0004",
+   "early:target": {
+    "clean": 4.374998569488525,
+    "moved": 3.999997138977051
+   },
+   "early:reference": {
+    "clean": 3.1261279582977295,
+    "moved": 2.625880479812622
+   },
+   "early:random": {
+    "clean": 4.499509811401367,
+    "moved": 3.6255412101745605
+   },
+   "mid:target": {
+    "clean": 1.6352821588516235,
+    "moved": 2.630763053894043
+   },
+   "mid:reference": {
+    "clean": 0.17112886905670166,
+    "moved": 0.15855711698532104
+   },
+   "mid:random": {
+    "clean": 4.3749871253967285,
+    "moved": 3.848468065261841
+   },
+   "late:target": {
+    "clean": 4.499993801116943,
+    "moved": 4.0011372566223145
+   },
+   "late:reference": {
+    "clean": 4.624988079071045,
+    "moved": 4.251644611358643
+   },
+   "late:random": {
+    "clean": 4.499993801116943,
+    "moved": 3.9999961853027344
+   },
+   "all:target": {
+    "clean": 1.2590996026992798,
+    "moved": 2.384091377258301
+   },
+   "all:reference": {
+    "clean": -0.6981854438781738,
+    "moved": -0.6981854438781738
+   },
+   "all:random": {
+    "clean": 4.029204368591309,
+    "moved": 3.3749849796295166
+   }
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0005",
+   "early:target": {
+    "clean": 1.8773490190505981,
+    "moved": 1.8771172761917114
+   },
+   "early:reference": {
+    "clean": 1.6264681816101074,
+    "moved": 1.627456784248352
+   },
+   "early:random": {
+    "clean": 1.8780088424682617,
+    "moved": 1.877658486366272
+   },
+   "mid:target": {
+    "clean": -0.7475649118423462,
+    "moved": -0.8732577562332153
+   },
+   "mid:reference": {
+    "clean": -0.3704357147216797,
+    "moved": -0.24597012996673584
+   },
+   "mid:random": {
+    "clean": 2.003007411956787,
+    "moved": 2.002114772796631
+   },
+   "late:target": {
+    "clean": 1.3781379461288452,
+    "moved": 1.502347707748413
+   },
+   "late:reference": {
+    "clean": 1.5023454427719116,
+    "moved": 1.5018303394317627
+   },
+   "late:random": {
+    "clean": 2.003401279449463,
+    "moved": 2.002655267715454
+   },
+   "all:target": {
+    "clean": -0.872570276260376,
+    "moved": -1.1228349208831787
+   },
+   "all:reference": {
+    "clean": -0.9964348673820496,
+    "moved": -0.9948252439498901
+   },
+   "all:random": {
+    "clean": 2.0016531944274902,
+    "moved": 2.00186824798584
+   }
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0006",
+   "early:target": {
+    "clean": 0.002733469009399414,
+    "moved": 0.8841240406036377
+   },
+   "early:reference": {
+    "clean": 0.12693816423416138,
+    "moved": 0.5072610378265381
+   },
+   "early:random": {
+    "clean": 0.12808871269226074,
+    "moved": 0.8822518587112427
+   },
+   "mid:target": {
+    "clean": 0.6277865767478943,
+    "moved": 1.5057893991470337
+   },
+   "mid:reference": {
+    "clean": -0.49252402782440186,
+    "moved": -0.9779535531997681
+   },
+   "mid:random": {
+    "clean": -0.2475142478942871,
+    "moved": 0.25715821981430054
+   },
+   "late:target": {
+    "clean": 0.0021436214447021484,
+    "moved": 0.7591381072998047
+   },
+   "late:reference": {
+    "clean": -0.12333142757415771,
+    "moved": 0.3845328092575073
+   },
+   "late:random": {
+    "clean": 0.002418696880340576,
+    "moved": 0.8814181089401245
+   },
+   "all:target": {
+    "clean": 0.6274722814559937,
+    "moved": 1.3831888437271118
+   },
+   "all:reference": {
+    "clean": -0.9955394268035889,
+    "moved": -1.102953314781189
+   },
+   "all:random": {
+    "clean": -0.24785590171813965,
+    "moved": 0.008463561534881592
+   }
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0007",
+   "early:target": {
+    "clean": 2.8805744647979736,
+    "moved": 3.3800106048583984
+   },
+   "early:reference": {
+    "clean": 2.7544384002685547,
+    "moved": 3.131305456161499
+   },
+   "early:random": {
+    "clean": 2.6284050941467285,
+    "moved": 3.0027077198028564
+   },
+   "mid:target": {
+    "clean": 1.878413200378418,
+    "moved": 2.2535648345947266
+   },
+   "mid:reference": {
+    "clean": 0.37903541326522827,
+    "moved": 0.380687415599823
+   },
+   "mid:random": {
+    "clean": 2.2769782543182373,
+    "moved": 3.026970148086548
+   },
+   "late:target": {
+    "clean": 3.0056660175323486,
+    "moved": 3.132133722305298
+   },
+   "late:reference": {
+    "clean": 2.5056676864624023,
+    "moved": 2.7556653022766113
+   },
+   "late:random": {
+    "clean": 3.1290087699890137,
+    "moved": 3.3790087699890137
+   },
+   "all:target": {
+    "clean": 1.6288692951202393,
+    "moved": 2.2551796436309814
+   },
+   "all:reference": {
+    "clean": -0.37192046642303467,
+    "moved": -0.3710591793060303
+   },
+   "all:random": {
+    "clean": 2.024048328399658,
+    "moved": 2.6463820934295654
+   }
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0008",
+   "early:target": {
+    "clean": 4.125011444091797,
+    "moved": 0.5035893321037292
+   },
+   "early:reference": {
+    "clean": 4.001475811004639,
+    "moved": 0.5031732320785522
+   },
+   "early:random": {
+    "clean": 3.8781304359436035,
+    "moved": 0.5040638446807861
+   },
+   "mid:target": {
+    "clean": -0.7447850704193115,
+    "moved": 0.1295960545539856
+   },
+   "mid:reference": {
+    "clean": -0.4959332346916199,
+    "moved": -1.7447962760925293
+   },
+   "mid:random": {
+    "clean": 4.248353004455566,
+    "moved": 0.5035893321037292
+   },
+   "late:target": {
+    "clean": 4.002124786376953,
+    "moved": 0.37809520959854126
+   },
+   "late:reference": {
+    "clean": 3.6295156478881836,
+    "moved": 0.12947505712509155
+   },
+   "late:random": {
+    "clean": 4.0016655921936035,
+    "moved": 0.6277972459793091
+   },
+   "all:target": {
+    "clean": -0.7447885274887085,
+    "moved": 0.12948650121688843
+   },
+   "all:reference": {
+    "clean": -0.8699201345443726,
+    "moved": -1.9924792051315308
+   },
+   "all:random": {
+    "clean": 4.0016655921936035,
+    "moved": 0.5035966634750366
+   }
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0009",
+   "early:target": {
+    "clean": 2.8795225620269775,
+    "moved": 1.8805732727050781
+   },
+   "early:reference": {
+    "clean": 3.1271255016326904,
+    "moved": 1.8813061714172363
+   },
+   "early:random": {
+    "clean": 3.127126932144165,
+    "moved": 2.0063040256500244
+   },
+   "mid:target": {
+    "clean": 2.5072340965270996,
+    "moved": 0.883476734161377
+   },
+   "mid:reference": {
+    "clean": 4.247437000274658,
+    "moved": 3.5044243335723877
+   },
+   "mid:random": {
+    "clean": 2.8795199394226074,
+    "moved": 1.8824471235275269
+   },
+   "late:target": {
+    "clean": 3.0024099349975586,
+    "moved": 1.3885340690612793
+   },
+   "late:reference": {
+    "clean": 3.002124309539795,
+    "moved": 1.8805756568908691
+   },
+   "late:random": {
+    "clean": 3.0045201778411865,
+    "moved": 1.7574503421783447
+   },
+   "all:target": {
+    "clean": 2.506404161453247,
+    "moved": 0.7608401775360107
+   },
+   "all:reference": {
+    "clean": 4.2481255531311035,
+    "moved": 3.3800063133239746
+   },
+   "all:random": {
+    "clean": 2.7545218467712402,
+    "moved": 1.881306529045105
+   }
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0000",
+   "early:target": {
+    "clean": 0.27404868602752686,
+    "moved": 1.1440300941467285
+   },
+   "early:reference": {
+    "clean": 0.2770181894302368,
+    "moved": 1.0339680910110474
+   },
+   "early:random": {
+    "clean": 0.2770175337791443,
+    "moved": 1.1520028114318848
+   },
+   "mid:target": {
+    "clean": 1.5126302242279053,
+    "moved": 2.375001907348633
+   },
+   "mid:reference": {
+    "clean": 0.02396833896636963,
+    "moved": -0.224808931350708
+   },
+   "mid:random": {
+    "clean": 0.6419559717178345,
+    "moved": 1.2839653491973877
+   },
+   "late:target": {
+    "clean": 0.2740429639816284,
+    "moved": 1.1519989967346191
+   },
+   "late:reference": {
+    "clean": 0.15534669160842896,
+    "moved": 1.155292272567749
+   },
+   "late:random": {
+    "clean": 0.2770155072212219,
+    "moved": 1.019031047821045
+   },
+   "all:target": {
+    "clean": 1.511281132698059,
+    "moved": 2.499999761581421
+   },
+   "all:reference": {
+    "clean": 0.1440035104751587,
+    "moved": -0.228704571723938
+   },
+   "all:random": {
+    "clean": 0.648917555809021,
+    "moved": 1.2803051471710205
+   }
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0001",
+   "early:target": {
+    "clean": 6.15344762802124,
+    "moved": 5.897467136383057
+   },
+   "early:reference": {
+    "clean": 5.964140892028809,
+    "moved": 5.655893802642822
+   },
+   "early:random": {
+    "clean": 6.01570987701416,
+    "moved": 5.838501930236816
+   },
+   "mid:target": {
+    "clean": 1.4255625009536743,
+    "moved": 1.2047905921936035
+   },
+   "mid:reference": {
+    "clean": 3.7792105674743652,
+    "moved": 3.5672926902770996
+   },
+   "mid:random": {
+    "clean": 6.431978225708008,
+    "moved": 6.279479026794434
+   },
+   "late:target": {
+    "clean": 5.964139461517334,
+    "moved": 5.8527140617370605
+   },
+   "late:reference": {
+    "clean": 6.009525299072266,
+    "moved": 5.943685531616211
+   },
+   "late:random": {
+    "clean": 6.110503673553467,
+    "moved": 6.140478134155273
+   },
+   "all:target": {
+    "clean": 0.8087867498397827,
+    "moved": 0.6662508249282837
+   },
+   "all:reference": {
+    "clean": 3.5321099758148193,
+    "moved": 3.4168291091918945
+   },
+   "all:random": {
+    "clean": 6.273982048034668,
+    "moved": 6.266932487487793
+   }
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0002",
+   "early:target": {
+    "clean": 4.124997615814209,
+    "moved": 3.876462936401367
+   },
+   "early:reference": {
+    "clean": 4.248343467712402,
+    "moved": 3.7521169185638428
+   },
+   "early:random": {
+    "clean": 4.249995231628418,
+    "moved": 4.001652717590332
+   },
+   "mid:target": {
+    "clean": 3.8749983310699463,
+    "moved": 3.8768696784973145
+   },
+   "mid:reference": {
+    "clean": 3.8739893436431885,
+    "moved": 3.3750009536743164
+   },
+   "mid:random": {
+    "clean": 4.248342037200928,
+    "moved": 4.001461029052734
+   },
+   "late:target": {
+    "clean": 4.248342037200928,
+    "moved": 4.001652240753174
+   },
+   "late:reference": {
+    "clean": 4.124997138977051,
+    "moved": 3.8764612674713135
+   },
+   "late:random": {
+    "clean": 4.249996185302734,
+    "moved": 3.8781161308288574
+   },
+   "all:target": {
+    "clean": 3.7518692016601562,
+    "moved": 3.7499983310699463
+   },
+   "all:reference": {
+    "clean": 3.873988389968872,
+    "moved": 3.1277565956115723
+   },
+   "all:random": {
+    "clean": 4.124996662139893,
+    "moved": 3.99999737739563
+   }
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0003",
+   "early:target": {
+    "clean": 5.595724582672119,
+    "moved": 5.541160583496094
+   },
+   "early:reference": {
+    "clean": 5.233032703399658,
+    "moved": 5.124950885772705
+   },
+   "early:random": {
+    "clean": 5.704559803009033,
+    "moved": 5.422381401062012
+   },
+   "mid:target": {
+    "clean": 4.758937358856201,
+    "moved": 5.980681896209717
+   },
+   "mid:reference": {
+    "clean": 1.0309274196624756,
+    "moved": 4.506391525268555
+   },
+   "mid:random": {
+    "clean": 5.124968528747559,
+    "moved": 5.605691432952881
+   },
+   "late:target": {
+    "clean": 5.39663028717041,
+    "moved": 5.721480369567871
+   },
+   "late:reference": {
+    "clean": 5.545610427856445,
+    "moved": 5.622988224029541
+   },
+   "late:random": {
+    "clean": 5.624948978424072,
+    "moved": 5.730682373046875
+   },
+   "all:target": {
+    "clean": 4.382075309753418,
+    "moved": 5.6837077140808105
+   },
+   "all:reference": {
+    "clean": 0.09411436319351196,
+    "moved": 3.6108617782592773
+   },
+   "all:random": {
+    "clean": 4.930703639984131,
+    "moved": 5.447161674499512
+   }
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0004",
+   "early:target": {
+    "clean": 5.55048131942749,
+    "moved": 2.5141067504882812
+   },
+   "early:reference": {
+    "clean": 5.43477725982666,
+    "moved": 2.499998092651367
+   },
+   "early:random": {
+    "clean": 5.564942359924316,
+    "moved": 2.624992847442627
+   },
+   "mid:target": {
+    "clean": 4.591675758361816,
+    "moved": 1.6552932262420654
+   },
+   "mid:reference": {
+    "clean": 3.4999911785125732,
+    "moved": 1.5168566703796387
+   },
+   "mid:random": {
+    "clean": 5.417231559753418,
+    "moved": 2.6425485610961914
+   },
+   "late:target": {
+    "clean": 5.300482749938965,
+    "moved": 2.2675468921661377
+   },
+   "late:reference": {
+    "clean": 5.322148323059082,
+    "moved": 2.2657434940338135
+   },
+   "late:random": {
+    "clean": 5.526480674743652,
+    "moved": 2.3907506465911865
+   },
+   "all:target": {
+    "clean": 4.249977111816406,
+    "moved": 1.4019935131072998
+   },
+   "all:reference": {
+    "clean": 3.374986410140991,
+    "moved": 1.1519627571105957
+   },
+   "all:random": {
+    "clean": 5.31495475769043,
+    "moved": 2.7499938011169434
+   }
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0005",
+   "early:target": {
+    "clean": 1.6700444221496582,
+    "moved": -1.624814510345459
+   },
+   "early:reference": {
+    "clean": 1.5335521697998047,
+    "moved": -1.735668659210205
+   },
+   "early:random": {
+    "clean": 1.5474212169647217,
+    "moved": -1.481183648109436
+   },
+   "mid:target": {
+    "clean": 1.4690974950790405,
+    "moved": -0.9215465784072876
+   },
+   "mid:reference": {
+    "clean": 1.250666856765747,
+    "moved": -0.7363617420196533
+   },
+   "mid:random": {
+    "clean": 1.5870126485824585,
+    "moved": -1.310368299484253
+   },
+   "late:target": {
+    "clean": 1.5222623348236084,
+    "moved": -1.7736072540283203
+   },
+   "late:reference": {
+    "clean": 1.5566821098327637,
+    "moved": -1.7735798358917236
+   },
+   "late:random": {
+    "clean": 1.6405463218688965,
+    "moved": -1.6372058391571045
+   },
+   "all:target": {
+    "clean": 1.4539251327514648,
+    "moved": -1.046547532081604
+   },
+   "all:reference": {
+    "clean": 1.1891164779663086,
+    "moved": -0.5883914828300476
+   },
+   "all:random": {
+    "clean": 1.7631418704986572,
+    "moved": -1.0459598302841187
+   }
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0006",
+   "early:target": {
+    "clean": -0.23232614994049072,
+    "moved": -0.7304244637489319
+   },
+   "early:reference": {
+    "clean": -0.3685310482978821,
+    "moved": -0.49266546964645386
+   },
+   "early:random": {
+    "clean": -0.357696533203125,
+    "moved": -0.7300163507461548
+   },
+   "mid:target": {
+    "clean": 0.15309429168701172,
+    "moved": 0.7903928756713867
+   },
+   "mid:reference": {
+    "clean": -0.14872491359710693,
+    "moved": -0.527773380279541
+   },
+   "mid:random": {
+    "clean": -0.22793036699295044,
+    "moved": -0.85835862159729
+   },
+   "late:target": {
+    "clean": -0.35770440101623535,
+    "moved": -0.7279094457626343
+   },
+   "late:reference": {
+    "clean": -0.22792339324951172,
+    "moved": -0.5995654463768005
+   },
+   "late:random": {
+    "clean": -0.357702374458313,
+    "moved": -0.7304285764694214
+   },
+   "all:target": {
+    "clean": 0.14750909805297852,
+    "moved": 0.9019753336906433
+   },
+   "all:reference": {
+    "clean": 0.050912559032440186,
+    "moved": -0.4082162380218506
+   },
+   "all:random": {
+    "clean": -0.10733181238174438,
+    "moved": -0.8576606512069702
+   }
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0007",
+   "early:target": {
+    "clean": -1.3106149435043335,
+    "moved": -1.6926307678222656
+   },
+   "early:reference": {
+    "clean": -1.4120432138442993,
+    "moved": -1.685600996017456
+   },
+   "early:random": {
+    "clean": -1.0979455709457397,
+    "moved": -1.353771686553955
+   },
+   "mid:target": {
+    "clean": -0.43493664264678955,
+    "moved": -0.418559730052948
+   },
+   "mid:reference": {
+    "clean": -1.302823781967163,
+    "moved": -1.4482510089874268
+   },
+   "mid:random": {
+    "clean": -0.5604092478752136,
+    "moved": -0.7486205101013184
+   },
+   "late:target": {
+    "clean": -1.3296267986297607,
+    "moved": -1.69894540309906
+   },
+   "late:reference": {
+    "clean": -1.3176453113555908,
+    "moved": -1.6926462650299072
+   },
+   "late:random": {
+    "clean": -1.2870690822601318,
+    "moved": -1.5528113842010498
+   },
+   "all:target": {
+    "clean": -0.5606459975242615,
+    "moved": -0.4271518588066101
+   },
+   "all:reference": {
+    "clean": -1.1849050521850586,
+    "moved": -1.6926453113555908
+   },
+   "all:random": {
+    "clean": -0.28412067890167236,
+    "moved": -0.43122684955596924
+   }
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0008",
+   "early:target": {
+    "clean": 1.4113259315490723,
+    "moved": 2.040370464324951
+   },
+   "early:reference": {
+    "clean": 1.4158815145492554,
+    "moved": 1.9266407489776611
+   },
+   "early:random": {
+    "clean": 1.420278787612915,
+    "moved": 1.801642894744873
+   },
+   "mid:target": {
+    "clean": 1.6613184213638306,
+    "moved": 2.409069299697876
+   },
+   "mid:reference": {
+    "clean": 2.2959601879119873,
+    "moved": 3.162989377975464
+   },
+   "mid:random": {
+    "clean": 1.4072452783584595,
+    "moved": 1.9109103679656982
+   },
+   "late:target": {
+    "clean": 1.4158809185028076,
+    "moved": 1.9158697128295898
+   },
+   "late:reference": {
+    "clean": 1.4158798456192017,
+    "moved": 2.035909414291382
+   },
+   "late:random": {
+    "clean": 1.4158811569213867,
+    "moved": 2.035910129547119
+   },
+   "all:target": {
+    "clean": 1.6533453464508057,
+    "moved": 2.409064531326294
+   },
+   "all:reference": {
+    "clean": 2.170342445373535,
+    "moved": 3.0600194931030273
+   },
+   "all:random": {
+    "clean": 1.4113287925720215,
+    "moved": 1.915377140045166
+   }
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0009",
+   "early:target": {
+    "clean": 3.499967098236084,
+    "moved": -0.431566059589386
+   },
+   "early:reference": {
+    "clean": 3.461541175842285,
+    "moved": -0.45381808280944824
+   },
+   "early:random": {
+    "clean": 3.3749630451202393,
+    "moved": -0.4481287896633148
+   },
+   "mid:target": {
+    "clean": 2.3827667236328125,
+    "moved": 0.060968995094299316
+   },
+   "mid:reference": {
+    "clean": 2.9509332180023193,
+    "moved": -0.8528389930725098
+   },
+   "mid:random": {
+    "clean": 3.7525384426116943,
+    "moved": 0.1830815076828003
+   },
+   "late:target": {
+    "clean": 3.454587697982788,
+    "moved": -0.5143673419952393
+   },
+   "late:reference": {
+    "clean": 3.5453433990478516,
+    "moved": -0.43158435821533203
+   },
+   "late:random": {
+    "clean": 3.538386821746826,
+    "moved": -0.4084348678588867
+   },
+   "all:target": {
+    "clean": 1.852754831314087,
+    "moved": -0.28343653678894043
+   },
+   "all:reference": {
+    "clean": 2.8365564346313477,
+    "moved": -0.7518450021743774
+   },
+   "all:random": {
+    "clean": 3.489016056060791,
+    "moved": 0.08856093883514404
+   }
+  }
+ ]
+}

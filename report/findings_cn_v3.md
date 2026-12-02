@@ -96,6 +96,19 @@ confirm 集（图像级隔离）复现同样的方向：base 0.619 → full 0.73
 - 残差化后关系 AUC：base 0.408 → full 0.511，说明 full 的关系信号有一部分可由坐标解释，但仍有超出坐标的残余。
 - 这与行为层一致：QP 0.627→0.725；也解释了为什么 LoRA 两塔都改——视觉塔提供坐标，文本后层把坐标与关系组合成答案。
 
+**SFT 后的 attention 与因果中介（新补）：**
+
+| 干预 | base | full |
+|---|---:|---:|
+| knockout all:target 偏好 | 0.633 | 0.567 |
+| knockout all:random 对照 | 0.700 | 0.617 |
+| CMA L15 median R | **0.499** | **0.336** |
+| CMA L17 median R | 0.212 | 0.197 |
+
+- full 的 target/参照 knockout **仍然不比随机 knockout 更伤**（all:target 0.567 vs random 0.617）。SFT 没有把答案更多地路由到 text→object attention 上。
+- CMA 的 L15 中介从 0.499 **降到** 0.336。SFT 后 RC 对比更分散，不再集中在一个层。
+- 所以 SFT 的提升主要在**表征可读性与后层几何**，不在 attention 路由或单层中介。这也解释了为什么“找关系 head / 放大 attention”一直不奏效。
+
 ## 5. 训练：数据格式比损失更重要
 
 修正标签后，重新训练一个 label-aware 的 pairwise adapter（`qp_pair2`，1500 步）：
