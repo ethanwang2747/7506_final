@@ -372,13 +372,13 @@ clean = 原图，corrupted = 参照物移到另一侧；把 clean 的 o_proj 输
 
 | adapter | QP pair pref | QP acc | QP AUC | 自然 AUC | RC 特异性 gap |
 |---|---:|---:|---:|---:|---:|
-| qp_pair（pairwise） | **1.000** | 0.503 | 0.508 | 0.527 | −0.033 |
-| qp_ce（CE） | 0.502 | 0.690 | 0.754 | 0.768 | 待补 |
+| qp_pair（pairwise） | **1.000** | 0.503 | 0.508 | 0.527（same 0.553 / diff 0.508） | −0.033 |
+| qp_ce（CE） | 0.502 | 0.690 | 0.754 | 0.768（same 0.667 / diff 0.836） | 待补 |
 
 读法：
 
 - **pairwise 把同图排序做到完美**：480 对全部 `m_true > m_opp`，方向准确率 1.000。CE 停在 0.502。
-- **但 pairwise 把绝对 yes/no 校准弄坏了**：平均 margin 差 14.3（log-odds），两个问题都被推到很高的分数，阈值 0 失效；因此 QP accuracy 0.503、自然 AUC 0.527。RC 的 hflip/vflip 都响应（−0.98/−0.97），没有水平特异性，翻转率 0。
+- **但 pairwise 把绝对 yes/no 校准弄坏了**：平均 margin 差 14.3（log-odds），两个问题都被推到很高的分数，阈值 0 失效；因此 QP accuracy 0.503、自然 AUC 0.527。这个下降是**均匀的**（same-half 0.553、diff-half 0.508），不是只丢了一侧。RC 的 hflip/vflip 都响应（−0.98/−0.97），没有水平特异性，翻转率 0。
 - **CE 正好相反**：yes/no 校准保住了（QP acc 0.690、自然 AUC 0.768），但同图排序仍是随机（0.502）。
 - 这是一个干净的**双分离**：`比较` 与 `绝对 yes/no 决策` 可以由不同目标分别优化，原来的 SFT 只优化了后者。
 
