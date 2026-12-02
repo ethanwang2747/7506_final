@@ -47,6 +47,10 @@ before 2026-12-02 were wrong. The corrected numbers are below; see
 | SFT makes the relation linearly readable | decision-token relation probe 0.594 -> 0.754; coordinate R^2 0.03 -> 0.31; XOR 0.544 -> 0.652 | `extract_all_layers.py --adapter`, `rel_decomp.py` |
 | SFT changes late-layer geometry, not routing | CKA 0.74-0.93 for L1-17, 0.42-0.49 for L19-23; knockout still non-specific; L15 mediation 0.499 -> 0.336 | `cka_compare.py`, `stage1_attention_knockout.py --adapter`, `stage2_head_cma.py --adapter` |
 | Front/back is a cleaner scene-understanding probe | 2D proxy 0.667; base 0.661, full 0.792, Qwen 0.899 (168 pairs, human annotations) | `build_frontback_qp.py`, `frontback_proxy.py` |
+| Token budget is a causal lever | SmolVLM split 0.627 -> 0.715; full split 0.715 (no gain on top of SFT); Qwen 165 -> 81 tokens: QP 0.742 -> 0.673, front/back 0.899 -> 0.875 | `eval_qpairs.py --splitting`, `qwen_qp_blank.py --max-pixels` |
+| SFT amplifies an existing relation direction | base-trained probe transfers to full at L15 with AUC 0.705 (base itself 0.561); full-trained to base 0.582 | `probe_transfer.py` |
+| The relation code is distributed | patching top-1 PCA direction at L15 recovers R 0.006 (base) / 0.122 (SFT); top-16 ~0.33; full space 0.499 / 0.336 | `subspace_patch.py` |
+| Attention looks but is not necessary | target mass 0.44/0.48 vs random 0.22 at L15, yet knockout is no worse than random | `attention_mass.py` |
 | LoRA changes both towers | 96 text tensors + 108 vision tensors; cross-task subspace cosine 0.19 vs random 0.05 | `lora_profile.py` |
 | Input cues do not fix it | boxes 0.610 vs 0.615; dual crop 0.660 vs random-box 0.633 | `input_cue.py` |
 
@@ -75,6 +79,13 @@ bash experiments/run_confirm.sh
 .venv/bin/python experiments/cka_compare.py
 .venv/bin/python experiments/build_frontback_qp.py
 .venv/bin/python experiments/frontback_proxy.py
+.venv/bin/python experiments/probe_transfer.py
+.venv/bin/python experiments/cka_heatmap.py
+.venv/bin/python experiments/latent_factors.py
+.venv/bin/python experiments/attention_mass.py --tag base
+.venv/bin/python experiments/subspace_patch.py --tag base
+.venv/bin/python experiments/eval_qpairs.py --pairs data/derived/spatial_qpairs_test.jsonl --splitting --batch-size 2 --tag split_base
+.venv/bin/python experiments/qwen_qp_blank.py --model models/Qwen2-VL-2B-Instruct --max-pixels 63504 --out results/other_vlm/qwen2vl_2b_qp_81tok.json
 ```
 
 ## Repository layout
