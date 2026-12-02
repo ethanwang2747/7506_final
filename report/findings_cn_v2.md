@@ -11,6 +11,10 @@
 
 ![诊断总览](../results/figures/diagnostics_dashboard.png)
 
+![Stage 3 汇总](../results/figures/stage3_summary.png)
+
+**Stage 3 一句话**：自然题 AUC 从 0.600 升到 0.799，同图换问句偏好却从 0.615 掉到 0.492；SFT 学会的是“两问答案相反”（一致性 0.237→0.660），不是“哪一问为真”（方向 0.498）；full 的 QP 与空白图先验无法区分。
+
 ---
 
 ## 1. 三个决定性复算
