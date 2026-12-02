@@ -29,4 +29,4 @@ results/diagnostics/*.pt
 # LoRA adapters (regenerable from the logged commands)
 results/sft/adapter*/
 results/stage3/*.pt
-!results/stage3/direction_L15.pt
+!results/stage3/direction_L*.pt
