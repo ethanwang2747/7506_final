@@ -370,10 +370,22 @@ the difference: mean delta falls from 14.0 to 2.28, and QP preference stays at
 The reason is that the two metrics require different data, not only different
 losses. QP compares two questions on one image; the natural task compares two
 images for one question. Pairwise training on QP teaches the first comparison
-and cannot teach the second. A fix therefore needs both formats: natural
-source/target pairs with CE for cross-image calibration, plus same-image pairs
-with a pairwise term for comparison. A `both` adapter with this mixture is
-reported separately when available.
+and cannot teach the second. A `both` adapter therefore mixes natural
+source/target examples (CE) with same-image pairs (pairwise + blank). It still
+fails to transfer: QP preference is 1.000 but natural AUC is 0.540, and the mean
+margin difference stays at 11.9 log-odds.
+
+| adapter | QP pair pref | natural AUC | failure mode |
+|---|---:|---:|---|
+| pairwise | 1.000 | 0.527 | unbounded margin, calibration lost |
+| CE on QP | 0.502 | 0.768 | no comparison |
+| combo (+CE) | 1.000 | 0.524 | CE has no upper bound on the correct class |
+| qp_cal (+margin reg) | 1.000 | 0.496 | difference bounded, absolute level still off |
+| qp_both (+natural data) | 1.000 | 0.540 | pairwise term dominates, image signal suppressed |
+
+The training result is negative but informative: comparison and cross-image
+calibration compete in one adapter. Balancing the two weights, or training two
+separate readouts, is the next design step; a single loss swap is not enough.
 
 
 ## 10. Related work
