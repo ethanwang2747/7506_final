@@ -1,0 +1,35 @@
+{
+  "adapter": null,
+  "n_pairs": 480,
+  "pair_pref": 0.3333333333333333,
+  "pair_pref_ci": [
+    0.28958333333333336,
+    0.375
+  ],
+  "per_group": {
+    "chair|to the left of|table": {
+      "pref": 0.0,
+      "n": 80
+    },
+    "man|to the left of|person": {
+      "pref": 0.0,
+      "n": 80
+    },
+    "man|to the right of|woman": {
+      "pref": 1.0,
+      "n": 80
+    },
+    "person|to the right of|man": {
+      "pref": 1.0,
+      "n": 80
+    },
+    "tree|to the left of|building": {
+      "pref": 0.0,
+      "n": 80
+    },
+    "woman|to the left of|man": {
+      "pref": 0.0,
+      "n": 80
+    }
+  }
+}
