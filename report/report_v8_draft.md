@@ -401,6 +401,12 @@ the decisive control.
 - The single-box rule uses ground-truth boxes, while the model must localise;
   the input-cue experiment (boxes 0.610 vs 0.615; dual crop 0.660 vs random-box
   0.633) is the control for that mix.
+- Path patching and a full QK/OV circuit decomposition are not performed.
+  Head-level causal mediation, subspace patching and attention mass triangulate
+  the same question; a full circuit analysis is left as future work.
+- The token-budget manipulation is coarse: image splitting multiplies tokens by
+  about five, and the Qwen reduction uses 252^2 pixels (about 81 tokens). Exact
+  token counts vary with aspect ratio.
 
 ## 11. Reproducibility
 
