@@ -88,7 +88,7 @@
 - [x] 裁剪重编码仲裁：去掉坐标与 patch index 后，侧别 0.519、关系 0.514
 - [x] 空白图 QP 对照：base 0.333（纯谓词先验），full 0.500
 - [x] L15 steering：剂量-反应 + 随机/正交/反号对照
-- [x] QP steering：待补
+- [x] QP steering：α=2 仅 +0.025，随机 +0.002
 - [x] 报告重写：中文 findings_v2 + 英文 v6 addendum
 
 **Stage 3 结果：**

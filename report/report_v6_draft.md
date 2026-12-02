@@ -382,8 +382,12 @@ pairs with clean > corrupted falls from 0.658 to 0.192, and the effect is
 monotone in alpha (+1.059 at 2, +2.109 at 4). A random direction gives -0.088;
 the sign-flipped direction gives -0.472 and raises the flip rate to 0.954. The
 direction is nearly orthogonal to the reference-x axis (cosine 0.062), so the
-effect is not an absolute-position push. This is a sufficiency result, not a
-deployable fix: the direction needs clean/corrupted pairs to estimate.
+effect is not an absolute-position push. The same direction barely moves the
+same-image question preference: 0.621 at alpha=0, 0.627 at alpha=1, 0.646 at
+alpha=2, against 0.623 for a random direction. Layer 15 therefore carries a
+direction that controls the reference contrast, but not one that resolves left
+versus right on a single image. This is a sufficiency result for the reference
+contrast, not a deployable fix, and it rules out a single linear readout gate.
 
 **Input cues.** Red boxes around the two objects do not help QP (0.610 vs
 0.615); dual crops give 0.660 against a 0.633 random-box control.
