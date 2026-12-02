@@ -81,7 +81,8 @@ def main():
             if V is None:
                 x[:, -1, :] = h_clean.to(x.device, x.dtype)
             else:
-                proj = delta @ V @ V.T
+                Vd = V.to(x.device)
+                proj = delta @ Vd @ Vd.T
                 x[:, -1, :] = h_corr.to(x.device, x.dtype) + proj.to(x.dtype)
             return (x,) + tuple(a[1:])
 

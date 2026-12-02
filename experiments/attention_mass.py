@@ -44,7 +44,7 @@ def main():
         sel.append(r)
     images = load_images(sorted({r["source_image_id"] for r in sel}))
     proc = load_processor(splitting=False)
-    model = load_model(attn="sdpa")
+    model = load_model(attn="eager")
     if args.adapter:
         from peft import PeftModel
         model = PeftModel.from_pretrained(model, str(ROOT / args.adapter))
