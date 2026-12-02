@@ -40,6 +40,7 @@ The headline is a measurement correction, not a new module.
 | Text prior is "right", vision prior is "left" | blank QP 0.333 (left groups 0, right groups 1); side report 960/960 "left" | `blank_qp.py` |
 | LoRA changes both towers | 96 text tensors, 108 vision tensors; cross-task subspace cosine 0.19 vs random 0.05 | `lora_profile.py` |
 | L15 carries a causal direction | alpha=1 restores +0.51 corrupted margin; random -0.09, sign-flipped -0.47; cosine with position axis 0.06 | `stage3_steering.py` |
+| Pairwise training learns comparison but breaks calibration | QP pair preference 1.000, natural AUC 0.527; CE on the same data is the mirror image (0.502 / 0.768) | `sft_qp_pairwise.py` |
 | Input cues do not fix it | boxes 0.610 vs 0.615; dual crop 0.660 vs random-box 0.633 | `input_cue.py` |
 
 Position-controlled main table: `results/stage3/main_table.md`.
