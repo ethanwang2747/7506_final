@@ -1,0 +1,87 @@
+"""QP response-pattern decomposition.
+
+For each same-image pair we cross-tabulate the answers to the true and the
+opposite question:
+    correct   true=yes, opp=no
+    wrong     true=no,  opp=yes
+    both_yes  yes, yes
+    both_no   no, no
+
+Consistency = correct + wrong (the two answers differ). Direction accuracy =
+correct / (correct + wrong). This separates "learned that the questions are
+opposite" from "learned which one is true".
+
+Outputs:
+    results/stage3/qp_consistency.json
+    results/stage3/qp_consistency.md
+"""
+
+import json
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from experiments.common import ROOT
+
+FILES = {
+    "base": "results/sft/eval_qpairs_base.json",
+    "side_only": "results/sft/eval_qpairs_sideonly_only.json",
+    "relation_only": "results/sft/eval_qpairs_relation_only.json",
+    "full": "results/sft/eval_qpairs_full.json",
+}
+
+
+def main():
+    out = {}
+    for tag, path in FILES.items():
+        d = json.load(open(ROOT / path))
+        by = {}
+        for m, mg in zip(d["meta"], d["margins"]):
+            base, variant = m["pair_id"].rsplit(":", 1)
+            by.setdefault(base, {"group": m["group"]})[variant] = mg
+        counts = {"correct": 0, "wrong": 0, "both_yes": 0, "both_no": 0}
+        per_group = {}
+        for v in by.values():
+            if "true" not in v or "opp" not in v:
+                continue
+            ty, oy = v["true"] > 0, v["opp"] > 0
+            key = ("correct" if ty and not oy else
+                   "wrong" if (not ty) and oy else
+                   "both_yes" if ty and oy else "both_no")
+            counts[key] += 1
+            g = per_group.setdefault(v["group"], {"correct": 0, "wrong": 0,
+                                                  "both_yes": 0, "both_no": 0, "n": 0})
+            g[key] += 1
+            g["n"] += 1
+        n = sum(counts.values())
+        cons = counts["correct"] + counts["wrong"]
+        out[tag] = {"n_pairs": n,
+                    **{k: v / n for k, v in counts.items()},
+                    "consistency": cons / n,
+                    "direction_accuracy": counts["correct"] / cons if cons else None,
+                    "per_group": {g: {"correct": v["correct"] / v["n"],
+                                      "wrong": v["wrong"] / v["n"],
+                                      "both_yes": v["both_yes"] / v["n"],
+                                      "both_no": v["both_no"] / v["n"],
+                                      "n": v["n"]}
+                                  for g, v in per_group.items()}}
+
+    outp = ROOT / "results/stage3/qp_consistency.json"
+    outp.parent.mkdir(parents=True, exist_ok=True)
+    json.dump(out, open(outp, "w"), indent=2)
+
+    lines = ["# QP response patterns", "",
+             "| adapter | both_yes | both_no | correct | wrong | consistency | direction acc |",
+             "|---|---:|---:|---:|---:|---:|---:|"]
+    for tag, r in out.items():
+        lines.append(f"| {tag} | {r['both_yes']:.3f} | {r['both_no']:.3f} | "
+                     f"{r['correct']:.3f} | {r['wrong']:.3f} | {r['consistency']:.3f} | "
+                     f"{r['direction_accuracy']:.3f} |")
+    lines += ["", "Consistency = correct + wrong; direction accuracy = correct / (correct + wrong)."]
+    md = "\n".join(lines) + "\n"
+    outp.with_suffix(".md").write_text(md)
+    print(md)
+
+
+if __name__ == "__main__":
+    main()
