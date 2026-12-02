@@ -15,7 +15,8 @@ from pathlib import Path
 import numpy as np
 import torch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from experiments.common import ROOT, load_images, load_model, load_processor, yes_no_ids
+from experiments.common import (ROOT, load_images, load_model, load_processor,
+                                text_layers, yes_no_ids)
 from experiments.e0_validate import prepare
 
 GROUPS = ["chair|to the left of|table", "man|to the left of|person",
@@ -27,6 +28,7 @@ ap.add_argument("--pairs", default="data/derived/spatial_pairs_test.jsonl")
 ap.add_argument("--max-per-group", type=int, default=10)
 ap.add_argument("--mode", choices=["layer", "head"], default="layer")
 ap.add_argument("--layers", default="", help="comma list for head mode")
+ap.add_argument("--adapter", default=None)
 ap.add_argument("--out", default=None)
 args = ap.parse_args()
 
@@ -43,8 +45,12 @@ sg = json.load(open(ROOT / "data/raw/gqa/val_sceneGraphs.json"))
 images = load_images(sorted({r["source_image_id"] for r in sel}))
 proc = load_processor(splitting=False)
 model = load_model(attn="sdpa")
+if args.adapter:
+    from peft import PeftModel
+    model = PeftModel.from_pretrained(model, str(ROOT / args.adapter))
 yes, no = yes_no_ids(proc)
-n_layers = len(model.model.text_model.layers)
+layers = text_layers(model)
+n_layers = len(layers)
 head_dim = model.config.text_config.head_dim if hasattr(model.config, "text_config") else 128
 n_heads = model.config.text_config.num_attention_heads if hasattr(model.config, "text_config") else 16
 
@@ -61,7 +67,7 @@ def capture_clean(inp):
         def f(mod, a, i=i):
             x = a[0] if a else None
             caps[i] = x[:, -1, :].detach().clone()
-        handles.append(model.model.text_model.layers[i].self_attn.o_proj.register_forward_pre_hook(f))
+        handles.append(layers[i].self_attn.o_proj.register_forward_pre_hook(f))
     try:
         m = margin(inp)
     finally:
@@ -80,7 +86,7 @@ def run_patched(inp, caps, patch):
                 h = spec
                 x[:, -1, h * head_dim:(h + 1) * head_dim] = caps[i][:, h * head_dim:(h + 1) * head_dim]
             return (x,) + tuple(a[1:])
-        handles.append(model.model.text_model.layers[i].self_attn.o_proj.register_forward_pre_hook(f))
+        handles.append(layers[i].self_attn.o_proj.register_forward_pre_hook(f))
     try:
         return margin(inp)
     finally:

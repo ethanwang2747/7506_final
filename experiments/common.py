@@ -85,3 +85,11 @@ def batch_generate(model, proc, items, batch_size=4, max_new_tokens=4,
             gen = model.generate(**inputs, max_new_tokens=max_new_tokens, do_sample=False)
         texts.extend(proc.tokenizer.batch_decode(gen[:, input_len:], skip_special_tokens=True))
     return texts
+
+
+def text_layers(model):
+    """Decoder layers of the language model, unwrapping a PeftModel."""
+    m = model
+    if hasattr(m, "base_model") and hasattr(m.base_model, "model"):
+        m = m.base_model.model
+    return m.model.text_model.layers

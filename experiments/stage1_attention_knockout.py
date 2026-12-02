@@ -10,7 +10,8 @@ from pathlib import Path
 import numpy as np
 import torch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from experiments.common import ROOT, load_images, load_model, load_processor, yes_no_ids
+from experiments.common import (ROOT, load_images, load_model, load_processor,
+                                text_layers, yes_no_ids)
 from experiments.e0_validate import prepare
 
 GROUPS = ["chair|to the left of|table", "man|to the left of|person",
@@ -63,7 +64,7 @@ def margin_knockout(img, question, layers, idx):
             m = m.clone()
             m[:, :, v1:, [v0 + i for i in idx]] = neg
             k["attention_mask"] = m
-        handles.append(model.model.text_model.layers[li].self_attn.register_forward_pre_hook(
+        handles.append(text_layers(model)[li].self_attn.register_forward_pre_hook(
             f, with_kwargs=True))
     try:
         with torch.no_grad():
