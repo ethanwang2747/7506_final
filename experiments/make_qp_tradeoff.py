@@ -54,6 +54,10 @@ def main():
         ax.grid(alpha=0.25)
         ax.axvline(0.5, color="k", lw=0.7, ls="--")
         ax.axhline(0.5, color="k", lw=0.7, ls="--")
+        if ykey == "auc":
+            ax.axhline(0.871, color="#C44E52", lw=1.0, ls=":")
+            ax.text(0.505, 0.878, "single-box rule 0.871", fontsize=7,
+                    color="#C44E52")
     fig.tight_layout()
     out = ROOT / "results/figures/qp_tradeoff.png"
     out.parent.mkdir(parents=True, exist_ok=True)
