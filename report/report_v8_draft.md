@@ -316,6 +316,43 @@ consistent: better natural calibration goes with better same-image comparison.
 Token budgets (81 vs 165) are not matched, and only one Qwen checkpoint was
 tested.
 
+## 8.5 Root cause: interface, signal, data
+
+The evidence points to three layers, in order of strength.
+
+**Interface.** Position exists only as token index: crop re-encoding is at
+chance (0.519) while the gray-image probe is 0.994. The base decision token has
+almost no coordinate code (target-cx R^2 about 0.03). Changing the token budget
+changes the behaviour directly: SmolVLM with image splitting rises from 0.627 to
+0.715, while SFT rises to 0.725 and adding splitting on top gives no further
+gain. Qwen at ~165 tokens scores 0.742; reduced to ~81 tokens it drops to 0.673.
+The interface is the main bottleneck for left/right comparison.
+
+**Training signal.** SFT installs a coordinate code (R^2 0.03 to 0.31) and a
+relation code (probe 0.594 to 0.754). A relation probe trained on base transfers
+to SFT at layer 15 with AUC 0.705, higher than base's own 0.561: SFT amplifies a
+weak existing direction rather than inventing a new one. Because SFT and
+splitting are substitutable, they relieve the same bottleneck: the amount of
+position information that reaches the decision token.
+
+**Data and evaluation.** The single-box rule still beats the model (0.871 vs
+0.799), and base sits at the 2D-proxy level on front/back (0.661 vs 0.667).
+The left/right benchmark contains a large absolute-position component; the
+front/back benchmark is cleaner but depends more on scene understanding.
+
+For Qwen, the explanation is not single-factor. On left/right, token budget
+accounts for part of the advantage (0.742 to 0.673 at 81 tokens) and pretraining
+for the rest (still above base's 0.627). On front/back, reducing tokens costs
+little (0.899 to 0.875), so its advantage there is pretraining, architecture or
+scene understanding, not token count. Its blank-image preference is 0.500, so it
+is not a language prior.
+
+In one sentence: the language model can reason, but the vision-language
+interface does not deliver precise enough position information to the decision
+token; SFT and more visual tokens each relieve part of this and saturate around
+0.72; Qwen's edge is partly token budget (left/right) and partly pretraining
+(front/back).
+
 ## 9. Related work
 
 Spatial failure in VLMs is well documented. *What's "up" with VLMs?* (2023)
