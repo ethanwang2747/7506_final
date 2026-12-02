@@ -361,8 +361,18 @@ Adding a CE term does not fix the calibration by itself. A combo adapter
 has QP accuracy 0.511 and natural AUC 0.524, with a mean margin difference of
 14.0 log-odds. CE has no upper bound for the correct class: when the label is
 "yes", a larger margin always lowers the loss, so it constrains the sign but not
-the scale. Calibration requires an explicit penalty, for example
-`beta * (m_true^2 + m_opp^2)` added to the pairwise loss. That variant is
+the scale.
+
+An explicit margin regulariser `beta * (m_true^2 + m_opp^2)` (beta=0.05) bounds
+the difference: mean delta falls from 14.0 to 2.28, and QP preference stays at
+1.000. But QP accuracy is still 0.500 and natural AUC 0.496.
+
+The reason is that the two metrics require different data, not only different
+losses. QP compares two questions on one image; the natural task compares two
+images for one question. Pairwise training on QP teaches the first comparison
+and cannot teach the second. A fix therefore needs both formats: natural
+source/target pairs with CE for cross-image calibration, plus same-image pairs
+with a pairwise term for comparison. A `both` adapter with this mixture is
 reported separately when available.
 
 
