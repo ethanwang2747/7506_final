@@ -364,5 +364,66 @@
         "n": 80
       }
     }
+  },
+  "qp_combo": {
+    "n_pairs": 480,
+    "correct": 0.4895833333333333,
+    "wrong": 0.0,
+    "both_yes": 0.5083333333333333,
+    "both_no": 0.0020833333333333333,
+    "consistency": 0.4895833333333333,
+    "consistency_ci": [
+      0.44166666666666665,
+      0.5333333333333333
+    ],
+    "direction_accuracy": 1.0,
+    "direction_ci": [
+      1.0,
+      1.0
+    ],
+    "per_group": {
+      "chair|to the left of|table": {
+        "correct": 0.6,
+        "wrong": 0.0,
+        "both_yes": 0.4,
+        "both_no": 0.0,
+        "n": 80
+      },
+      "man|to the left of|person": {
+        "correct": 0.95,
+        "wrong": 0.0,
+        "both_yes": 0.0375,
+        "both_no": 0.0125,
+        "n": 80
+      },
+      "man|to the right of|woman": {
+        "correct": 0.025,
+        "wrong": 0.0,
+        "both_yes": 0.975,
+        "both_no": 0.0,
+        "n": 80
+      },
+      "person|to the right of|man": {
+        "correct": 0.5875,
+        "wrong": 0.0,
+        "both_yes": 0.4125,
+        "both_no": 0.0,
+        "n": 80
+      },
+      "tree|to the left of|building": {
+        "correct": 0.35,
+        "wrong": 0.0,
+        "both_yes": 0.65,
+        "both_no": 0.0,
+        "n": 80
+      },
+      "woman|to the left of|man": {
+        "correct": 0.425,
+        "wrong": 0.0,
+        "both_yes": 0.575,
+        "both_no": 0.0,
+        "n": 80
+      }
+    }
   }
 }

@@ -353,8 +353,16 @@ chance (0.502).
 
 The two objectives therefore optimise different things: comparison and absolute
 yes/no calibration. The original SFT optimised the latter at the expense of the
-former. A combined objective (pairwise + CE + blank regulariser) is the natural
-next step and is reported separately when available.
+former.
+
+Adding a CE term does not fix the calibration by itself. A combo adapter
+(pairwise + 0.5*CE + blank regulariser) keeps QP preference at 1.000 but still
+has QP accuracy 0.511 and natural AUC 0.524, with a mean margin difference of
+14.0 log-odds. CE has no upper bound for the correct class: when the label is
+"yes", a larger margin always lowers the loss, so it constrains the sign but not
+the scale. Calibration requires an explicit penalty, for example
+`beta * (m_true^2 + m_opp^2)` added to the pairwise loss. That variant is
+reported separately when available.
 
 
 ## 10. Related work
