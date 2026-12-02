@@ -1,0 +1,8 @@
+# PTA evaluation (base)
+
+| task | pair pref | consistency | direction |
+|---|---:|---:|---:|
+| qp | 0.629 | 0.227 | 0.633 |
+| vertical | 0.579 | 0.183 | 0.614 |
+| frontback | 0.649 | 0.167 | 0.750 |
+| natural | acc 0.571 | AUC 0.600 | |

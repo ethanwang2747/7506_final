@@ -179,6 +179,24 @@ GQA val 里有 **2,596 条 “in front of” + 2,614 条 “behind”** 人工�
 
 这与文献一致：SmolVLM 用 pixel-shuffle 把图像压到很少的 token（[SmolVLM2](https://pyimagesearch.com/2025/06/23/smolvlm-to-smolvlm2-compact-models-for-multi-image-vqa/)），Qwen2-VL 用动态分辨率 + M-RoPE 显式编码 2D 位置（[Qwen2-VL](https://arxiv.org/html/2409.12191v2)）；视觉 token 数对稠密空间任务有直接影响（[token ablation](https://arxiv.org/html/2504.15415v1)）。
 
+### 4.8 PTA 第一版：位置适配器先强化了捷径
+
+在 SmolVLM base 上训练了一个零初始化的位置适配器（PTA）：视觉 token 加 Fourier(x,y,depth) 的残差 MLP，冻结底座，混合 masked position regression、相对位置分类、小权重 QP 和自然题回放。
+
+| 任务 | base | PTA v1 | Δ |
+|---|---:|---:|---:|
+| 左右 QP | 0.629 | 0.654 | +0.025 |
+| 上下 QP | 0.579 | 0.583 | +0.004 |
+| 前后 QP | 0.649 | 0.631 | −0.018 |
+| 自然题 AUC | 0.600 | **0.674** | **+0.074** |
+
+读法：
+
+- **收益主要落在自然题**（+0.074），而 QP 只 +0.025、上下几乎不动、前后还略降。
+- 这个模式很符合“强化了绝对位置捷径”：自然题里位置是合法且强的线索；QP 把位置固定住，收益就消失了。
+- 所以 PTA v1 **不是**我们想要的“通用位置能力增强”，而是一个警示：**给模型加位置特征，可能先放大捷径，而不是改善比较。**
+- 2D-only + 更强 QP 权重的 v2 正在训练，用来区分“深度通道”与“QP 权重”的作用。
+
 ## 5. 训练：数据格式比损失更重要
 
 修正标签后，重新训练一个 label-aware 的 pairwise adapter（`qp_pair2`，1500 步）：

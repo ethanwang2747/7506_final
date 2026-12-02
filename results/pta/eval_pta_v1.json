@@ -1,0 +1,27 @@
+{
+  "tag": "pta_v1",
+  "pta": "results/pta/pta_v1.pt",
+  "qp": {
+    "n_pairs": 480,
+    "pair_pref": 0.6541666666666667,
+    "consistency": 0.38958333333333334,
+    "direction": 0.7058823529411765
+  },
+  "vertical": {
+    "n_pairs": 480,
+    "pair_pref": 0.5833333333333334,
+    "consistency": 0.26458333333333334,
+    "direction": 0.6456692913385826
+  },
+  "frontback": {
+    "n_pairs": 168,
+    "pair_pref": 0.6309523809523809,
+    "consistency": 0.08928571428571429,
+    "direction": 0.8666666666666667
+  },
+  "natural": {
+    "n": 480,
+    "acc": 0.5958333333333333,
+    "auc": 0.6737152777777778
+  }
+}

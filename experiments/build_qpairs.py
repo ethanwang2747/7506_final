@@ -22,12 +22,14 @@ OPP = {"to the left of": "to the right of", "to the right of": "to the left of",
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--pairs", default="data/derived/spatial_pairs_test.jsonl")
+ap.add_argument("--groups", default="")
 ap.add_argument("--max-per-group", type=int, default=40)
 ap.add_argument("--out", default="data/derived/spatial_qpairs_test.jsonl")
 args = ap.parse_args()
 
 rows = [json.loads(l) for l in open(ROOT / args.pairs)]
-rows = [r for r in rows if r["group"] in GROUPS]
+groups = [g for g in args.groups.split(",") if g] if args.groups else GROUPS
+rows = [r for r in rows if r["group"] in set(groups)]
 counts, sel = {}, []
 for r in rows:
     n = counts.get(r["group"], 0)

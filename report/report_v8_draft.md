@@ -269,6 +269,26 @@ left/right (0.661 to 0.899 vs 0.627 to 0.742) and is less explained by simple
 layout. The caveat is scale: 168 pairs, and GQA's "in front of" is sometimes a
 loose foreground label rather than strict 3D depth.
 
+### 5.3 A first positional adapter mostly amplifies the shortcut
+
+We trained a zero-initialised positional token adapter (PTA) on the frozen base:
+each visual token gets a residual MLP of Fourier (x, y, depth) features, trained
+with masked position regression, relative-position classification, a small QP
+term and natural-question replay.
+
+| task | base | PTA v1 | delta |
+|---|---:|---:|---:|
+| left/right QP | 0.629 | 0.654 | +0.025 |
+| above/below QP | 0.579 | 0.583 | +0.004 |
+| front/back QP | 0.649 | 0.631 | -0.018 |
+| natural AUC | 0.600 | 0.674 | +0.074 |
+
+The gain concentrates on the natural task, where absolute position is a strong
+legal cue, and nearly vanishes on QP, where position is held fixed. The adapter
+therefore amplifies the shortcut rather than the comparison. This is a useful
+warning for plug-in modules: a position-aware adapter must be evaluated on
+position-controlled pairs, not only on the natural score.
+
 ## 6. Training: the data format matters more than the loss
 
 Two adapters are trained on 3,600 same-image pairs (6 groups x 600, 2,954
