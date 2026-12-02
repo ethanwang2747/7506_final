@@ -1,0 +1,44 @@
+{
+  "chair|to the left of|table": {
+    "n": 80,
+    "rule_auc": 0.86375,
+    "model_auc": 0.7225,
+    "rule_acc": 0.8125,
+    "model_acc": 0.5625
+  },
+  "man|to the left of|person": {
+    "n": 80,
+    "rule_auc": 0.76625,
+    "model_auc": 0.5778125000000001,
+    "rule_acc": 0.7375,
+    "model_acc": 0.5375
+  },
+  "man|to the right of|woman": {
+    "n": 80,
+    "rule_auc": 0.839375,
+    "model_auc": 0.6612499999999999,
+    "rule_acc": 0.775,
+    "model_acc": 0.675
+  },
+  "person|to the right of|man": {
+    "n": 80,
+    "rule_auc": 0.92,
+    "model_auc": 0.5809375000000001,
+    "rule_acc": 0.8125,
+    "model_acc": 0.575
+  },
+  "tree|to the left of|building": {
+    "n": 80,
+    "rule_auc": 0.936875,
+    "model_auc": 0.5228125,
+    "rule_acc": 0.9,
+    "model_acc": 0.5125
+  },
+  "woman|to the left of|man": {
+    "n": 80,
+    "rule_auc": 0.8725,
+    "model_auc": 0.7071875,
+    "rule_acc": 0.7875,
+    "model_acc": 0.5625
+  }
+}
