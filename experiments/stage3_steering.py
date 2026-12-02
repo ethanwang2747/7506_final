@@ -89,7 +89,7 @@ def steer_margins(model, proc, items, yes, no, d, alpha, scale):
     def f(mod, args, out):
         x = out[0] if isinstance(out, tuple) else out
         x = x.clone()
-        x[:, -1, :] = x[:, -1, :] + (alpha * scale) * d.to(x.dtype)
+        x[:, -1, :] = x[:, -1, :] + (alpha * scale) * d.to(device=x.device, dtype=x.dtype)
         return x if not isinstance(out, tuple) else (x,) + out[1:]
 
     h = oproj(model).register_forward_hook(f)
@@ -151,6 +151,7 @@ def main():
     ap.add_argument("--max-per-group", type=int, default=20)
     ap.add_argument("--dev-per-group", type=int, default=10)
     ap.add_argument("--alphas", default="0,1,2,4")
+    ap.add_argument("--directions", default="d,random,orthogonal,neg")
     ap.add_argument("--out", default=None)
     args = ap.parse_args()
 
@@ -172,7 +173,8 @@ def main():
     rand = rand / rand.norm()
     orth = d - float(d @ p) * p
     orth = orth / orth.norm().clamp_min(1e-6)
-    dirs = {"d": d, "random": rand, "orthogonal": orth, "neg": -d}
+    all_dirs = {"d": d, "random": rand, "orthogonal": orth, "neg": -d}
+    dirs = {k: all_dirs[k] for k in args.directions.split(",") if k in all_dirs}
 
     alphas = [float(a) for a in args.alphas.split(",")]
     out = {"layer": LAYER, "scale": scale, "n_test_pairs": len(test),
