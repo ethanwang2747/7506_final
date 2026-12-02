@@ -229,6 +229,30 @@ repeated the probes, knockout and mediation analyses.
 The improvement is therefore representational and readout-side, not a stronger
 attention route or a single mediating layer.
 
+### 5.2 Front/back: a cleaner scene-understanding probe
+
+GQA val contains 2,596 "in front of" and 2,614 "behind" human annotations. We
+build same-image QP from them: for an annotated "a in front of b", ask
+"Is the a in front of the b?" (label 1) and "Is the a behind the b?" (label 0).
+The labels come from human scene graphs, not from a box-coordinate rule.
+
+A 2D proxy (target cy, area, bottom edge, logistic combination) reaches pair
+preference 0.667 / AUC 0.737 on the evaluation subset (168 pairs).
+
+| scorer | pair preference | AUC |
+|---|---:|---:|
+| 2D proxy | 0.667 | 0.737 |
+| base | 0.661 | 0.576 |
+| full | 0.792 | 0.675 |
+| Qwen2-VL-2B | 0.899 | — |
+
+Base sits at the 2D-proxy level; SFT and Qwen exceed it. Qwen's direction
+accuracy is 0.953 and its blank-image preference is 0.506, so this is not a
+language prior. Front/back therefore separates models more sharply than
+left/right (0.661 to 0.899 vs 0.627 to 0.742) and is less explained by simple
+layout. The caveat is scale: 168 pairs, and GQA's "in front of" is sometimes a
+loose foreground label rather than strict 3D depth.
+
 ## 6. Training: the data format matters more than the loss
 
 Two adapters are trained on 3,600 same-image pairs (6 groups x 600, 2,954
