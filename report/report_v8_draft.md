@@ -232,6 +232,12 @@ repeated the probes, knockout and mediation analyses.
   knockout at those layers is no more harmful than random. The model looks at
   the objects, but the route is redundant: attention is descriptive here, not a
   causal bottleneck.
+- Subspace patching at layer 15 shows the relation code is not one-dimensional.
+  Patching the top-1 PCA direction of the clean-minus-corrupted delta recovers
+  median R 0.006 (base) / 0.122 (SFT); top-4 to top-16 recover about 0.33 (base)
+  and 0.25-0.30 (SFT); the full space recovers 0.499 (base) and 0.336 (SFT).
+  A single steering direction is therefore only a partial handle, and the
+  mediation weakens after SFT.
 
 The improvement is therefore representational and readout-side, not a stronger
 attention route or a single mediating layer.
