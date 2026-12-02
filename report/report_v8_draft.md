@@ -284,10 +284,16 @@ term and natural-question replay.
 | natural AUC | 0.600 | 0.674 | +0.074 |
 
 The gain concentrates on the natural task, where absolute position is a strong
-legal cue, and nearly vanishes on QP, where position is held fixed. The adapter
-therefore amplifies the shortcut rather than the comparison. This is a useful
-warning for plug-in modules: a position-aware adapter must be evaluated on
-position-controlled pairs, not only on the natural score.
+legal cue, and nearly vanishes on QP, where position is held fixed. A 2D-only
+variant with a stronger QP weight reaches QP 0.667 and vertical 0.615 (base
+0.629 / 0.579), but front/back falls to 0.583 (base 0.649). Its correlation with
+the single-box rule rises from 0.127 to 0.258, while the pair-level correlation
+stays negative (-0.047). The adapter therefore amplifies the absolute-position
+shortcut rather than the comparison. This is a useful warning for plug-in
+modules: a position-aware adapter must be evaluated on position-controlled
+pairs, not only on the natural score. A general fix likely needs coordinate
+tokens with explicit attention, separate depth supervision, and a regression
+battery as a gate.
 
 ## 6. Training: the data format matters more than the loss
 

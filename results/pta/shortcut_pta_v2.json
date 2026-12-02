@@ -1,0 +1,7 @@
+{
+  "tag": "pta_v2",
+  "pta": "results/pta/pta_v2.pt",
+  "spearman": 0.2582999197860219,
+  "sign_agree": 0.6041666666666666,
+  "pair_spearman": -0.04675866487151266
+}
