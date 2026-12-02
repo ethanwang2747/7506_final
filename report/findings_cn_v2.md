@@ -429,7 +429,9 @@ clean = 原图，corrupted = 参照物移到另一侧；把 clean 的 o_proj 输
 7. 裁剪重编码仲裁（去掉坐标与 patch index）。
 8. 空白图 QP（base / full）与“先验 + 视觉推动”分解。
 9. L15 steering（剂量-反应、随机/正交/反号对照）+ QP steering + L17 层对照。
-10. 中文报告、英文摘要与 Stage 3 附录、README 复现命令、汇总图。
+10. 空白边际校准（base 0.589，full 0.513）。
+11. 同图对比训练：pairwise（QP 1.000 / 自然 AUC 0.527）vs CE（0.502 / 0.768）vs combo（进行中）。
+12. 中文报告、英文 v7 稿、README 复现命令、汇总图。
 
 可选的后续（不影响当前结论）：
 
