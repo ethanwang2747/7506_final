@@ -38,7 +38,8 @@ ax.axhline(0.5, color="k", lw=0.8, ls="--")
 ax.set_xlabel("自然题 AUC")
 ax.set_ylabel("同图换问句 pair preference")
 ax.set_title("(a) AUC 上升，关系偏好掉到随机", fontsize=10)
-ax.set_ylim(0.44, 0.66)
+vals = [main[t]["qp_pref"] for t in tags]
+ax.set_ylim(min(0.44, min(vals) - 0.03), max(0.68, max(vals) + 0.03))
 
 # (b) consistency vs direction
 ax = axes[0, 1]
