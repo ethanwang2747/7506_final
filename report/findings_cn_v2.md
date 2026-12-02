@@ -451,15 +451,24 @@ clean = 原图，corrupted = 参照物移到另一侧；把 clean 的 o_proj 输
 
 另外，**空白边际校准**（`m' = m_image − m_blank`）是一个零训练、可部署的去偏：base 的方向准确率 0.570→0.589（区间排除 0.5），但 full 只到 0.513（仍含 0.5）。它能救 base 的弱视觉信号，救不了 SFT 之后被压掉的方向。
 
-### 6.2 训练层：把“一致”变成“有方向”
+### 6.2 训练层：pairwise 与 CE 必须一起用
 
-当前 SFT 用独立 yes/no 交叉熵，结果是 consistency 从 0.237 升到 0.660，direction 仍为 0.498。建议改为：
+我们真的训了两种损失（3,600 同图对，图像级隔离）：
 
-- **同图对比目标**：对同一张图的 (true, opp) 做 pairwise ranking loss（或 margin loss），直接优化“真问题分数 > 反问题分数”，而不是分别拟合两个标签。
-- **空白正则**：在纯灰图上，true 与 opp 的分数应当相等；把这一项加入损失，可以压掉谓词先验。
-- **位置残差正则**：在 batch 内匹配相同 target cx 的样本，要求模型在绝对位置相同的条件下仍能区分关系。
+- **pairwise + 空白正则**：QP pair preference **1.000**（480 对全对），但 QP accuracy 0.503、自然 AUC 0.527。它学会了比较，却把绝对 yes/no 校准推坏了（margin 差中位数 14 log-odds，阈值 0 失效）。
+- **CE（同数据）**：QP pair preference 0.502，QP accuracy 0.690、自然 AUC 0.768。它保住了校准，却没学会比较。
 
-这三项都不需要新数据，只需要改损失和采样；是当前证据支持的最小修复。
+所以最小修复不是“换成 pairwise”，而是：
+
+$$
+\mathcal{L} = \mathcal{L}_{\text{pair}} + \lambda_{\text{ce}} \mathcal{L}_{\text{ce}} + \lambda_{\text{blank}} \mathcal{L}_{\text{blank}}
+$$
+
+- **pairwise** 负责“真问题分数 > 反问题分数”；
+- **CE** 负责把 margin 拉回 0 附近，保住 yes/no 阈值；
+- **空白正则** 负责压掉谓词先验。
+
+`combo` adapter（pairwise + 0.5·CE + 空白正则）正在训练，用来验证这个组合能否同时拿到 QP 与自然 AUC。位置残差正则仍未测试。
 
 ### 6.3 输入层：不要指望“帮它定位”
 
