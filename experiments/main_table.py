@@ -67,9 +67,11 @@ def qp_pair_pref(path):
     by = {}
     for m, mg in zip(d["meta"], d["margins"]):
         base = m["pair_id"].rsplit(":", 1)[0]
-        by.setdefault(base, {})[m["pair_id"].rsplit(":", 1)[1]] = mg
-    pairs = [(v["true"], v["opp"]) for v in by.values() if "true" in v and "opp" in v]
-    vals = np.array([1.0 if t > o else 0.0 for t, o in pairs])
+        by.setdefault(base, {"label": m["label"]})[m["pair_id"].rsplit(":", 1)[1]] = mg
+    pairs = [(v["true"], v["opp"], v["label"]) for v in by.values()
+             if "true" in v and "opp" in v]
+    vals = np.array([1.0 if (t - o) * (1 if lab == 1 else -1) > 0 else 0.0
+                     for t, o, lab in pairs])
     clusters = np.array([k for k, v in by.items() if "true" in v and "opp" in v])
     return boot_mean(vals, clusters)
 

@@ -42,11 +42,14 @@ def metrics(by):
     rows = list(by.values())
     ty = np.array([r[0] > 0 for r in rows])
     oy = np.array([r[1] > 0 for r in rows])
-    correct = ty & ~oy
-    wrong = ~ty & oy
+    lab = np.array([r[2] == 1 for r in rows])
+    correct = np.where(lab, ty & ~oy, oy & ~ty)
+    wrong = np.where(lab, ~ty & oy, ty & ~oy)
     cons = correct | wrong
     vals = {
-        "pair_pref": float(np.mean([1.0 if a > b else 0.0 for a, b in rows])),
+        "pair_pref": float(np.mean(
+            [1.0 if (a - b) * (1 if lab == 1 else -1) > 0 else 0.0
+             for a, b, lab in rows])),
         "consistency": float(cons.mean()),
         "direction": float(correct.sum() / max(cons.sum(), 1)),
         "both_yes": float((ty & oy).mean()),
@@ -61,11 +64,12 @@ def boot(rows, n_boot=2000, seed=0):
     for _ in range(n_boot):
         pick = rng.integers(0, len(rows), len(rows))
         r = [rows[i] for i in pick]
-        ty = np.array([a > 0 for a, b in r])
-        oy = np.array([b > 0 for a, b in r])
-        c = ty & ~oy
-        w = ~ty & oy
-        pref.append(np.mean([a > b for a, b in r]))
+        ty = np.array([a > 0 for a, b, _ in r])
+        oy = np.array([b > 0 for a, b, _ in r])
+        lab = np.array([l == 1 for _, _, l in r])
+        c = np.where(lab, ty & ~oy, oy & ~ty)
+        w = np.where(lab, ~ty & oy, ty & ~oy)
+        pref.append(np.mean([(a - b) * (1 if l == 1 else -1) > 0 for a, b, l in r]))
         cons.append(np.mean(c | w))
         if (c | w).sum() > 0:
             direc.append(c.sum() / (c | w).sum())
@@ -88,14 +92,20 @@ def main():
             base, variant = pid.rsplit(":", 1)
             pairs.setdefault(base, {})[variant] = pid
         raw, cal = {}, {}
+        labels = {}
+        for pid in ids:
+            base, variant = pid.rsplit(":", 1)
+            if variant != "true":
+                continue
+            labels[base] = next(m["label"] for m in real_meta if m["pair_id"] == pid)
         for base, v in pairs.items():
             if "true" not in v or "opp" not in v:
                 continue
             t, o = v["true"], v["opp"]
             if t not in blank or o not in blank:
                 continue
-            raw[base] = (real[t], real[o])
-            cal[base] = (real[t] - blank[t], real[o] - blank[o])
+            raw[base] = (real[t], real[o], labels[base])
+            cal[base] = (real[t] - blank[t], real[o] - blank[o], labels[base])
         for name, data in (("raw", raw), ("calibrated", cal)):
             rows, vals = metrics(data)
             ci = boot(rows, seed=0 if name == "raw" else 1)

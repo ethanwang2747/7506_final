@@ -46,13 +46,15 @@ def main():
     by = {}
     for r, s in zip(rows, m):
         key = r["pair_id"].rsplit(":", 1)[0]
-        by.setdefault(key, {"group": r["group"]})[r["pair_id"].rsplit(":", 1)[1]] = s
-    vals = [1.0 if v["true"] > v["opp"] else 0.0 for v in by.values() if "true" in v]
+        by.setdefault(key, {"group": r["group"], "label": r["label"]})[r["pair_id"].rsplit(":", 1)[1]] = s
+    vals = [1.0 if (v["true"] - v["opp"]) * (1 if v["label"] == 1 else -1) > 0 else 0.0
+            for v in by.values() if "true" in v]
     per = {}
     for v in by.values():
         if "true" not in v:
             continue
-        per.setdefault(v["group"], []).append(1.0 if v["true"] > v["opp"] else 0.0)
+        per.setdefault(v["group"], []).append(
+            1.0 if (v["true"] - v["opp"]) * (1 if v["label"] == 1 else -1) > 0 else 0.0)
 
     rng = np.random.default_rng(0)
     bs = [np.mean(rng.choice(vals, len(vals))) for _ in range(2000)]

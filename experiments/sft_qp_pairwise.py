@@ -130,7 +130,8 @@ def main():
         if args.mode in ("pairwise", "combo", "both"):
             m_t = margin(proc, model, e["question_true"], img, yes, no)
             m_o = margin(proc, model, e["question_opp"], img, yes, no)
-            loss = F.softplus(-(m_t - m_o))
+            sign = 1.0 if e["label_true"] == 1 else -1.0
+            loss = F.softplus(-sign * (m_t - m_o))
             if args.margin_reg:
                 loss = loss + args.margin_reg * (m_t ** 2 + m_o ** 2)
             (loss / args.grad_accum).backward()
@@ -188,7 +189,8 @@ def main():
                     vi = images[v["image_id"]]
                     mt = margin(proc, model, v["question_true"], vi, yes, no)
                     mo = margin(proc, model, v["question_opp"], vi, yes, no)
-                    hits += int(float(mt) > float(mo))
+                    sign = 1.0 if v["label_true"] == 1 else -1.0
+                    hits += int(sign * (float(mt) - float(mo)) > 0)
             print(f"  val pair acc {hits / min(len(val), args.val_pairs):.3f}")
             log.write(json.dumps({"step": step, "val_pair_acc": hits / min(len(val), args.val_pairs)}) + "\n")
             log.flush()

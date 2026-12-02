@@ -40,8 +40,9 @@ def main():
         by = {}
         for m, mg in zip(q["meta"], q["margins"]):
             b, v = m["pair_id"].rsplit(":", 1)
-            by.setdefault(b, {})[v] = mg
-        pref = [1.0 if v["true"] > v["opp"] else 0.0 for v in by.values() if "true" in v]
+            by.setdefault(b, {"label": m["label"]})[v] = mg
+        pref = [1.0 if (v["true"] - v["opp"]) * (1 if v["label"] == 1 else -1) > 0 else 0.0
+                for v in by.values() if "true" in v]
         pref_m, pref_ci = boot(pref)
         rec = {"qp_pref": pref_m, "qp_ci": pref_ci, "n": len(pref),
                "natural_auc": None, "rc_h": None, "rc_v": None,

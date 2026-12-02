@@ -29,11 +29,13 @@ def per_group(path):
     by = {}
     for m, mg in zip(d["meta"], d["margins"]):
         key = m["pair_id"].rsplit(":", 1)[0]
-        by.setdefault(key, {"group": m["group"]})[m["pair_id"].rsplit(":", 1)[1]] = mg
+        by.setdefault(key, {"group": m["group"], "label": m["label"]})[m["pair_id"].rsplit(":", 1)[1]] = mg
     out = {}
     for v in by.values():
         if "true" in v:
-            out.setdefault(v["group"], []).append(1.0 if v["true"] > v["opp"] else 0.0)
+            lab = v.get("label", 1)
+            out.setdefault(v["group"], []).append(
+                1.0 if (v["true"] - v["opp"]) * (1 if lab == 1 else -1) > 0 else 0.0)
     return {g: float(np.mean(v)) for g, v in out.items()}
 
 

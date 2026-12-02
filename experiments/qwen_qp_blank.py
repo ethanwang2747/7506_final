@@ -63,15 +63,16 @@ def main():
         by = {}
         for r, s in zip(rows, m):
             key = r["pair_id"].rsplit(":", 1)[0]
-            by.setdefault(key, {})[r["pair_id"].rsplit(":", 1)[1]] = s
+            by.setdefault(key, {"label": r["label"]})[r["pair_id"].rsplit(":", 1)[1]] = s
         pref, cons, corr = [], [], []
         for v in by.values():
             if "true" not in v:
                 continue
             ty, oy = v["true"] > 0, v["opp"] > 0
-            pref.append(1.0 if v["true"] > v["opp"] else 0.0)
+            lab = v.get("label", 1)
+            pref.append(1.0 if (v["true"] - v["opp"]) * (1 if lab == 1 else -1) > 0 else 0.0)
             cons.append(1.0 if ty != oy else 0.0)
-            corr.append(1.0 if ty and not oy else 0.0)
+            corr.append(1.0 if ((ty and not oy) if lab == 1 else (oy and not ty)) else 0.0)
         cons = np.array(cons)
         return {"pair_pref": float(np.mean(pref)),
                 "consistency": float(cons.mean()),

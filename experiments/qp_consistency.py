@@ -46,15 +46,19 @@ def main():
         by = {}
         for m, mg in zip(d["meta"], d["margins"]):
             base, variant = m["pair_id"].rsplit(":", 1)
-            by.setdefault(base, {"group": m["group"]})[variant] = mg
+            by.setdefault(base, {"group": m["group"], "label": m["label"]})[variant] = mg
         counts = {"correct": 0, "wrong": 0, "both_yes": 0, "both_no": 0}
         per_group = {}
         for v in by.values():
             if "true" not in v or "opp" not in v:
                 continue
             ty, oy = v["true"] > 0, v["opp"] > 0
-            key = ("correct" if ty and not oy else
-                   "wrong" if (not ty) and oy else
+            if v.get("label", 1) == 1:
+                is_correct, is_wrong = ty and not oy, (not ty) and oy
+            else:
+                is_correct, is_wrong = oy and not ty, ty and not oy
+            key = ("correct" if is_correct else
+                   "wrong" if is_wrong else
                    "both_yes" if ty and oy else "both_no")
             counts[key] += 1
             g = per_group.setdefault(v["group"], {"correct": 0, "wrong": 0,
@@ -68,7 +72,9 @@ def main():
             if "true" not in v or "opp" not in v:
                 continue
             ty, oy = v["true"] > 0, v["opp"] > 0
-            rows.append((ty != oy, ty and not oy, v.get("image_id")))
+            lab = v.get("label", 1)
+            ok = (ty and not oy) if lab == 1 else (oy and not ty)
+            rows.append((ty != oy, ok, v.get("image_id")))
         rng = np.random.default_rng(0)
         bc, bd = [], []
         for _ in range(2000):
