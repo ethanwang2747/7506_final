@@ -1,0 +1,3882 @@
+{
+ "adapter": "results/sft/adapter_qp_ce",
+ "n": 480,
+ "margins": [
+  4.103,
+  -1.2373,
+  0.8528,
+  -0.662,
+  0.9661,
+  0.455,
+  -0.9881,
+  -0.9307,
+  -0.7499,
+  -1.4842,
+  0.4733,
+  -1.1668,
+  1.7953,
+  -2.2358,
+  -2.212,
+  -1.0292,
+  -1.625,
+  -1.973,
+  1.375,
+  -2.3686,
+  -1.117,
+  -1.139,
+  0.2044,
+  -1.8632,
+  0.375,
+  -1.1755,
+  -1.8592,
+  -0.662,
+  1.5693,
+  -1.6362,
+  1.6177,
+  1.1382,
+  0.75,
+  -0.4999,
+  2.6972,
+  -0.3749,
+  1.2714,
+  -3.3484,
+  -0.466,
+  -1.9895,
+  1.9618,
+  -3.1404,
+  0.7717,
+  -1.9809,
+  0.576,
+  -1.4083,
+  -0.25,
+  -1.6061,
+  0.375,
+  0.3429,
+  -0.1661,
+  0.1138,
+  0.0,
+  -2.3113,
+  1.853,
+  -1.4883,
+  -1.3812,
+  -1.1249,
+  2.8624,
+  -1.9868,
+  3.6747,
+  2.2071,
+  0.9921,
+  -0.5456,
+  1.4805,
+  1.463,
+  -0.8533,
+  1.2026,
+  3.3791,
+  -0.0169,
+  1.625,
+  0.353,
+  3.3723,
+  -1.4048,
+  -0.2716,
+  1.3593,
+  0.0684,
+  -2.6192,
+  1.4784,
+  0.1251,
+  2.0587,
+  2.3863,
+  0.75,
+  0.2957,
+  0.9204,
+  -2.424,
+  2.7655,
+  2.3236,
+  -1.004,
+  0.25,
+  2.1764,
+  0.5803,
+  1.375,
+  1.8366,
+  0.75,
+  1.8828,
+  0.75,
+  2.0753,
+  -0.4197,
+  1.75,
+  0.375,
+  -0.3451,
+  1.625,
+  -1.1472,
+  -1.3183,
+  -0.125,
+  0.875,
+  1.5299,
+  -0.8077,
+  3.6747,
+  -0.5683,
+  0.125,
+  1.5567,
+  1.1515,
+  1.9735,
+  -0.25,
+  -0.7655,
+  0.9472,
+  1.0,
+  0.0266,
+  1.0832,
+  0.25,
+  0.1817,
+  1.125,
+  2.3236,
+  -0.92,
+  1.4204,
+  -1.0831,
+  1.375,
+  -0.8391,
+  0.2872,
+  -0.1249,
+  0.9395,
+  0.6019,
+  2.4845,
+  0.375,
+  1.4204,
+  1.1668,
+  1.7129,
+  -0.3398,
+  0.6634,
+  0.25,
+  3.3392,
+  -0.174,
+  2.0155,
+  0.625,
+  1.633,
+  -0.375,
+  0.7422,
+  0.6987,
+  0.2641,
+  -0.2052,
+  0.3163,
+  -0.9386,
+  1.576,
+  2.6556,
+  1.875,
+  0.8672,
+  1.9168,
+  1.1172,
+  2.0929,
+  -2.7129,
+  6.3183,
+  -0.8876,
+  0.4548,
+  -0.6778,
+  4.1481,
+  -2.375,
+  4.4264,
+  0.0,
+  -0.3484,
+  -1.2499,
+  1.4679,
+  0.2919,
+  1.375,
+  -4.8057,
+  -0.4042,
+  0.351,
+  2.25,
+  -2.9442,
+  -4.0231,
+  0.149,
+  3.4495,
+  2.9851,
+  6.0514,
+  -0.3574,
+  4.9787,
+  -3.3183,
+  -1.3942,
+  -4.7274,
+  5.0577,
+  -0.8511,
+  -0.4999,
+  -1.1763,
+  -0.2115,
+  0.3298,
+  5.799,
+  3.4543,
+  0.1034,
+  -4.7858,
+  4.5195,
+  2.0,
+  1.9017,
+  -0.9734,
+  5.6933,
+  1.6778,
+  4.8943,
+  0.0,
+  3.5372,
+  -3.5891,
+  1.9679,
+  -4.1555,
+  2.3851,
+  5.0335,
+  5.8828,
+  2.9443,
+  1.9495,
+  -0.2208,
+  2.7765,
+  -1.7324,
+  0.25,
+  0.5,
+  -1.0371,
+  -1.731,
+  -0.7675,
+  -3.1376,
+  4.7235,
+  -3.7122,
+  6.5693,
+  -1.7493,
+  5.6118,
+  -2.3749,
+  1.875,
+  -1.3925,
+  6.3378,
+  -1.1445,
+  1.5796,
+  -2.7499,
+  5.9546,
+  -1.7304,
+  1.5113,
+  3.875,
+  -0.716,
+  -0.231,
+  3.0134,
+  -2.8005,
+  3.0151,
+  -0.3592,
+  -3.9204,
+  -0.0157,
+  2.6363,
+  1.375,
+  0.519,
+  0.5127,
+  1.5126,
+  2.625,
+  0.2563,
+  2.3694,
+  -0.6167,
+  2.3863,
+  0.25,
+  -0.9483,
+  1.3901,
+  -1.875,
+  -1.3417,
+  -0.6149,
+  1.5,
+  -0.625,
+  -2.7025,
+  3.8667,
+  -1.25,
+  -0.1124,
+  4.7387,
+  1.0151,
+  2.1401,
+  -2.2119,
+  0.6491,
+  2.3856,
+  -0.598,
+  -0.25,
+  3.0,
+  -1.6123,
+  0.75,
+  -0.108,
+  2.125,
+  -3.567,
+  1.7803,
+  0.384,
+  -0.4906,
+  -0.3533,
+  -1.3192,
+  1.2669,
+  2.0195,
+  -0.1081,
+  1.8813,
+  0.7658,
+  1.0,
+  1.0267,
+  0.9113,
+  2.625,
+  1.5141,
+  0.7613,
+  2.644,
+  0.017,
+  1.519,
+  -0.1033,
+  2.7235,
+  0.884,
+  0.6376,
+  -0.3511,
+  -2.0998,
+  0.7821,
+  0.5113,
+  -0.591,
+  -1.079,
+  1.2695,
+  2.3869,
+  0.5299,
+  0.2627,
+  2.4543,
+  5.1693,
+  1.111,
+  3.9045,
+  -1.483,
+  4.8137,
+  1.3556,
+  1.8293,
+  -2.101,
+  2.4843,
+  -1.7394,
+  0.1363,
+  -0.2499,
+  -1.1942,
+  0.6075,
+  2.8581,
+  -1.8378,
+  0.6408,
+  0.892,
+  2.121,
+  -2.3324,
+  1.1179,
+  -1.7043,
+  0.375,
+  -2.9868,
+  1.0071,
+  -0.8511,
+  0.0024,
+  -1.856,
+  1.5113,
+  -1.7331,
+  2.0598,
+  -1.1102,
+  1.4859,
+  -1.2399,
+  1.8671,
+  -0.8331,
+  2.0581,
+  -1.7368,
+  -0.6054,
+  3.353,
+  1.5821,
+  1.8511,
+  2.693,
+  -1.3581,
+  2.69,
+  -2.8212,
+  0.6251,
+  0.1251,
+  -0.8649,
+  -0.2429,
+  3.847,
+  0.74,
+  -2.5869,
+  -2.2499,
+  1.1426,
+  -3.5741,
+  1.2544,
+  1.5722,
+  -0.1054,
+  -0.125,
+  3.0157,
+  -0.991,
+  0.625,
+  0.7563,
+  1.2374,
+  -0.6702,
+  3.7657,
+  -0.125,
+  1.125,
+  -0.375,
+  0.1321,
+  -0.2455,
+  0.1391,
+  1.5,
+  4.2056,
+  -1.2426,
+  -0.8417,
+  0.4547,
+  -0.7387,
+  2.235,
+  2.8057,
+  -0.9433,
+  5.3465,
+  -0.875,
+  1.75,
+  2.8222,
+  5.5734,
+  -2.2499,
+  5.522,
+  0.394,
+  -0.6807,
+  1.6887,
+  1.1628,
+  -1.7922,
+  2.1972,
+  -3.9354,
+  -0.0112,
+  1.375,
+  5.653,
+  -3.5042,
+  0.6923,
+  1.0454,
+  3.2596,
+  3.205,
+  7.4762,
+  1.0944,
+  5.1583,
+  -3.682,
+  -1.1057,
+  -4.9054,
+  3.9255,
+  -1.42,
+  -1.2261,
+  -1.1763,
+  0.1913,
+  -2.8004,
+  4.4317,
+  0.9308,
+  1.75,
+  -3.8829,
+  6.1018,
+  -2.0309,
+  4.0745,
+  0.0113,
+  6.3168,
+  2.0866,
+  4.4433,
+  0.5614,
+  2.4708,
+  -4.129,
+  2.8672,
+  -3.6268,
+  5.625,
+  3.25,
+  5.2882,
+  -1.5452,
+  1.1329,
+  0.125,
+  2.3844,
+  -2.7493,
+  -0.231,
+  -0.8907,
+  3.6156,
+  -1.7764,
+  3.2129,
+  -4.1036,
+  5.58,
+  -3.79,
+  6.5006,
+  -3.2274,
+  6.5789,
+  0.25,
+  2.67,
+  -0.8385,
+  7.1377,
+  2.6019,
+  -0.8981,
+  -1.9127,
+  3.875,
+  -1.0155
+ ],
+ "meta": [
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0000",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "2335072"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0000",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "2372163"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0001",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "2389312"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0001",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "2386194"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0002",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "575"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0002",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "2316450"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0003",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "2363630"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0003",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "2364614"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0004",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "2362398"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0004",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "2384655"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0005",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "2358723"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0005",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "2340079"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0006",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "2381398"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0006",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "2356041"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0007",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "2343911"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0007",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "2320162"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0008",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "4622"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0008",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "2393682"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0009",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "2410307"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0009",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "2342838"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0010",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "2378945"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0010",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "2365993"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0011",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "2337449"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0011",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "2364335"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0012",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "2319473"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0012",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "2333167"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0013",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "2381592"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0013",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "2329177"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0014",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "2367682"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0014",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "2342480"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0015",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "2367678"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0015",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "2416649"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0016",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "2317127"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0016",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "2343402"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0017",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "2334334"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0017",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "2399389"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0018",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "2374146"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0018",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "2452"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0019",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "2385021"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0019",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "2407481"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0020",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "4856"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0020",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "2404639"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0021",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "2393577"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0021",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "2388665"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0022",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "2384329"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0022",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "2390108"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0023",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "2369489"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0023",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "2348281"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0024",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "2346426"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0024",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "2345111"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0025",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "2392955"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0025",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "2373862"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0026",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "2379412"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0026",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "2396447"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0027",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "2417436"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0027",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "2403669"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0028",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "2339847"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0028",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "2368660"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0029",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "2323054"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0029",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "2027"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0030",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "2388658"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0030",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "498276"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0031",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "2380181"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0031",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "2377794"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0032",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "2371481"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0032",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "2335118"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0033",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "2331126"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0033",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "2411681"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0034",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "2410495"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0034",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "2404154"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0035",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "2388927"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0035",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "2401863"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0036",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "2401635"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0036",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "2382398"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0037",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "2329566"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0037",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "2384693"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0038",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "2343942"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0038",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "2407388"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0039",
+   "group": "chair|to the left of|table",
+   "role": "source",
+   "label": 1,
+   "image_id": "2355633"
+  },
+  {
+   "pair_id": "spatial:test:chair|to the left of|table:0039",
+   "group": "chair|to the left of|table",
+   "role": "target",
+   "label": 0,
+   "image_id": "713692"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0000",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "2327999"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0000",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "2379799"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0001",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "2394560"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0001",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "2272"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0002",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "713572"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0002",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "2358390"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0003",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "2352342"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0003",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "2377973"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0004",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "2350568"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0004",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "2353765"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0005",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "2346644"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0005",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "2400997"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0006",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "2374661"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0006",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "2323780"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0007",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "2369041"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0007",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "2368559"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0008",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "2379879"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0008",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "2409866"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0009",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "2341861"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0009",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "2861"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0010",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "2372693"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0010",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "285915"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0011",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "2324881"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0011",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "2321891"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0012",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "2328930"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0012",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "2336137"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0013",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "2354629"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0013",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "2349434"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0014",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "2339668"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0014",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "2338191"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0015",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "2387706"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0015",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "2400591"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0016",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "2318392"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0016",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "3898"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0017",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "150507"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0017",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "2398067"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0018",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "2378560"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0018",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "2362398"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0019",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "2395374"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0019",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "2391104"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0020",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "2354154"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0020",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "2395309"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0021",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "1159269"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0021",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "2346600"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0022",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "2325296"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0022",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "2399704"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0023",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "2371"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0023",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "2340509"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0024",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "2901"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0024",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "2365760"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0025",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "2379856"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0025",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "2403125"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0026",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "2357735"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0026",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "2411069"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0027",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "2335798"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0027",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "2364614"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0028",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "2379138"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0028",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "1592545"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0029",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "2330538"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0029",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "713928"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0030",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "2316935"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0030",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "713222"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0031",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "2362149"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0031",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "2368908"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0032",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "2400082"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0032",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "2329136"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0033",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "2377159"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0033",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "2318861"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0034",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "2388904"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0034",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "2412670"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0035",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "2320129"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0035",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "2406733"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0036",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "2334324"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0036",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "2387148"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0037",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "2402334"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0037",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "2413600"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0038",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "2416722"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0038",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "2330934"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0039",
+   "group": "man|to the left of|person",
+   "role": "source",
+   "label": 1,
+   "image_id": "2364258"
+  },
+  {
+   "pair_id": "spatial:test:man|to the left of|person:0039",
+   "group": "man|to the left of|person",
+   "role": "target",
+   "label": 0,
+   "image_id": "285942"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0000",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "2330666"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0000",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2354629"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0001",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "2388873"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0001",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2416057"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0002",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "2412670"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0002",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2366127"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0003",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "713770"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0003",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2413209"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0004",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "2352092"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0004",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2272"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0005",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "2349905"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0005",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2347450"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0006",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "2348670"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0006",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2364258"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0007",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "2412751"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0007",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2347226"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0008",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "2373679"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0008",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2378533"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0009",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "2334878"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0009",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2324119"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0010",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "2861"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0010",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2360622"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0011",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "2404030"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0011",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2384693"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0012",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "2365923"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0012",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2379879"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0013",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "2332878"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0013",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2339204"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0014",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "2317358"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0014",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2337631"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0015",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "2404848"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0015",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2356967"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0016",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "2403125"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0016",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2378123"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0017",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "107903"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0017",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2362149"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0018",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "2336164"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0018",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2402334"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0019",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "2416035"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0019",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2384950"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0020",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "1160038"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0020",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2371568"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0021",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "2359927"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0021",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2416055"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0022",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "2406028"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0022",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2392625"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0023",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "2353038"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0023",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2403180"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0024",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "2411104"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0024",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2339490"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0025",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "2414208"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0025",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2385163"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0026",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "2370926"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0026",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2319853"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0027",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "2374220"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0027",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2320260"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0028",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "4985"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0028",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2343615"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0029",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "2355239"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0029",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2409543"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0030",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "2376201"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0030",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2381547"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0031",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "2327121"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0031",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2403296"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0032",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "3947"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0032",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2395600"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0033",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "2408048"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0033",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2403496"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0034",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "2403045"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0034",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2407807"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0035",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "2389812"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0035",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2409707"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0036",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "2367577"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0036",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2332159"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0037",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "2322244"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0037",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2401477"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0038",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "2335159"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0038",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2379466"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0039",
+   "group": "man|to the right of|woman",
+   "role": "source",
+   "label": 1,
+   "image_id": "2344245"
+  },
+  {
+   "pair_id": "spatial:test:man|to the right of|woman:0039",
+   "group": "man|to the right of|woman",
+   "role": "target",
+   "label": 0,
+   "image_id": "2407659"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0000",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2327999"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0000",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2379799"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0001",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2394560"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0001",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2272"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0002",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "713572"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0002",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2358390"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0003",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2352342"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0003",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2377973"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0004",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2350568"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0004",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2353765"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0005",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2346644"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0005",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2400997"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0006",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2374661"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0006",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2323780"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0007",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2369041"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0007",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2368559"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0008",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2379879"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0008",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2409866"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0009",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2341861"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0009",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2861"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0010",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2372693"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0010",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "285915"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0011",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2324881"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0011",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2321891"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0012",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2328930"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0012",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2336137"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0013",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2354629"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0013",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2349434"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0014",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2339668"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0014",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2338191"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0015",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2387706"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0015",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2400591"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0016",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2318392"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0016",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "3898"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0017",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "150507"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0017",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2398067"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0018",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2378560"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0018",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2362398"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0019",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2395374"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0019",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2391104"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0020",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2354154"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0020",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2395309"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0021",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "1159269"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0021",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2346600"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0022",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2325296"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0022",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2399704"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0023",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2371"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0023",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2340509"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0024",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2901"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0024",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2365760"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0025",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2379856"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0025",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2403125"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0026",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2357735"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0026",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2411069"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0027",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2335798"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0027",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2364614"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0028",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2379138"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0028",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "1592545"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0029",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2330538"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0029",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "713928"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0030",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2316935"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0030",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "713222"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0031",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2362149"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0031",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2368908"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0032",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2400082"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0032",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2329136"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0033",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2377159"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0033",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2318861"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0034",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2388904"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0034",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2412670"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0035",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2320129"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0035",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2406733"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0036",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2334324"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0036",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2387148"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0037",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2402334"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0037",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2413600"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0038",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2416722"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0038",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2330934"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0039",
+   "group": "person|to the right of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2364258"
+  },
+  {
+   "pair_id": "spatial:test:person|to the right of|man:0039",
+   "group": "person|to the right of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "285942"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0000",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "2327592"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0000",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "2367922"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0001",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "3810"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0001",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "2317403"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0002",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "2374317"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0002",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "2357869"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0003",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "2389837"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0003",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "2365375"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0004",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "713542"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0004",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "2355633"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0005",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "2350250"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0005",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "2386569"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0006",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "2349040"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0006",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "2321728"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0007",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "2344867"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0007",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "2363826"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0008",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "2395949"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0008",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "2395097"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0009",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "2391104"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0009",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "2391016"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0010",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "2410596"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0010",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "2344624"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0011",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "2361351"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0011",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "2344439"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0012",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "2392384"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0012",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "2361675"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0013",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "2332111"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0013",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "2380732"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0014",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "3121"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0014",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "2363956"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0015",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "2383409"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0015",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "2395374"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0016",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "2360441"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0016",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "2377810"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0017",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "2328273"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0017",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "4343"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0018",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "2318396"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0018",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "2403961"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0019",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "2400631"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0019",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "2405227"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0020",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "2383936"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0020",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "2345261"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0021",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "2381612"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0021",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "2396663"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0022",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "1159879"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0022",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "2318496"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0023",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "2342323"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0023",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "713854"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0024",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "2392185"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0024",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "2389320"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0025",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "2417201"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0025",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "4761"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0026",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "1856"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0026",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "2405667"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0027",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "2385966"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0027",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "2325388"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0028",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "2358850"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0028",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "2317780"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0029",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "2397397"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0029",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "3935"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0030",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "2352009"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0030",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "2355306"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0031",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "2326327"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0031",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "2416959"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0032",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "2387426"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0032",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "2321264"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0033",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "2333085"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0033",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "3048"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0034",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "2395135"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0034",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "3144"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0035",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "2392355"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0035",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "2335384"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0036",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "2330137"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0036",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "3122"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0037",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "2354301"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0037",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "2405917"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0038",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "2411655"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0038",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "438"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0039",
+   "group": "tree|to the left of|building",
+   "role": "source",
+   "label": 1,
+   "image_id": "2353117"
+  },
+  {
+   "pair_id": "spatial:test:tree|to the left of|building:0039",
+   "group": "tree|to the left of|building",
+   "role": "target",
+   "label": 0,
+   "image_id": "2376240"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0000",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2330666"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0000",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2354629"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0001",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2388873"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0001",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2416057"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0002",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2412670"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0002",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2366127"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0003",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "713770"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0003",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2413209"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0004",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2352092"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0004",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2272"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0005",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2349905"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0005",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2347450"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0006",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2348670"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0006",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2364258"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0007",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2412751"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0007",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2347226"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0008",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2373679"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0008",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2378533"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0009",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2334878"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0009",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2324119"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0010",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2861"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0010",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2360622"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0011",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2404030"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0011",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2384693"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0012",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2365923"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0012",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2379879"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0013",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2332878"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0013",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2339204"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0014",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2317358"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0014",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2337631"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0015",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2404848"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0015",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2356967"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0016",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2403125"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0016",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2378123"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0017",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "107903"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0017",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2362149"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0018",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2336164"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0018",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2402334"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0019",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2416035"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0019",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2384950"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0020",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "1160038"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0020",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2371568"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0021",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2359927"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0021",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2416055"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0022",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2406028"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0022",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2392625"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0023",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2353038"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0023",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2403180"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0024",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2411104"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0024",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2339490"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0025",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2414208"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0025",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2385163"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0026",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2370926"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0026",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2319853"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0027",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2374220"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0027",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2320260"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0028",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "4985"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0028",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2343615"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0029",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2355239"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0029",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2409543"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0030",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2376201"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0030",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2381547"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0031",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2327121"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0031",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2403296"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0032",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "3947"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0032",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2395600"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0033",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2408048"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0033",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2403496"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0034",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2403045"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0034",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2407807"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0035",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2389812"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0035",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2409707"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0036",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2367577"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0036",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2332159"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0037",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2322244"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0037",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2401477"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0038",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2335159"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0038",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2379466"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0039",
+   "group": "woman|to the left of|man",
+   "role": "source",
+   "label": 1,
+   "image_id": "2344245"
+  },
+  {
+   "pair_id": "spatial:test:woman|to the left of|man:0039",
+   "group": "woman|to the left of|man",
+   "role": "target",
+   "label": 0,
+   "image_id": "2407659"
+  }
+ ],
+ "acc": 0.6916666666666667,
+ "auc": 0.7675173611111112,
+ "per_group": {
+  "chair|to the left of|table": {
+   "n": 80,
+   "acc": 0.725,
+   "auc": 0.80375
+  },
+  "man|to the left of|person": {
+   "n": 80,
+   "acc": 0.6,
+   "auc": 0.64
+  },
+  "man|to the right of|woman": {
+   "n": 80,
+   "acc": 0.7375,
+   "auc": 0.84875
+  },
+  "person|to the right of|man": {
+   "n": 80,
+   "acc": 0.6,
+   "auc": 0.585
+  },
+  "tree|to the left of|building": {
+   "n": 80,
+   "acc": 0.75,
+   "auc": 0.8049999999999999
+  },
+  "woman|to the left of|man": {
+   "n": 80,
+   "acc": 0.7375,
+   "auc": 0.8925000000000001
+  }
+ }
+}

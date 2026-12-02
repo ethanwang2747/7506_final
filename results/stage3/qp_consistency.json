@@ -242,5 +242,127 @@
         "n": 80
       }
     }
+  },
+  "qp_pair": {
+    "n_pairs": 480,
+    "correct": 0.83125,
+    "wrong": 0.0,
+    "both_yes": 0.1625,
+    "both_no": 0.00625,
+    "consistency": 0.83125,
+    "consistency_ci": [
+      0.7979166666666667,
+      0.8625
+    ],
+    "direction_accuracy": 1.0,
+    "direction_ci": [
+      1.0,
+      1.0
+    ],
+    "per_group": {
+      "chair|to the left of|table": {
+        "correct": 1.0,
+        "wrong": 0.0,
+        "both_yes": 0.0,
+        "both_no": 0.0,
+        "n": 80
+      },
+      "man|to the left of|person": {
+        "correct": 0.975,
+        "wrong": 0.0,
+        "both_yes": 0.0,
+        "both_no": 0.025,
+        "n": 80
+      },
+      "man|to the right of|woman": {
+        "correct": 0.1875,
+        "wrong": 0.0,
+        "both_yes": 0.8125,
+        "both_no": 0.0,
+        "n": 80
+      },
+      "person|to the right of|man": {
+        "correct": 0.9875,
+        "wrong": 0.0,
+        "both_yes": 0.0,
+        "both_no": 0.0125,
+        "n": 80
+      },
+      "tree|to the left of|building": {
+        "correct": 0.9625,
+        "wrong": 0.0,
+        "both_yes": 0.0375,
+        "both_no": 0.0,
+        "n": 80
+      },
+      "woman|to the left of|man": {
+        "correct": 0.875,
+        "wrong": 0.0,
+        "both_yes": 0.125,
+        "both_no": 0.0,
+        "n": 80
+      }
+    }
+  },
+  "qp_ce": {
+    "n_pairs": 480,
+    "correct": 0.33958333333333335,
+    "wrong": 0.3020833333333333,
+    "both_yes": 0.25416666666666665,
+    "both_no": 0.10416666666666667,
+    "consistency": 0.6416666666666667,
+    "consistency_ci": [
+      0.5979166666666667,
+      0.6833333333333333
+    ],
+    "direction_accuracy": 0.5292207792207793,
+    "direction_ci": [
+      0.47283908447448714,
+      0.5854451199200533
+    ],
+    "per_group": {
+      "chair|to the left of|table": {
+        "correct": 0.375,
+        "wrong": 0.325,
+        "both_yes": 0.0875,
+        "both_no": 0.2125,
+        "n": 80
+      },
+      "man|to the left of|person": {
+        "correct": 0.3125,
+        "wrong": 0.125,
+        "both_yes": 0.4375,
+        "both_no": 0.125,
+        "n": 80
+      },
+      "man|to the right of|woman": {
+        "correct": 0.3875,
+        "wrong": 0.375,
+        "both_yes": 0.15,
+        "both_no": 0.0875,
+        "n": 80
+      },
+      "person|to the right of|man": {
+        "correct": 0.225,
+        "wrong": 0.35,
+        "both_yes": 0.4,
+        "both_no": 0.025,
+        "n": 80
+      },
+      "tree|to the left of|building": {
+        "correct": 0.325,
+        "wrong": 0.3375,
+        "both_yes": 0.25,
+        "both_no": 0.0875,
+        "n": 80
+      },
+      "woman|to the left of|man": {
+        "correct": 0.4125,
+        "wrong": 0.3,
+        "both_yes": 0.2,
+        "both_no": 0.0875,
+        "n": 80
+      }
+    }
   }
 }
