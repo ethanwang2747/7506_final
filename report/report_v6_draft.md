@@ -327,8 +327,9 @@ relation task, and a full-epoch adapter improves relation AUC from 0.600 to
 same intervention leaves open-ended description coverage lower, mostly through
 shorter captions. The defensible claim is a controlled diagnostic chain plus
 intervention evidence for a localization-to-readout bottleneck, not a unique
-spatial mechanism. A same-size Qwen2-VL-2B check shows that the weakness is
-model-specific rather than a general small-VLM limit.
+spatial mechanism. A same-size Qwen2-VL-2B check shows that the weakness is family- and
+training-specific in this single-checkpoint comparison, not a general small-VLM
+limit.
 
 ## 10. Reproducibility
 
@@ -345,3 +346,39 @@ model-specific rather than a general small-VLM limit.
   `results/external_benchmarks_summary.md`.
 - Figures: `results/figures/diagnostics_dashboard.png`,
   `diagnostics_chain.png`, `per_token_probe_dev.png`, `sft_result.png`.
+
+## 11. Stage 3 addendum (2026-12-02)
+
+The measurements below supersede the "readout bottleneck" reading in the
+conclusion. All use the same 480 examples and image-clustered bootstraps.
+
+**Benchmark validity.** The single-box rule (target absolute x only) reaches
+0.871 AUC / 0.804 accuracy, above the best adapter (0.799 / 0.721). The
+same-half subset is 0.721 for the rule and 0.701 for the adapter.
+
+**Measurement validity.** The oracle-box visual side probe is 0.949 on real
+images, 0.994 on gray images, and **0.519** on cropped objects re-encoded
+without coordinates. Content features therefore carry neither position nor
+relation; the earlier 0.95 was token-index leakage. At the decision token, the
+coordinate R^2 is about 0.03 and the same-half XOR label is at chance.
+
+**Training validity.** Natural AUC rises 0.600 -> 0.799 while same-image question
+preference falls 0.615 -> 0.492. QP consistency rises 0.237 -> 0.660 but
+direction accuracy stays 0.498. Margin correlation with the single-box rule
+rises 0.125 -> 0.486. A blank-image control gives 0.333 for base (a pure
+predicate prior, "right") and 0.500 for the full adapter, whose real-image QP
+preference is also 0.500; its question-pair behaviour is indistinguishable from
+having no image.
+
+**Weights.** LoRA modifies 96 text tensors (24 layers) and 108 vision-tower
+tensors (27 layers). Mean principal cosine: same-task different seeds 0.468
+(text) / 0.256 (vision); side-only vs relation-only 0.194 / 0.192; random
+subspace 0.053 / 0.069.
+
+**Input cues.** Red boxes around the two objects do not help QP (0.610 vs
+0.615); dual crops give 0.660 against a 0.633 random-box control.
+
+**Interpretation.** The benchmark score is explained by a predicate prior, a
+visual "left" bias, and absolute position, not by comparison. The recommended
+fix is an evaluation triad (single-box baseline, same-image questions, blank
+image) plus a contrastive same-image objective and a blank-image regulariser.
