@@ -37,6 +37,9 @@ ADAPTERS = {
     "qp_ce": {"qp": "results/sft/eval_qpairs_qp_ce.json",
               "rc": "results/diagnostics/reference_counterfactual_qp_ce.json",
               "rel": "results/sft/eval_relation_qp_ce.json"},
+    "qp_combo": {"qp": "results/sft/eval_qpairs_qp_combo.json",
+                 "rc": "results/diagnostics/reference_counterfactual_qp_combo.json",
+                 "rel": "results/sft/eval_relation_qp_combo.json"},
 }
 
 

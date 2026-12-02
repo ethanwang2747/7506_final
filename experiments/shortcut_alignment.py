@@ -31,6 +31,7 @@ EVALS = {
     "full_s1": "results/sft/eval_relation_full_s1.json",
     "qp_pair": "results/sft/eval_relation_qp_pair.json",
     "qp_ce": "results/sft/eval_relation_qp_ce.json",
+    "qp_combo": "results/sft/eval_relation_qp_combo.json",
 }
 
 

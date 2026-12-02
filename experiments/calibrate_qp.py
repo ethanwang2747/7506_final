@@ -25,6 +25,7 @@ FILES = {
     "full": ("results/sft/eval_qpairs_full.json", "results/stage3/blank_qp_full.json"),
     "qp_pair": ("results/sft/eval_qpairs_qp_pair.json", "results/stage3/blank_qp_qp_pair.json"),
     "qp_ce": ("results/sft/eval_qpairs_qp_ce.json", "results/stage3/blank_qp_qp_ce.json"),
+    "qp_combo": ("results/sft/eval_qpairs_qp_combo.json", "results/stage3/blank_qp_qp_combo.json"),
 }
 
 
