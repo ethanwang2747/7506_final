@@ -326,7 +326,32 @@ relation corpus (2,954 images), with
 A standard answer-token cross-entropy adapter on the same pairs is the control.
 Both are evaluated once on the 480-example test set.
 
-TRAINING_RESULTS_PLACEHOLDER
+**Validation.** On 64 held-out pairs (unseen images), the pairwise adapter
+reaches 0.578 at step 250, 0.750 at 500, and 1.000 at 750; the CE adapter on the
+same data stays between 0.484 and 0.547 throughout. The loss, not the data
+format, decides whether the comparison is learned.
+
+**Test.** On the 480-example test set:
+
+| adapter | QP pair pref | QP acc | QP AUC | natural AUC | RC specificity gap |
+|---|---:|---:|---:|---:|---:|
+| qp_pair (pairwise) | 1.000 | 0.503 | 0.508 | 0.527 | -0.033 |
+| qp_ce (CE) | 0.502 | 0.690 | 0.754 | 0.768 | pending |
+
+The pairwise adapter ranks the true question above its opposite on all 480
+pairs, but its mean margin difference is 14.3 log-odds: both questions are
+pushed far above zero, so the absolute yes/no threshold is meaningless. QP
+accuracy is 0.503 and natural AUC falls to 0.527; the RC horizontal and vertical
+mirrors both lower the margin (-0.98 / -0.97), and the flip rate is zero because
+the margins are saturated. The CE adapter is the mirror image: calibration is
+preserved (QP accuracy 0.690, natural AUC 0.768) but the same-image ranking is at
+chance (0.502).
+
+The two objectives therefore optimise different things: comparison and absolute
+yes/no calibration. The original SFT optimised the latter at the expense of the
+former. A combined objective (pairwise + CE + blank regulariser) is the natural
+next step and is reported separately when available.
+
 
 ## 10. Related work
 
