@@ -157,8 +157,10 @@ def main():
 
     dev = select(read_jsonl(ROOT / args.dev_pairs), args.dev_per_group)
     test = select(read_jsonl(ROOT / args.test_pairs), args.max_per_group)
+    qp_rows = read_jsonl(ROOT / args.qpairs)
     ids = sorted({r[f"{role}_image_id"] for r in dev for role in ("source", "target")}
-                 | {r[f"{role}_image_id"] for r in test for role in ("source", "target")})
+                 | {r[f"{role}_image_id"] for r in test for role in ("source", "target")}
+                 | {r["image_id"] for r in qp_rows})
     images = load_images(ids)
     sg = json.load(open(ROOT / "data/raw/gqa/val_sceneGraphs.json"))
     proc = load_processor(splitting=False)
@@ -218,7 +220,7 @@ def main():
             out["directions"][name] = rec
         outp = ROOT / (args.out or "results/stage3/steering_rc.json")
     else:
-        qp = read_jsonl(ROOT / args.qpairs)
+        qp = qp_rows
         items = [{"question": r["question"], "image": images[r["image_id"]]} for r in qp]
         base = np.zeros(len(qp))
         for name, vec in dirs.items():

@@ -375,6 +375,16 @@ tensors (27 layers). Mean principal cosine: same-task different seeds 0.468
 (text) / 0.256 (vision); side-only vs relation-only 0.194 / 0.192; random
 subspace 0.053 / 0.069.
 
+**Causal steering.** A direction estimated as the mean clean-minus-corrupted
+layer-15 activation (last prompt token) restores the reference counterfactual:
+injecting it at alpha=1 raises the corrupted margin by +0.510, the fraction of
+pairs with clean > corrupted falls from 0.658 to 0.192, and the effect is
+monotone in alpha (+1.059 at 2, +2.109 at 4). A random direction gives -0.088;
+the sign-flipped direction gives -0.472 and raises the flip rate to 0.954. The
+direction is nearly orthogonal to the reference-x axis (cosine 0.062), so the
+effect is not an absolute-position push. This is a sufficiency result, not a
+deployable fix: the direction needs clean/corrupted pairs to estimate.
+
 **Input cues.** Red boxes around the two objects do not help QP (0.610 vs
 0.615); dual crops give 0.660 against a 0.633 random-box control.
 
