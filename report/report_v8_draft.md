@@ -220,6 +220,9 @@ repeated the probes, knockout and mediation analyses.
 - Linear CKA between base and full is 0.74-0.93 for layers 1-17 and drops to
   0.42-0.49 for layers 19-23: the representational change is concentrated in the
   last few layers.
+- Tuned lens confirms the readability shift: base reaches 0.599 at L15 and 0.612
+  at L16 (ceiling 0.61); SFT reaches 0.783 at L15, 0.795 at L16 and 0.799 at
+  L18 (ceiling 0.80). The earlier readability is not a raw-lens artefact.
 - Attention knockout after SFT is still non-specific: blocking all layers'
   text-to-target attention gives preference 0.567 against a random-token control
   of 0.617.
