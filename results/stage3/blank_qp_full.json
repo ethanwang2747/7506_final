@@ -7687,32 +7687,32 @@
   ],
   "pair_pref": 0.5,
   "pair_pref_ci": [
-    0.45625,
+    0.45416666666666666,
     0.54375
   ],
   "per_group": {
     "chair|to the left of|table": {
-      "pref": 0.0,
+      "pref": 0.5,
       "n": 80
     },
     "man|to the left of|person": {
-      "pref": 0.0,
+      "pref": 0.5,
       "n": 80
     },
     "man|to the right of|woman": {
-      "pref": 1.0,
+      "pref": 0.5,
       "n": 80
     },
     "person|to the right of|man": {
-      "pref": 1.0,
+      "pref": 0.5,
       "n": 80
     },
     "tree|to the left of|building": {
-      "pref": 1.0,
+      "pref": 0.5,
       "n": 80
     },
     "woman|to the left of|man": {
-      "pref": 0.0,
+      "pref": 0.5,
       "n": 80
     }
   }

@@ -1,0 +1,1481 @@
+{
+ "adapter": "results/sft/adapter_qp_pair2",
+ "n_pairs": 240,
+ "conditions": {
+  "ref_hflip": {
+   "mean_delta": -0.48848797380924225,
+   "median_delta": -0.1530911922454834,
+   "frac_flip": 0.19166666666666668,
+   "frac_drop_0.5": 0.3541666666666667,
+   "pair_pref": 0.6291666666666667,
+   "pair_pref_ci": [
+    0.5666666666666667,
+    0.6875
+   ]
+  },
+  "ref_vflip": {
+   "mean_delta": -0.02244015286366145,
+   "median_delta": 0.003739982843399048,
+   "frac_flip": 0.08333333333333333,
+   "frac_drop_0.5": 0.15416666666666667,
+   "pair_pref": 0.4875,
+   "pair_pref_ci": [
+    0.425,
+    0.5541666666666667
+   ]
+  },
+  "ref_gray": {
+   "mean_delta": -0.48789939396083354,
+   "median_delta": -0.1249254047870636,
+   "frac_flip": 0.19583333333333333,
+   "frac_drop_0.5": 0.3625,
+   "pair_pref": 0.5875,
+   "pair_pref_ci": [
+    0.525,
+    0.6458333333333334
+   ]
+  }
+ },
+ "per_pair": {
+  "spatial:test:chair|to the left of|table:0000": {
+   "original": 1.7570964097976685,
+   "ref_hflip": -0.8631048202514648,
+   "ref_vflip": 1.8791117668151855,
+   "ref_gray": 2.1270086765289307
+  },
+  "spatial:test:chair|to the left of|table:0001": {
+   "original": 0.12429887056350708,
+   "ref_hflip": -1.385057806968689,
+   "ref_vflip": 0.24929887056350708,
+   "ref_gray": -0.25494760274887085
+  },
+  "spatial:test:chair|to the left of|table:0002": {
+   "original": 1.4363417625427246,
+   "ref_hflip": 1.4786829948425293,
+   "ref_vflip": 0.9783394932746887,
+   "ref_gray": 1.1215620040893555
+  },
+  "spatial:test:chair|to the left of|table:0003": {
+   "original": -0.7716163992881775,
+   "ref_hflip": -0.670610785484314,
+   "ref_vflip": -0.6754751205444336,
+   "ref_gray": -0.6424977779388428
+  },
+  "spatial:test:chair|to the left of|table:0004": {
+   "original": 4.589557647705078e-06,
+   "ref_hflip": 0.12677866220474243,
+   "ref_vflip": 0.11871099472045898,
+   "ref_gray": 0.5020080804824829
+  },
+  "spatial:test:chair|to the left of|table:0005": {
+   "original": -0.12342172861099243,
+   "ref_hflip": -0.5025437474250793,
+   "ref_vflip": -1.1328935623168945,
+   "ref_gray": -0.011256575584411621
+  },
+  "spatial:test:chair|to the left of|table:0006": {
+   "original": 1.748333215713501,
+   "ref_hflip": 1.4985239505767822,
+   "ref_vflip": 0.6099635362625122,
+   "ref_gray": -0.5147953033447266
+  },
+  "spatial:test:chair|to the left of|table:0007": {
+   "original": -1.521308183670044,
+   "ref_hflip": -1.3883733749389648,
+   "ref_vflip": -1.5267078876495361,
+   "ref_gray": -0.9052642583847046
+  },
+  "spatial:test:chair|to the left of|table:0008": {
+   "original": -1.086525321006775,
+   "ref_hflip": -0.9545745849609375,
+   "ref_vflip": -0.8331236839294434,
+   "ref_gray": -0.9386383295059204
+  },
+  "spatial:test:chair|to the left of|table:0009": {
+   "original": 0.720783531665802,
+   "ref_hflip": -0.38760602474212646,
+   "ref_vflip": 1.2500033378601074,
+   "ref_gray": -0.045665621757507324
+  },
+  "spatial:test:chair|to the left of|table:0010": {
+   "original": -0.6074389219284058,
+   "ref_hflip": -0.3925320506095886,
+   "ref_vflip": -0.7304608225822449,
+   "ref_gray": -0.4999880790710449
+  },
+  "spatial:test:chair|to the left of|table:0011": {
+   "original": -0.007951080799102783,
+   "ref_hflip": -0.5267009139060974,
+   "ref_vflip": -0.008937299251556396,
+   "ref_gray": 0.11605900526046753
+  },
+  "spatial:test:chair|to the left of|table:0012": {
+   "original": 2.243194341659546,
+   "ref_hflip": 0.11842107772827148,
+   "ref_vflip": 1.7417044639587402,
+   "ref_gray": 1.103756070137024
+  },
+  "spatial:test:chair|to the left of|table:0013": {
+   "original": -0.8749874234199524,
+   "ref_hflip": -1.1249854564666748,
+   "ref_vflip": -2.7858870029449463,
+   "ref_gray": -1.6390924453735352
+  },
+  "spatial:test:chair|to the left of|table:0014": {
+   "original": 1.500006079673767,
+   "ref_hflip": 1.261277437210083,
+   "ref_vflip": 1.385060429573059,
+   "ref_gray": 0.22612667083740234
+  },
+  "spatial:test:chair|to the left of|table:0015": {
+   "original": 0.4316897392272949,
+   "ref_hflip": 0.7345049381256104,
+   "ref_vflip": 0.23451447486877441,
+   "ref_gray": 0.685579776763916
+  },
+  "spatial:test:chair|to the left of|table:0016": {
+   "original": 6.616115570068359e-06,
+   "ref_hflip": 0.1250154972076416,
+   "ref_vflip": 0.11495596170425415,
+   "ref_gray": -0.4824400544166565
+  },
+  "spatial:test:chair|to the left of|table:0017": {
+   "original": 1.000013828277588,
+   "ref_hflip": 0.8609061241149902,
+   "ref_vflip": 1.2500067949295044,
+   "ref_gray": 0.6170362234115601
+  },
+  "spatial:test:chair|to the left of|table:0018": {
+   "original": 0.19824808835983276,
+   "ref_hflip": 0.2519874572753906,
+   "ref_vflip": 0.1702759861946106,
+   "ref_gray": 0.16140997409820557
+  },
+  "spatial:test:chair|to the left of|table:0019": {
+   "original": -0.41745734214782715,
+   "ref_hflip": -0.06517881155014038,
+   "ref_vflip": -0.5267134308815002,
+   "ref_gray": -0.8988722562789917
+  },
+  "spatial:test:chair|to the left of|table:0020": {
+   "original": 1.7769465446472168,
+   "ref_hflip": 1.81684410572052,
+   "ref_vflip": -0.987342894077301,
+   "ref_gray": 1.7911908626556396
+  },
+  "spatial:test:chair|to the left of|table:0021": {
+   "original": -0.3417011499404907,
+   "ref_hflip": -0.3297269344329834,
+   "ref_vflip": -0.5505067706108093,
+   "ref_gray": -0.183729887008667
+  },
+  "spatial:test:chair|to the left of|table:0022": {
+   "original": 0.6226181387901306,
+   "ref_hflip": 0.8715241551399231,
+   "ref_vflip": 2.0020062923431396,
+   "ref_gray": -0.9999873638153076
+  },
+  "spatial:test:chair|to the left of|table:0023": {
+   "original": -0.1634122133255005,
+   "ref_hflip": 0.3750115633010864,
+   "ref_vflip": -0.2499874234199524,
+   "ref_gray": -0.15421295166015625
+  },
+  "spatial:test:chair|to the left of|table:0024": {
+   "original": 0.264120876789093,
+   "ref_hflip": -0.11087691783905029,
+   "ref_vflip": 0.5000096559524536,
+   "ref_gray": 0.4887305200099945
+  },
+  "spatial:test:chair|to the left of|table:0025": {
+   "original": 9.715557098388672e-06,
+   "ref_hflip": 0.002565324306488037,
+   "ref_vflip": -0.23870998620986938,
+   "ref_gray": -0.12498092651367188
+  },
+  "spatial:test:chair|to the left of|table:0026": {
+   "original": -0.3940128684043884,
+   "ref_hflip": -0.6320894956588745,
+   "ref_vflip": -0.521361231803894,
+   "ref_gray": -0.6368860006332397
+  },
+  "spatial:test:chair|to the left of|table:0027": {
+   "original": 0.2556034326553345,
+   "ref_hflip": 0.2556034326553345,
+   "ref_vflip": -2.1329452991485596,
+   "ref_gray": 0.824502170085907
+  },
+  "spatial:test:chair|to the left of|table:0028": {
+   "original": -1.5133719444274902,
+   "ref_hflip": -1.508281946182251,
+   "ref_vflip": -1.2526979446411133,
+   "ref_gray": -1.6282298564910889
+  },
+  "spatial:test:chair|to the left of|table:0029": {
+   "original": 1.3379329442977905,
+   "ref_hflip": 1.4759917259216309,
+   "ref_vflip": 1.3425543308258057,
+   "ref_gray": 1.6059980392456055
+  },
+  "spatial:test:chair|to the left of|table:0030": {
+   "original": 3.6277108192443848,
+   "ref_hflip": 3.129150390625,
+   "ref_vflip": 2.128457546234131,
+   "ref_gray": 3.381498336791992
+  },
+  "spatial:test:chair|to the left of|table:0031": {
+   "original": 1.516440749168396,
+   "ref_hflip": 0.6778432130813599,
+   "ref_vflip": 1.4174840450286865,
+   "ref_gray": 1.1439744234085083
+  },
+  "spatial:test:chair|to the left of|table:0032": {
+   "original": 0.747999906539917,
+   "ref_hflip": 0.6225975751876831,
+   "ref_vflip": 0.8725988864898682,
+   "ref_gray": 0.12155592441558838
+  },
+  "spatial:test:chair|to the left of|table:0033": {
+   "original": -0.3749958276748657,
+   "ref_hflip": -0.8966591358184814,
+   "ref_vflip": -0.4999868869781494,
+   "ref_gray": -0.3989851474761963
+  },
+  "spatial:test:chair|to the left of|table:0034": {
+   "original": 3.1311895847320557,
+   "ref_hflip": 2.8854451179504395,
+   "ref_vflip": -2.773914337158203,
+   "ref_gray": 0.12844932079315186
+  },
+  "spatial:test:chair|to the left of|table:0035": {
+   "original": 0.46974584460258484,
+   "ref_hflip": 0.46974584460258484,
+   "ref_vflip": 0.23506230115890503,
+   "ref_gray": 0.7075444459915161
+  },
+  "spatial:test:chair|to the left of|table:0036": {
+   "original": 0.9887483716011047,
+   "ref_hflip": 0.8845666646957397,
+   "ref_vflip": 0.9641820192337036,
+   "ref_gray": 0.49006158113479614
+  },
+  "spatial:test:chair|to the left of|table:0037": {
+   "original": 0.3750041127204895,
+   "ref_hflip": -0.1293923258781433,
+   "ref_vflip": 0.4976116120815277,
+   "ref_gray": -0.753048300743103
+  },
+  "spatial:test:chair|to the left of|table:0038": {
+   "original": -1.001387596130371,
+   "ref_hflip": -1.2550172805786133,
+   "ref_vflip": -1.129502534866333,
+   "ref_gray": -0.24999648332595825
+  },
+  "spatial:test:chair|to the left of|table:0039": {
+   "original": 0.12207299470901489,
+   "ref_hflip": 0.12207299470901489,
+   "ref_vflip": -1.511226773262024,
+   "ref_gray": 0.6249978542327881
+  },
+  "spatial:test:man|to the left of|person:0000": {
+   "original": 0.24868816137313843,
+   "ref_hflip": 0.2476906180381775,
+   "ref_vflip": 0.49808332324028015,
+   "ref_gray": -0.5027797222137451
+  },
+  "spatial:test:man|to the left of|person:0001": {
+   "original": -0.2541434168815613,
+   "ref_hflip": -0.5044095516204834,
+   "ref_vflip": -0.12998813390731812,
+   "ref_gray": -0.37804508209228516
+  },
+  "spatial:test:man|to the left of|person:0002": {
+   "original": 0.6167004108428955,
+   "ref_hflip": -0.894761323928833,
+   "ref_vflip": 1.244234561920166,
+   "ref_gray": 0.9946750402450562
+  },
+  "spatial:test:man|to the left of|person:0003": {
+   "original": 0.624998927116394,
+   "ref_hflip": -0.6311804056167603,
+   "ref_vflip": 1.2500001192092896,
+   "ref_gray": 2.499284267425537
+  },
+  "spatial:test:man|to the left of|person:0004": {
+   "original": -0.9053207635879517,
+   "ref_hflip": -0.26883548498153687,
+   "ref_vflip": -0.6802939176559448,
+   "ref_gray": -0.2887263298034668
+  },
+  "spatial:test:man|to the left of|person:0005": {
+   "original": 0.36670857667922974,
+   "ref_hflip": 0.1195298433303833,
+   "ref_vflip": 0.37085461616516113,
+   "ref_gray": 0.866706132888794
+  },
+  "spatial:test:man|to the left of|person:0006": {
+   "original": 0.982801079750061,
+   "ref_hflip": -0.02114349603652954,
+   "ref_vflip": 0.7320075631141663,
+   "ref_gray": 0.9887708425521851
+  },
+  "spatial:test:man|to the left of|person:0007": {
+   "original": -0.508919894695282,
+   "ref_hflip": -0.636602520942688,
+   "ref_vflip": 0.8561558723449707,
+   "ref_gray": 0.11020302772521973
+  },
+  "spatial:test:man|to the left of|person:0008": {
+   "original": -0.162977397441864,
+   "ref_hflip": -0.17584097385406494,
+   "ref_vflip": -0.03405451774597168,
+   "ref_gray": -0.021344244480133057
+  },
+  "spatial:test:man|to the left of|person:0009": {
+   "original": -1.182944416999817,
+   "ref_hflip": -1.0432381629943848,
+   "ref_vflip": -1.1962772607803345,
+   "ref_gray": -1.1899657249450684
+  },
+  "spatial:test:man|to the left of|person:0010": {
+   "original": -0.2739318013191223,
+   "ref_hflip": 0.49308136105537415,
+   "ref_vflip": 0.10098671913146973,
+   "ref_gray": -0.04566925764083862
+  },
+  "spatial:test:man|to the left of|person:0011": {
+   "original": -0.9295013546943665,
+   "ref_hflip": -1.575268268585205,
+   "ref_vflip": -1.0577574968338013,
+   "ref_gray": -1.043306589126587
+  },
+  "spatial:test:man|to the left of|person:0012": {
+   "original": -0.12878042459487915,
+   "ref_hflip": 0.11984425783157349,
+   "ref_vflip": 0.11285942792892456,
+   "ref_gray": -0.012220978736877441
+  },
+  "spatial:test:man|to the left of|person:0013": {
+   "original": 0.24775302410125732,
+   "ref_hflip": 0.24743866920471191,
+   "ref_vflip": 0.24692201614379883,
+   "ref_gray": 2.2448489665985107
+  },
+  "spatial:test:man|to the left of|person:0014": {
+   "original": -0.5238624811172485,
+   "ref_hflip": 1.872710943222046,
+   "ref_vflip": -0.32204341888427734,
+   "ref_gray": -0.028317391872406006
+  },
+  "spatial:test:man|to the left of|person:0015": {
+   "original": -0.6357376575469971,
+   "ref_hflip": -1.141696572303772,
+   "ref_vflip": -0.3866000175476074,
+   "ref_gray": -1.016695499420166
+  },
+  "spatial:test:man|to the left of|person:0016": {
+   "original": 1.368826150894165,
+   "ref_hflip": -1.0101597309112549,
+   "ref_vflip": 1.7445409297943115,
+   "ref_gray": 1.4962148666381836
+  },
+  "spatial:test:man|to the left of|person:0017": {
+   "original": 0.24067622423171997,
+   "ref_hflip": -0.39372992515563965,
+   "ref_vflip": -0.5143457651138306,
+   "ref_gray": 0.4898882806301117
+  },
+  "spatial:test:man|to the left of|person:0018": {
+   "original": -0.5165834426879883,
+   "ref_hflip": -0.6432665586471558,
+   "ref_vflip": -0.39249736070632935,
+   "ref_gray": -0.4003409743309021
+  },
+  "spatial:test:man|to the left of|person:0019": {
+   "original": 0.36246955394744873,
+   "ref_hflip": 0.3599780797958374,
+   "ref_vflip": -0.26324260234832764,
+   "ref_gray": 0.24423879384994507
+  },
+  "spatial:test:man|to the left of|person:0020": {
+   "original": 1.1312965154647827,
+   "ref_hflip": 1.6383819580078125,
+   "ref_vflip": 1.2499998807907104,
+   "ref_gray": 2.2496588230133057
+  },
+  "spatial:test:man|to the left of|person:0021": {
+   "original": -0.13221734762191772,
+   "ref_hflip": -0.2547929883003235,
+   "ref_vflip": -0.007219195365905762,
+   "ref_gray": -0.2626997232437134
+  },
+  "spatial:test:man|to the left of|person:0022": {
+   "original": 0.11954963207244873,
+   "ref_hflip": -0.37907445430755615,
+   "ref_vflip": -0.12981444597244263,
+   "ref_gray": 0.24747049808502197
+  },
+  "spatial:test:man|to the left of|person:0023": {
+   "original": 0.12025600671768188,
+   "ref_hflip": -0.0054528117179870605,
+   "ref_vflip": 0.24746805429458618,
+   "ref_gray": 1.1233590841293335
+  },
+  "spatial:test:man|to the left of|person:0024": {
+   "original": 0.5870137214660645,
+   "ref_hflip": 0.3480304479598999,
+   "ref_vflip": 0.6036494970321655,
+   "ref_gray": 0.36139827966690063
+  },
+  "spatial:test:man|to the left of|person:0025": {
+   "original": -0.7516716718673706,
+   "ref_hflip": -0.0015738606452941895,
+   "ref_vflip": 0.12271088361740112,
+   "ref_gray": -0.25659656524658203
+  },
+  "spatial:test:man|to the left of|person:0026": {
+   "original": -0.38234496116638184,
+   "ref_hflip": -0.26325297355651855,
+   "ref_vflip": -0.02134859561920166,
+   "ref_gray": -0.13198983669281006
+  },
+  "spatial:test:man|to the left of|person:0027": {
+   "original": 0.978641152381897,
+   "ref_hflip": 0.6131125688552856,
+   "ref_vflip": 0.986611008644104,
+   "ref_gray": 1.3675628900527954
+  },
+  "spatial:test:man|to the left of|person:0028": {
+   "original": 0.49621471762657166,
+   "ref_hflip": 0.12000036239624023,
+   "ref_vflip": 1.6230580806732178,
+   "ref_gray": 1.498417615890503
+  },
+  "spatial:test:man|to the left of|person:0029": {
+   "original": 0.2457348108291626,
+   "ref_hflip": -0.758238673210144,
+   "ref_vflip": 0.22141647338867188,
+   "ref_gray": -0.6437345147132874
+  },
+  "spatial:test:man|to the left of|person:0030": {
+   "original": -0.3749959468841553,
+   "ref_hflip": -0.2525620460510254,
+   "ref_vflip": -0.12562710046768188,
+   "ref_gray": -0.49729499220848083
+  },
+  "spatial:test:man|to the left of|person:0031": {
+   "original": 1.6194088459014893,
+   "ref_hflip": 0.08254307508468628,
+   "ref_vflip": 1.9955981969833374,
+   "ref_gray": 2.12229061126709
+  },
+  "spatial:test:man|to the left of|person:0032": {
+   "original": 0.23449432849884033,
+   "ref_hflip": 0.11630189418792725,
+   "ref_vflip": 0.24033653736114502,
+   "ref_gray": -0.1447581648826599
+  },
+  "spatial:test:man|to the left of|person:0033": {
+   "original": 0.37338703870773315,
+   "ref_hflip": -0.6287615299224854,
+   "ref_vflip": 1.249218225479126,
+   "ref_gray": -0.6277709007263184
+  },
+  "spatial:test:man|to the left of|person:0034": {
+   "original": 0.11373507976531982,
+   "ref_hflip": 0.21606606245040894,
+   "ref_vflip": 0.4730239510536194,
+   "ref_gray": 0.48099449276924133
+  },
+  "spatial:test:man|to the left of|person:0035": {
+   "original": -0.42239856719970703,
+   "ref_hflip": -0.5473976731300354,
+   "ref_vflip": -0.43501418828964233,
+   "ref_gray": -0.4337314963340759
+  },
+  "spatial:test:man|to the left of|person:0036": {
+   "original": 0.37037402391433716,
+   "ref_hflip": -0.0044977664947509766,
+   "ref_vflip": 0.11118519306182861,
+   "ref_gray": -0.6295002698898315
+  },
+  "spatial:test:man|to the left of|person:0037": {
+   "original": 1.371253490447998,
+   "ref_hflip": 0.49270138144493103,
+   "ref_vflip": 1.1157598495483398,
+   "ref_gray": 2.247386932373047
+  },
+  "spatial:test:man|to the left of|person:0038": {
+   "original": 0.9946593642234802,
+   "ref_hflip": 0.23250102996826172,
+   "ref_vflip": 0.860058605670929,
+   "ref_gray": -0.9068959951400757
+  },
+  "spatial:test:man|to the left of|person:0039": {
+   "original": 0.9939919710159302,
+   "ref_hflip": -0.5120640993118286,
+   "ref_vflip": 1.2470951080322266,
+   "ref_gray": 1.6203806400299072
+  },
+  "spatial:test:man|to the right of|woman:0000": {
+   "original": 0.5909484624862671,
+   "ref_hflip": 1.215944528579712,
+   "ref_vflip": 1.2197375297546387,
+   "ref_gray": 2.6176488399505615
+  },
+  "spatial:test:man|to the right of|woman:0001": {
+   "original": 3.8772592544555664,
+   "ref_hflip": 2.7330739498138428,
+   "ref_vflip": 3.499997138977051,
+   "ref_gray": 1.1211053133010864
+  },
+  "spatial:test:man|to the right of|woman:0002": {
+   "original": 0.36554354429244995,
+   "ref_hflip": 0.11607241630554199,
+   "ref_vflip": 0.3654441833496094,
+   "ref_gray": 0.3665539026260376
+  },
+  "spatial:test:man|to the right of|woman:0003": {
+   "original": 3.874044895172119,
+   "ref_hflip": 3.2480828762054443,
+   "ref_vflip": 2.6257529258728027,
+   "ref_gray": 1.3732130527496338
+  },
+  "spatial:test:man|to the right of|woman:0004": {
+   "original": 3.49786376953125,
+   "ref_hflip": 2.6149535179138184,
+   "ref_vflip": 4.253443717956543,
+   "ref_gray": 0.473062664270401
+  },
+  "spatial:test:man|to the right of|woman:0005": {
+   "original": -0.663287341594696,
+   "ref_hflip": -0.7932121753692627,
+   "ref_vflip": -0.6702338457107544,
+   "ref_gray": 0.19302093982696533
+  },
+  "spatial:test:man|to the right of|woman:0006": {
+   "original": 1.2019680738449097,
+   "ref_hflip": 1.7381211519241333,
+   "ref_vflip": 2.2952749729156494,
+   "ref_gray": 1.7416003942489624
+  },
+  "spatial:test:man|to the right of|woman:0007": {
+   "original": -1.1365960836410522,
+   "ref_hflip": -0.271231472492218,
+   "ref_vflip": -0.2581480145454407,
+   "ref_gray": 0.1147274374961853
+  },
+  "spatial:test:man|to the right of|woman:0008": {
+   "original": -0.009650766849517822,
+   "ref_hflip": -0.13752329349517822,
+   "ref_vflip": -0.011780321598052979,
+   "ref_gray": 0.23566824197769165
+  },
+  "spatial:test:man|to the right of|woman:0009": {
+   "original": 1.491705298423767,
+   "ref_hflip": 1.8708174228668213,
+   "ref_vflip": 2.244239330291748,
+   "ref_gray": 0.8560318946838379
+  },
+  "spatial:test:man|to the right of|woman:0010": {
+   "original": -1.261486530303955,
+   "ref_hflip": -0.7612180113792419,
+   "ref_vflip": -1.1340787410736084,
+   "ref_gray": 1.2473111152648926
+  },
+  "spatial:test:man|to the right of|woman:0011": {
+   "original": 1.3694167137145996,
+   "ref_hflip": -0.7627996206283569,
+   "ref_vflip": 1.375005841255188,
+   "ref_gray": 1.4981170892715454
+  },
+  "spatial:test:man|to the right of|woman:0012": {
+   "original": 4.7477312088012695,
+   "ref_hflip": 0.8603224158287048,
+   "ref_vflip": 3.622593879699707,
+   "ref_gray": 0.11789923906326294
+  },
+  "spatial:test:man|to the right of|woman:0013": {
+   "original": 2.488898515701294,
+   "ref_hflip": 2.229717969894409,
+   "ref_vflip": 2.2347605228424072,
+   "ref_gray": 0.4832966923713684
+  },
+  "spatial:test:man|to the right of|woman:0014": {
+   "original": 0.24455636739730835,
+   "ref_hflip": 0.36832576990127563,
+   "ref_vflip": 2.110203981399536,
+   "ref_gray": 0.11206358671188354
+  },
+  "spatial:test:man|to the right of|woman:0015": {
+   "original": 3.3829703330993652,
+   "ref_hflip": 3.7500014305114746,
+   "ref_vflip": 3.1419291496276855,
+   "ref_gray": 3.881291627883911
+  },
+  "spatial:test:man|to the right of|woman:0016": {
+   "original": 0.36239635944366455,
+   "ref_hflip": 0.6011336445808411,
+   "ref_vflip": 0.4786936342716217,
+   "ref_gray": 0.34802794456481934
+  },
+  "spatial:test:man|to the right of|woman:0017": {
+   "original": 0.4937964081764221,
+   "ref_hflip": 0.8696326017379761,
+   "ref_vflip": 0.36840081214904785,
+   "ref_gray": 0.8713324069976807
+  },
+  "spatial:test:man|to the right of|woman:0018": {
+   "original": 4.257340431213379,
+   "ref_hflip": 3.8758487701416016,
+   "ref_vflip": 3.499194860458374,
+   "ref_gray": 2.3739187717437744
+  },
+  "spatial:test:man|to the right of|woman:0019": {
+   "original": -0.5212345123291016,
+   "ref_hflip": -0.2689625024795532,
+   "ref_vflip": -0.13993537425994873,
+   "ref_gray": -0.5092419385910034
+  },
+  "spatial:test:man|to the right of|woman:0020": {
+   "original": 2.7366151809692383,
+   "ref_hflip": -0.15903717279434204,
+   "ref_vflip": 2.7259891033172607,
+   "ref_gray": -0.25993508100509644
+  },
+  "spatial:test:man|to the right of|woman:0021": {
+   "original": 1.9849451780319214,
+   "ref_hflip": 0.8659243583679199,
+   "ref_vflip": 2.3511195182800293,
+   "ref_gray": 1.4730197191238403
+  },
+  "spatial:test:man|to the right of|woman:0022": {
+   "original": 4.368487358093262,
+   "ref_hflip": 2.742652416229248,
+   "ref_vflip": 2.3670310974121094,
+   "ref_gray": 0.4894524812698364
+  },
+  "spatial:test:man|to the right of|woman:0023": {
+   "original": 3.2556755542755127,
+   "ref_hflip": -0.0269278883934021,
+   "ref_vflip": 2.6250054836273193,
+   "ref_gray": 2.251237392425537
+  },
+  "spatial:test:man|to the right of|woman:0024": {
+   "original": 1.873235821723938,
+   "ref_hflip": 0.12107324600219727,
+   "ref_vflip": 1.998117446899414,
+   "ref_gray": 1.4936074018478394
+  },
+  "spatial:test:man|to the right of|woman:0025": {
+   "original": 1.2120211124420166,
+   "ref_hflip": -0.14398717880249023,
+   "ref_vflip": 0.8536957502365112,
+   "ref_gray": 1.49362313747406
+  },
+  "spatial:test:man|to the right of|woman:0026": {
+   "original": 1.9128222465515137,
+   "ref_hflip": 2.375034809112549,
+   "ref_vflip": 2.010051727294922,
+   "ref_gray": 1.490644097328186
+  },
+  "spatial:test:man|to the right of|woman:0027": {
+   "original": 3.112783193588257,
+   "ref_hflip": -1.6357810497283936,
+   "ref_vflip": 3.237783908843994,
+   "ref_gray": 2.748063564300537
+  },
+  "spatial:test:man|to the right of|woman:0028": {
+   "original": 0.8581682443618774,
+   "ref_hflip": 0.6962709426879883,
+   "ref_vflip": -0.026952505111694336,
+   "ref_gray": -0.01549607515335083
+  },
+  "spatial:test:man|to the right of|woman:0029": {
+   "original": 1.4730280637741089,
+   "ref_hflip": 1.848024606704712,
+   "ref_vflip": 1.6036850214004517,
+   "ref_gray": 0.461760938167572
+  },
+  "spatial:test:man|to the right of|woman:0030": {
+   "original": 2.110004425048828e-05,
+   "ref_hflip": 0.23049616813659668,
+   "ref_vflip": 1.5298748016357422,
+   "ref_gray": 0.08382272720336914
+  },
+  "spatial:test:man|to the right of|woman:0031": {
+   "original": -0.37924760580062866,
+   "ref_hflip": -0.007924795150756836,
+   "ref_vflip": -0.25697237253189087,
+   "ref_gray": -0.006586611270904541
+  },
+  "spatial:test:man|to the right of|woman:0032": {
+   "original": -0.4129822850227356,
+   "ref_hflip": -0.2689923048019409,
+   "ref_vflip": -0.14887499809265137,
+   "ref_gray": -0.3893395662307739
+  },
+  "spatial:test:man|to the right of|woman:0033": {
+   "original": 2.986612558364868,
+   "ref_hflip": 2.4917070865631104,
+   "ref_vflip": 2.739447593688965,
+   "ref_gray": 0.6139005422592163
+  },
+  "spatial:test:man|to the right of|woman:0034": {
+   "original": 3.9910411834716797,
+   "ref_hflip": 2.9842543601989746,
+   "ref_vflip": 3.5100486278533936,
+   "ref_gray": 1.4934240579605103
+  },
+  "spatial:test:man|to the right of|woman:0035": {
+   "original": 4.626140117645264,
+   "ref_hflip": 4.624667644500732,
+   "ref_vflip": 4.377429485321045,
+   "ref_gray": 0.6225916147232056
+  },
+  "spatial:test:man|to the right of|woman:0036": {
+   "original": 1.2331054210662842,
+   "ref_hflip": 1.0980560779571533,
+   "ref_vflip": 1.7367630004882812,
+   "ref_gray": 1.2376818656921387
+  },
+  "spatial:test:man|to the right of|woman:0037": {
+   "original": 4.498775959014893,
+   "ref_hflip": 1.1142123937606812,
+   "ref_vflip": 3.621755838394165,
+   "ref_gray": 1.6218552589416504
+  },
+  "spatial:test:man|to the right of|woman:0038": {
+   "original": 2.0000007152557373,
+   "ref_hflip": 1.875001311302185,
+   "ref_vflip": 1.7469463348388672,
+   "ref_gray": 2.124998092651367
+  },
+  "spatial:test:man|to the right of|woman:0039": {
+   "original": 4.366962909698486,
+   "ref_hflip": 3.3709733486175537,
+   "ref_vflip": 4.6169633865356445,
+   "ref_gray": 3.8746085166931152
+  },
+  "spatial:test:person|to the right of|man:0000": {
+   "original": 0.5000155568122864,
+   "ref_hflip": 1.116054892539978,
+   "ref_vflip": 0.8925718069076538,
+   "ref_gray": -0.24997872114181519
+  },
+  "spatial:test:person|to the right of|man:0001": {
+   "original": -0.5091609954833984,
+   "ref_hflip": -0.507213830947876,
+   "ref_vflip": -0.00679326057434082,
+   "ref_gray": -0.7522510290145874
+  },
+  "spatial:test:person|to the right of|man:0002": {
+   "original": 1.5000264644622803,
+   "ref_hflip": 2.651731014251709,
+   "ref_vflip": 1.2324784994125366,
+   "ref_gray": 0.6099593639373779
+  },
+  "spatial:test:person|to the right of|man:0003": {
+   "original": 3.3221945762634277,
+   "ref_hflip": 1.2500113248825073,
+   "ref_vflip": 3.1655538082122803,
+   "ref_gray": 1.2713263034820557
+  },
+  "spatial:test:person|to the right of|man:0004": {
+   "original": -1.5637552738189697,
+   "ref_hflip": -1.6125563383102417,
+   "ref_vflip": -0.8069673180580139,
+   "ref_gray": -1.788426399230957
+  },
+  "spatial:test:person|to the right of|man:0005": {
+   "original": 1.8482952117919922,
+   "ref_hflip": 2.095161199569702,
+   "ref_vflip": 1.9543615579605103,
+   "ref_gray": 1.2420364618301392
+  },
+  "spatial:test:person|to the right of|man:0006": {
+   "original": 1.3222002983093262,
+   "ref_hflip": -0.6837092041969299,
+   "ref_vflip": 0.9588303565979004,
+   "ref_gray": 1.2026143074035645
+  },
+  "spatial:test:person|to the right of|man:0007": {
+   "original": 0.35602205991744995,
+   "ref_hflip": -0.4082397222518921,
+   "ref_vflip": -0.672351598739624,
+   "ref_gray": -0.6632189154624939
+  },
+  "spatial:test:person|to the right of|man:0008": {
+   "original": -0.44188302755355835,
+   "ref_hflip": -0.2924337387084961,
+   "ref_vflip": -0.44188281893730164,
+   "ref_gray": -0.4287062883377075
+  },
+  "spatial:test:person|to the right of|man:0009": {
+   "original": -1.8484609127044678,
+   "ref_hflip": -0.0878259539604187,
+   "ref_vflip": -1.8416779041290283,
+   "ref_gray": -1.0379772186279297
+  },
+  "spatial:test:person|to the right of|man:0010": {
+   "original": 0.02989894151687622,
+   "ref_hflip": -0.3191971778869629,
+   "ref_vflip": 0.6837818622589111,
+   "ref_gray": -1.0269317626953125
+  },
+  "spatial:test:person|to the right of|man:0011": {
+   "original": -0.10540914535522461,
+   "ref_hflip": -0.10540914535522461,
+   "ref_vflip": -0.33589208126068115,
+   "ref_gray": -0.20468145608901978
+  },
+  "spatial:test:person|to the right of|man:0012": {
+   "original": -1.0110357999801636,
+   "ref_hflip": -0.8812713623046875,
+   "ref_vflip": -0.8877965211868286,
+   "ref_gray": -0.7662442922592163
+  },
+  "spatial:test:person|to the right of|man:0013": {
+   "original": 1.1187188625335693,
+   "ref_hflip": 0.7500197887420654,
+   "ref_vflip": 1.2429299354553223,
+   "ref_gray": 2.99613356590271
+  },
+  "spatial:test:person|to the right of|man:0014": {
+   "original": -0.659349799156189,
+   "ref_hflip": -0.40890997648239136,
+   "ref_vflip": -0.7928650379180908,
+   "ref_gray": -0.15528684854507446
+  },
+  "spatial:test:person|to the right of|man:0015": {
+   "original": -1.5071933269500732,
+   "ref_hflip": -1.0055711269378662,
+   "ref_vflip": -0.7663845419883728,
+   "ref_gray": -1.1418235301971436
+  },
+  "spatial:test:person|to the right of|man:0016": {
+   "original": 2.000009059906006,
+   "ref_hflip": -0.13419991731643677,
+   "ref_vflip": 3.248518228530884,
+   "ref_gray": 0.36493563652038574
+  },
+  "spatial:test:person|to the right of|man:0017": {
+   "original": 0.41142892837524414,
+   "ref_hflip": -0.5418612957000732,
+   "ref_vflip": 0.1704871654510498,
+   "ref_gray": -0.15903812646865845
+  },
+  "spatial:test:person|to the right of|man:0018": {
+   "original": 0.07222139835357666,
+   "ref_hflip": 0.17555367946624756,
+   "ref_vflip": 0.5581120252609253,
+   "ref_gray": 0.33256709575653076
+  },
+  "spatial:test:person|to the right of|man:0019": {
+   "original": -0.025668323040008545,
+   "ref_hflip": -0.7591941356658936,
+   "ref_vflip": -0.645088791847229,
+   "ref_gray": -0.9081470966339111
+  },
+  "spatial:test:person|to the right of|man:0020": {
+   "original": 2.636369228363037,
+   "ref_hflip": 0.8673444986343384,
+   "ref_vflip": 3.0081498622894287,
+   "ref_gray": -1.1267633438110352
+  },
+  "spatial:test:person|to the right of|man:0021": {
+   "original": 0.23592060804367065,
+   "ref_hflip": 0.4761343002319336,
+   "ref_vflip": 0.09517627954483032,
+   "ref_gray": 1.3673409223556519
+  },
+  "spatial:test:person|to the right of|man:0022": {
+   "original": 1.2469271421432495,
+   "ref_hflip": 0.007105231285095215,
+   "ref_vflip": 0.872604250907898,
+   "ref_gray": 1.2500102519989014
+  },
+  "spatial:test:person|to the right of|man:0023": {
+   "original": 1.3602144718170166,
+   "ref_hflip": 1.2026197910308838,
+   "ref_vflip": 1.9777226448059082,
+   "ref_gray": -1.2602593898773193
+  },
+  "spatial:test:person|to the right of|man:0024": {
+   "original": -0.7051721811294556,
+   "ref_hflip": -0.5877642631530762,
+   "ref_vflip": -0.5383595824241638,
+   "ref_gray": -0.9254776239395142
+  },
+  "spatial:test:person|to the right of|man:0025": {
+   "original": -0.5045092701911926,
+   "ref_hflip": -0.7559930086135864,
+   "ref_vflip": -1.1271482706069946,
+   "ref_gray": -1.7629610300064087
+  },
+  "spatial:test:person|to the right of|man:0026": {
+   "original": -0.3749796152114868,
+   "ref_hflip": 0.36606305837631226,
+   "ref_vflip": 1.5089621543884277,
+   "ref_gray": 0.996552586555481
+  },
+  "spatial:test:person|to the right of|man:0027": {
+   "original": 2.087869882583618,
+   "ref_hflip": 2.8557302951812744,
+   "ref_vflip": 2.079759359359741,
+   "ref_gray": 3.055750846862793
+  },
+  "spatial:test:person|to the right of|man:0028": {
+   "original": 0.8750098347663879,
+   "ref_hflip": 0.23997217416763306,
+   "ref_vflip": 0.3592683672904968,
+   "ref_gray": 0.8580803871154785
+  },
+  "spatial:test:person|to the right of|man:0029": {
+   "original": 1.4598146677017212,
+   "ref_hflip": -0.44702741503715515,
+   "ref_vflip": 0.9279587864875793,
+   "ref_gray": -0.5430967807769775
+  },
+  "spatial:test:person|to the right of|man:0030": {
+   "original": -0.12498438358306885,
+   "ref_hflip": -0.015727996826171875,
+   "ref_vflip": 0.012629568576812744,
+   "ref_gray": -0.3749867081642151
+  },
+  "spatial:test:person|to the right of|man:0031": {
+   "original": 2.712015390396118,
+   "ref_hflip": 0.56500643491745,
+   "ref_vflip": 1.6848384141921997,
+   "ref_gray": -0.6653352975845337
+  },
+  "spatial:test:person|to the right of|man:0032": {
+   "original": 0.24208080768585205,
+   "ref_hflip": 0.22616535425186157,
+   "ref_vflip": 0.49208101630210876,
+   "ref_gray": 0.3670632839202881
+  },
+  "spatial:test:person|to the right of|man:0033": {
+   "original": 1.2423348426818848,
+   "ref_hflip": 1.1196659803390503,
+   "ref_vflip": 0.24598610401153564,
+   "ref_gray": -0.4254944324493408
+  },
+  "spatial:test:person|to the right of|man:0034": {
+   "original": 1.0000183582305908,
+   "ref_hflip": 3.1376171112060547,
+   "ref_vflip": 1.5000101327896118,
+   "ref_gray": 1.2600672245025635
+  },
+  "spatial:test:person|to the right of|man:0035": {
+   "original": -0.8834748268127441,
+   "ref_hflip": 0.5745194554328918,
+   "ref_vflip": -0.24798858165740967,
+   "ref_gray": 0.8325512409210205
+  },
+  "spatial:test:person|to the right of|man:0036": {
+   "original": 0.6060205698013306,
+   "ref_hflip": 0.4472081661224365,
+   "ref_vflip": 0.3212907910346985,
+   "ref_gray": -0.26038938760757446
+  },
+  "spatial:test:person|to the right of|man:0037": {
+   "original": 0.9711230993270874,
+   "ref_hflip": 0.5821263790130615,
+   "ref_vflip": 2.1036577224731445,
+   "ref_gray": -1.272277593612671
+  },
+  "spatial:test:person|to the right of|man:0038": {
+   "original": 2.728660821914673,
+   "ref_hflip": 0.06124168634414673,
+   "ref_vflip": 0.8599650859832764,
+   "ref_gray": -0.3833903670310974
+  },
+  "spatial:test:person|to the right of|man:0039": {
+   "original": 0.8560265302658081,
+   "ref_hflip": 0.3581138849258423,
+   "ref_vflip": 0.6124250292778015,
+   "ref_gray": 1.103700876235962
+  },
+  "spatial:test:tree|to the left of|building:0000": {
+   "original": 3.9593470096588135,
+   "ref_hflip": 1.5000059604644775,
+   "ref_vflip": 4.189228057861328,
+   "ref_gray": 3.723480701446533
+  },
+  "spatial:test:tree|to the left of|building:0001": {
+   "original": 3.0006158351898193,
+   "ref_hflip": 2.751685857772827,
+   "ref_vflip": 3.7508199214935303,
+   "ref_gray": 1.1240899562835693
+  },
+  "spatial:test:tree|to the left of|building:0002": {
+   "original": 4.758781433105469,
+   "ref_hflip": 5.131373405456543,
+   "ref_vflip": 5.0099287033081055,
+   "ref_gray": 3.8832836151123047
+  },
+  "spatial:test:tree|to the left of|building:0003": {
+   "original": 0.1009969711303711,
+   "ref_hflip": 0.35369330644607544,
+   "ref_vflip": 0.11162430047988892,
+   "ref_gray": -0.0070816874504089355
+  },
+  "spatial:test:tree|to the left of|building:0004": {
+   "original": 2.3451342582702637,
+   "ref_hflip": 1.6054757833480835,
+   "ref_vflip": 2.999988079071045,
+   "ref_gray": 0.6108894348144531
+  },
+  "spatial:test:tree|to the left of|building:0005": {
+   "original": 1.1250079870224,
+   "ref_hflip": 1.2387361526489258,
+   "ref_vflip": 1.1250028610229492,
+   "ref_gray": 1.8907392024993896
+  },
+  "spatial:test:tree|to the left of|building:0006": {
+   "original": -1.518294334411621,
+   "ref_hflip": -1.666882038116455,
+   "ref_vflip": -0.515021800994873,
+   "ref_gray": -0.7669525146484375
+  },
+  "spatial:test:tree|to the left of|building:0007": {
+   "original": 2.5065011978149414,
+   "ref_hflip": 2.625012159347534,
+   "ref_vflip": 2.6479995250701904,
+   "ref_gray": 0.10809201002120972
+  },
+  "spatial:test:tree|to the left of|building:0008": {
+   "original": -0.6488695740699768,
+   "ref_hflip": -1.7879732847213745,
+   "ref_vflip": -0.03025639057159424,
+   "ref_gray": -0.6419152021408081
+  },
+  "spatial:test:tree|to the left of|building:0009": {
+   "original": 1.904241681098938,
+   "ref_hflip": 0.47350946068763733,
+   "ref_vflip": 2.1755359172821045,
+   "ref_gray": -0.098452627658844
+  },
+  "spatial:test:tree|to the left of|building:0010": {
+   "original": 0.10600101947784424,
+   "ref_hflip": 0.7420371174812317,
+   "ref_vflip": 0.1250050663948059,
+   "ref_gray": -0.37499624490737915
+  },
+  "spatial:test:tree|to the left of|building:0011": {
+   "original": 0.3451573848724365,
+   "ref_hflip": 0.33253592252731323,
+   "ref_vflip": 0.7071182131767273,
+   "ref_gray": 0.4730331003665924
+  },
+  "spatial:test:tree|to the left of|building:0012": {
+   "original": 2.7911899089813232,
+   "ref_hflip": -0.16617637872695923,
+   "ref_vflip": 2.9089295864105225,
+   "ref_gray": 2.8087351322174072
+  },
+  "spatial:test:tree|to the left of|building:0013": {
+   "original": 0.1033792495727539,
+   "ref_hflip": 0.22604382038116455,
+   "ref_vflip": -0.2716180682182312,
+   "ref_gray": 0.6250416040420532
+  },
+  "spatial:test:tree|to the left of|building:0014": {
+   "original": 0.9842578172683716,
+   "ref_hflip": 1.191267728805542,
+   "ref_vflip": 1.2499992847442627,
+   "ref_gray": 0.7387295961380005
+  },
+  "spatial:test:tree|to the left of|building:0015": {
+   "original": 1.1143012046813965,
+   "ref_hflip": 1.2439688444137573,
+   "ref_vflip": 0.991603434085846,
+   "ref_gray": 0.6202725172042847
+  },
+  "spatial:test:tree|to the left of|building:0016": {
+   "original": -0.8297165036201477,
+   "ref_hflip": -0.8297165036201477,
+   "ref_vflip": -0.029837489128112793,
+   "ref_gray": -0.5473931431770325
+  },
+  "spatial:test:tree|to the left of|building:0017": {
+   "original": 2.192293882369995,
+   "ref_hflip": 0.22328615188598633,
+   "ref_vflip": 2.1466689109802246,
+   "ref_gray": 0.875008225440979
+  },
+  "spatial:test:tree|to the left of|building:0018": {
+   "original": 1.766838550567627,
+   "ref_hflip": 1.629392147064209,
+   "ref_vflip": 2.632084608078003,
+   "ref_gray": 1.7373735904693604
+  },
+  "spatial:test:tree|to the left of|building:0019": {
+   "original": 1.1490211486816406,
+   "ref_hflip": 2.157125949859619,
+   "ref_vflip": 0.8372464776039124,
+   "ref_gray": -0.7499673962593079
+  },
+  "spatial:test:tree|to the left of|building:0020": {
+   "original": 0.60550856590271,
+   "ref_hflip": 0.5000175833702087,
+   "ref_vflip": 0.5184367895126343,
+   "ref_gray": 0.4861854612827301
+  },
+  "spatial:test:tree|to the left of|building:0021": {
+   "original": 0.8925536870956421,
+   "ref_hflip": 0.750005304813385,
+   "ref_vflip": 1.362382411956787,
+   "ref_gray": 1.5298590660095215
+  },
+  "spatial:test:tree|to the left of|building:0022": {
+   "original": 2.0424726009368896,
+   "ref_hflip": 1.7798550128936768,
+   "ref_vflip": 1.6778302192687988,
+   "ref_gray": 1.6661931276321411
+  },
+  "spatial:test:tree|to the left of|building:0023": {
+   "original": -0.014080345630645752,
+   "ref_hflip": -0.014080345630645752,
+   "ref_vflip": -0.03705817461013794,
+   "ref_gray": -0.927800714969635
+  },
+  "spatial:test:tree|to the left of|building:0024": {
+   "original": 0.38506412506103516,
+   "ref_hflip": 0.6350637674331665,
+   "ref_vflip": 0.5298706293106079,
+   "ref_gray": 0.2500222325325012
+  },
+  "spatial:test:tree|to the left of|building:0025": {
+   "original": 2.4017157554626465,
+   "ref_hflip": 1.1160407066345215,
+   "ref_vflip": 1.9999953508377075,
+   "ref_gray": 2.912064552307129
+  },
+  "spatial:test:tree|to the left of|building:0026": {
+   "original": -0.658284068107605,
+   "ref_hflip": -0.41205698251724243,
+   "ref_vflip": -0.40526360273361206,
+   "ref_gray": -0.322171151638031
+  },
+  "spatial:test:tree|to the left of|building:0027": {
+   "original": 1.8891102075576782,
+   "ref_hflip": 2.2551708221435547,
+   "ref_vflip": 1.3770084381103516,
+   "ref_gray": 1.1515252590179443
+  },
+  "spatial:test:tree|to the left of|building:0028": {
+   "original": 2.1466751098632812,
+   "ref_hflip": -0.03328472375869751,
+   "ref_vflip": 1.5000094175338745,
+   "ref_gray": 1.875014066696167
+  },
+  "spatial:test:tree|to the left of|building:0029": {
+   "original": 0.6149597764015198,
+   "ref_hflip": -0.2689945697784424,
+   "ref_vflip": 0.7387450337409973,
+   "ref_gray": -0.37498462200164795
+  },
+  "spatial:test:tree|to the left of|building:0030": {
+   "original": 1.999994158744812,
+   "ref_hflip": 1.484941005706787,
+   "ref_vflip": 1.8749972581863403,
+   "ref_gray": 1.3509821891784668
+  },
+  "spatial:test:tree|to the left of|building:0031": {
+   "original": 0.8907623887062073,
+   "ref_hflip": 1.2612828016281128,
+   "ref_vflip": 0.8750166296958923,
+   "ref_gray": 1.010057806968689
+  },
+  "spatial:test:tree|to the left of|building:0032": {
+   "original": 1.5269784927368164,
+   "ref_hflip": -2.149216890335083,
+   "ref_vflip": 1.519007682800293,
+   "ref_gray": 0.8750102519989014
+  },
+  "spatial:test:tree|to the left of|building:0033": {
+   "original": 2.7980337142944336,
+   "ref_hflip": 2.662987232208252,
+   "ref_vflip": 2.7304704189300537,
+   "ref_gray": 3.1540420055389404
+  },
+  "spatial:test:tree|to the left of|building:0034": {
+   "original": 1.2423546314239502,
+   "ref_hflip": 2.1144518852233887,
+   "ref_vflip": 0.607617199420929,
+   "ref_gray": 0.125041663646698
+  },
+  "spatial:test:tree|to the left of|building:0035": {
+   "original": 0.211767315864563,
+   "ref_hflip": -0.39329057931900024,
+   "ref_vflip": 0.2260075807571411,
+   "ref_gray": -0.765048623085022
+  },
+  "spatial:test:tree|to the left of|building:0036": {
+   "original": -0.04803699254989624,
+   "ref_hflip": 1.3325315713882446,
+   "ref_vflip": 1.2349375486373901,
+   "ref_gray": 0.3338060975074768
+  },
+  "spatial:test:tree|to the left of|building:0037": {
+   "original": 3.4804489612579346,
+   "ref_hflip": 1.9174715280532837,
+   "ref_vflip": 2.7740018367767334,
+   "ref_gray": 2.3832812309265137
+  },
+  "spatial:test:tree|to the left of|building:0038": {
+   "original": 8.404254913330078e-06,
+   "ref_hflip": 0.3750046491622925,
+   "ref_vflip": 0.4999980330467224,
+   "ref_gray": 0.09848713874816895
+  },
+  "spatial:test:tree|to the left of|building:0039": {
+   "original": 0.8451527953147888,
+   "ref_hflip": -0.27671295404434204,
+   "ref_vflip": 0.8637374043464661,
+   "ref_gray": -0.6723955273628235
+  },
+  "spatial:test:woman|to the left of|man:0000": {
+   "original": 2.1242074966430664,
+   "ref_hflip": 0.7447770833969116,
+   "ref_vflip": 2.374380588531494,
+   "ref_gray": 1.7486867904663086
+  },
+  "spatial:test:woman|to the left of|man:0001": {
+   "original": 3.750185489654541,
+   "ref_hflip": 3.6246628761291504,
+   "ref_vflip": 3.9998698234558105,
+   "ref_gray": 2.1244282722473145
+  },
+  "spatial:test:woman|to the left of|man:0002": {
+   "original": 0.6199561953544617,
+   "ref_hflip": 0.3630584478378296,
+   "ref_vflip": 0.12000244855880737,
+   "ref_gray": 0.5966787338256836
+  },
+  "spatial:test:woman|to the left of|man:0003": {
+   "original": 3.8748466968536377,
+   "ref_hflip": 3.2499947547912598,
+   "ref_vflip": 3.4998466968536377,
+   "ref_gray": -0.0017835497856140137
+  },
+  "spatial:test:woman|to the left of|man:0004": {
+   "original": 3.3746581077575684,
+   "ref_hflip": 0.24666059017181396,
+   "ref_vflip": 2.996948003768921,
+   "ref_gray": -0.014689028263092041
+  },
+  "spatial:test:woman|to the left of|man:0005": {
+   "original": -0.5026918053627014,
+   "ref_hflip": 0.24719130992889404,
+   "ref_vflip": 0.49851593375205994,
+   "ref_gray": 0.3740997910499573
+  },
+  "spatial:test:woman|to the left of|man:0006": {
+   "original": 1.6188277006149292,
+   "ref_hflip": 0.7377917766571045,
+   "ref_vflip": 1.368121862411499,
+   "ref_gray": 0.6073566675186157
+  },
+  "spatial:test:woman|to the left of|man:0007": {
+   "original": 1.1241998672485352,
+   "ref_hflip": 1.1240355968475342,
+   "ref_vflip": 0.8736005425453186,
+   "ref_gray": 0.49851298332214355
+  },
+  "spatial:test:woman|to the left of|man:0008": {
+   "original": 0.2446843385696411,
+   "ref_hflip": 0.36722785234451294,
+   "ref_vflip": 0.23619133234024048,
+   "ref_gray": 0.3688342571258545
+  },
+  "spatial:test:woman|to the left of|man:0009": {
+   "original": 2.9993367195129395,
+   "ref_hflip": -0.0024364590644836426,
+   "ref_vflip": 2.1237006187438965,
+   "ref_gray": 2.124028444290161
+  },
+  "spatial:test:woman|to the left of|man:0010": {
+   "original": 0.8680214881896973,
+   "ref_hflip": 0.49509552121162415,
+   "ref_vflip": 1.488055944442749,
+   "ref_gray": 0.9865047931671143
+  },
+  "spatial:test:woman|to the left of|man:0011": {
+   "original": 1.622884750366211,
+   "ref_hflip": 1.238261342048645,
+   "ref_vflip": 1.4964759349822998,
+   "ref_gray": 0.7445284128189087
+  },
+  "spatial:test:woman|to the left of|man:0012": {
+   "original": 5.124993801116943,
+   "ref_hflip": 3.874288320541382,
+   "ref_vflip": 5.374960899353027,
+   "ref_gray": 1.7486274242401123
+  },
+  "spatial:test:woman|to the left of|man:0013": {
+   "original": 2.623962163925171,
+   "ref_hflip": 2.24360728263855,
+   "ref_vflip": 2.617635726928711,
+   "ref_gray": 1.7464346885681152
+  },
+  "spatial:test:woman|to the left of|man:0014": {
+   "original": -0.8771922588348389,
+   "ref_hflip": -0.5033917427062988,
+   "ref_vflip": -0.38450682163238525,
+   "ref_gray": -0.7543480396270752
+  },
+  "spatial:test:woman|to the left of|man:0015": {
+   "original": 2.3740456104278564,
+   "ref_hflip": 0.99676114320755,
+   "ref_vflip": 2.624544382095337,
+   "ref_gray": 3.3749940395355225
+  },
+  "spatial:test:woman|to the left of|man:0016": {
+   "original": -1.5384421348571777,
+   "ref_hflip": -1.5432264804840088,
+   "ref_vflip": -1.4072142839431763,
+   "ref_gray": -1.4203273057937622
+  },
+  "spatial:test:woman|to the left of|man:0017": {
+   "original": 0.3741035461425781,
+   "ref_hflip": 0.4991036057472229,
+   "ref_vflip": 0.7493079900741577,
+   "ref_gray": 0.37405216693878174
+  },
+  "spatial:test:woman|to the left of|man:0018": {
+   "original": 3.49945068359375,
+   "ref_hflip": 0.24332106113433838,
+   "ref_vflip": 2.7492661476135254,
+   "ref_gray": 1.6184176206588745
+  },
+  "spatial:test:woman|to the left of|man:0019": {
+   "original": 0.7466115951538086,
+   "ref_hflip": 0.7480263710021973,
+   "ref_vflip": 0.7465165853500366,
+   "ref_gray": 0.8721848726272583
+  },
+  "spatial:test:woman|to the left of|man:0020": {
+   "original": 3.7504727840423584,
+   "ref_hflip": 2.6257500648498535,
+   "ref_vflip": 3.125513792037964,
+   "ref_gray": 1.4987975358963013
+  },
+  "spatial:test:woman|to the left of|man:0021": {
+   "original": 3.1212897300720215,
+   "ref_hflip": 3.9991910457611084,
+   "ref_vflip": 3.494173049926758,
+   "ref_gray": 1.8731755018234253
+  },
+  "spatial:test:woman|to the left of|man:0022": {
+   "original": 4.374993324279785,
+   "ref_hflip": 2.374997615814209,
+   "ref_vflip": 4.750561237335205,
+   "ref_gray": 1.8736902475357056
+  },
+  "spatial:test:woman|to the left of|man:0023": {
+   "original": 2.2446541786193848,
+   "ref_hflip": -0.7590840458869934,
+   "ref_vflip": 3.247600793838501,
+   "ref_gray": 1.7465455532073975
+  },
+  "spatial:test:woman|to the left of|man:0024": {
+   "original": 1.2447731494903564,
+   "ref_hflip": -0.2669617533683777,
+   "ref_vflip": 0.08909845352172852,
+   "ref_gray": 0.36730241775512695
+  },
+  "spatial:test:woman|to the left of|man:0025": {
+   "original": 2.124997615814209,
+   "ref_hflip": 1.2500001192092896,
+   "ref_vflip": 2.126086950302124,
+   "ref_gray": 1.999776840209961
+  },
+  "spatial:test:woman|to the left of|man:0026": {
+   "original": 2.7404801845550537,
+   "ref_hflip": 0.9868795871734619,
+   "ref_vflip": 2.4926798343658447,
+   "ref_gray": 0.7439228296279907
+  },
+  "spatial:test:woman|to the left of|man:0027": {
+   "original": 3.499624013900757,
+   "ref_hflip": 2.4991676807403564,
+   "ref_vflip": 3.3747074604034424,
+   "ref_gray": 1.1237612962722778
+  },
+  "spatial:test:woman|to the left of|man:0028": {
+   "original": 0.9975512623786926,
+   "ref_hflip": 0.23688828945159912,
+   "ref_vflip": 0.7401778101921082,
+   "ref_gray": 1.1215379238128662
+  },
+  "spatial:test:woman|to the left of|man:0029": {
+   "original": 0.9759896397590637,
+   "ref_hflip": -0.4278102517127991,
+   "ref_vflip": 1.8750011920928955,
+   "ref_gray": 2.1185379028320312
+  },
+  "spatial:test:woman|to the left of|man:0030": {
+   "original": -1.7802951335906982,
+   "ref_hflip": -1.5537272691726685,
+   "ref_vflip": -1.7769612073898315,
+   "ref_gray": -1.6367883682250977
+  },
+  "spatial:test:woman|to the left of|man:0031": {
+   "original": 1.1239728927612305,
+   "ref_hflip": 0.9988408088684082,
+   "ref_vflip": 1.1214735507965088,
+   "ref_gray": 1.123767375946045
+  },
+  "spatial:test:woman|to the left of|man:0032": {
+   "original": 1.8747825622558594,
+   "ref_hflip": 0.997433066368103,
+   "ref_vflip": 1.749155879020691,
+   "ref_gray": 0.3727595806121826
+  },
+  "spatial:test:woman|to the left of|man:0033": {
+   "original": 4.124609470367432,
+   "ref_hflip": 1.243601679801941,
+   "ref_vflip": 3.497213840484619,
+   "ref_gray": 2.123717784881592
+  },
+  "spatial:test:woman|to the left of|man:0034": {
+   "original": 3.748075008392334,
+   "ref_hflip": 1.742988109588623,
+   "ref_vflip": 2.7492644786834717,
+   "ref_gray": 0.9984244108200073
+  },
+  "spatial:test:woman|to the left of|man:0035": {
+   "original": 4.876005172729492,
+   "ref_hflip": 0.620815634727478,
+   "ref_vflip": 4.625221252441406,
+   "ref_gray": 2.749506950378418
+  },
+  "spatial:test:woman|to the left of|man:0036": {
+   "original": 2.5034475326538086,
+   "ref_hflip": 2.253894567489624,
+   "ref_vflip": 2.000586748123169,
+   "ref_gray": 2.4999961853027344
+  },
+  "spatial:test:woman|to the left of|man:0037": {
+   "original": 5.0011491775512695,
+   "ref_hflip": 3.9999940395355225,
+   "ref_vflip": 4.6270904541015625,
+   "ref_gray": 1.749305248260498
+  },
+  "spatial:test:woman|to the left of|man:0038": {
+   "original": -0.011743307113647461,
+   "ref_hflip": 0.7466140985488892,
+   "ref_vflip": 0.1145976185798645,
+   "ref_gray": -0.1366034746170044
+  },
+  "spatial:test:woman|to the left of|man:0039": {
+   "original": 2.497968912124634,
+   "ref_hflip": 0.36676132678985596,
+   "ref_vflip": 3.8730061054229736,
+   "ref_gray": -0.001957118511199951
+  }
+ }
+}

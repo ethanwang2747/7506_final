@@ -2,87 +2,87 @@
   "base": {
     "groups": {
       "chair|to the left of|table": {
-        "real": 0.8,
-        "blank": 0.0,
-        "visual": 0.8,
+        "real": 0.625,
+        "blank": 0.5,
+        "visual": 0.125,
         "is_left": true
       },
       "man|to the left of|person": {
-        "real": 0.925,
-        "blank": 0.0,
-        "visual": 0.925,
+        "real": 0.55,
+        "blank": 0.5,
+        "visual": 0.050000000000000044,
         "is_left": true
       },
       "man|to the right of|woman": {
-        "real": 0.2125,
-        "blank": 1.0,
-        "visual": -0.7875,
+        "real": 0.6625,
+        "blank": 0.5,
+        "visual": 0.16249999999999998,
         "is_left": false
       },
       "person|to the right of|man": {
-        "real": 0.275,
-        "blank": 1.0,
-        "visual": -0.725,
+        "real": 0.6,
+        "blank": 0.5,
+        "visual": 0.09999999999999998,
         "is_left": false
       },
       "tree|to the left of|building": {
         "real": 0.6625,
-        "blank": 0.0,
-        "visual": 0.6625,
+        "blank": 0.5,
+        "visual": 0.16249999999999998,
         "is_left": true
       },
       "woman|to the left of|man": {
-        "real": 0.8125,
-        "blank": 0.0,
-        "visual": 0.8125,
+        "real": 0.6625,
+        "blank": 0.5,
+        "visual": 0.16249999999999998,
         "is_left": true
       }
     },
-    "mean_visual": 0.28125,
-    "mean_visual_left": 0.8,
-    "mean_visual_right": -0.75625
+    "mean_visual": 0.12708333333333333,
+    "mean_visual_left": 0.125,
+    "mean_visual_right": 0.13124999999999998
   },
   "full": {
     "groups": {
       "chair|to the left of|table": {
-        "real": 0.5125,
-        "blank": 0.0,
-        "visual": 0.5125,
+        "real": 0.7125,
+        "blank": 0.5,
+        "visual": 0.21250000000000002,
         "is_left": true
       },
       "man|to the left of|person": {
-        "real": 0.6875,
-        "blank": 0.0,
-        "visual": 0.6875,
+        "real": 0.5875,
+        "blank": 0.5,
+        "visual": 0.08750000000000002,
         "is_left": true
       },
       "man|to the right of|woman": {
-        "real": 0.425,
-        "blank": 1.0,
-        "visual": -0.575,
+        "real": 0.8,
+        "blank": 0.5,
+        "visual": 0.30000000000000004,
         "is_left": false
       },
       "person|to the right of|man": {
-        "real": 0.375,
-        "blank": 1.0,
-        "visual": -0.625,
+        "real": 0.65,
+        "blank": 0.5,
+        "visual": 0.15000000000000002,
         "is_left": false
       },
       "tree|to the left of|building": {
-        "real": 0.4625,
-        "blank": 1.0,
-        "visual": -0.5375,
+        "real": 0.7875,
+        "blank": 0.5,
+        "visual": 0.2875,
         "is_left": true
       },
       "woman|to the left of|man": {
-        "real": 0.4875,
-        "blank": 0.0,
-        "visual": 0.4875,
+        "real": 0.8125,
+        "blank": 0.5,
+        "visual": 0.3125,
         "is_left": true
       }
     },
-    "mean_visual": -0.008333333333333331,
-    "mean_visual_left": 0.2875,
-    "mean_visual_right": -0.6
+    "mean_visual": 0.225,
+    "mean_visual_left": 0.225,
+    "mean_visual_right": 0.22500000000000003
   }
 }

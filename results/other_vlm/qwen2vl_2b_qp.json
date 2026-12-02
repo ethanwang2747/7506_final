@@ -1,15 +1,15 @@
 {
   "model": "models/Qwen2-VL-2B-Instruct",
   "real": {
-    "pair_pref": 0.49583333333333335,
+    "pair_pref": 0.7416666666666667,
     "consistency": 0.7270833333333333,
-    "direction": 0.4899713467048711,
+    "direction": 0.8108882521489972,
     "n_pairs": 480
   },
   "blank": {
-    "pair_pref": 0.6666666666666666,
+    "pair_pref": 0.5,
     "consistency": 0.16666666666666666,
-    "direction": 1.0,
+    "direction": 0.5,
     "n_pairs": 480
   },
   "margins": [
