@@ -1,0 +1,32 @@
+{
+  "base": {
+    "n": 480,
+    "spearman_margin_vs_rule": 0.12518374763883833,
+    "sign_agreement": 0.5208333333333334,
+    "pair_level_spearman": 0.022076824867856885
+  },
+  "side_only": {
+    "n": 480,
+    "spearman_margin_vs_rule": 0.365567321752789,
+    "sign_agreement": 0.6354166666666666,
+    "pair_level_spearman": 0.11610556061187792
+  },
+  "relation_only": {
+    "n": 480,
+    "spearman_margin_vs_rule": 0.3759583410285252,
+    "sign_agreement": 0.6333333333333333,
+    "pair_level_spearman": 0.020777722510574425
+  },
+  "full": {
+    "n": 480,
+    "spearman_margin_vs_rule": 0.48620208723134734,
+    "sign_agreement": 0.6666666666666666,
+    "pair_level_spearman": 0.1998960050487784
+  },
+  "full_s1": {
+    "n": 480,
+    "spearman_margin_vs_rule": 0.48870557670624437,
+    "sign_agreement": 0.6645833333333333,
+    "pair_level_spearman": 0.18360707964301404
+  }
+}
