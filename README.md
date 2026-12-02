@@ -51,6 +51,7 @@ before 2026-12-02 were wrong. The corrected numbers are below; see
 | SFT amplifies an existing relation direction | base-trained probe transfers to full at L15 with AUC 0.705 (base itself 0.561); full-trained to base 0.582 | `probe_transfer.py` |
 | The relation code is distributed | patching top-1 PCA direction at L15 recovers R 0.006 (base) / 0.122 (SFT); top-16 ~0.33; full space 0.499 / 0.336 | `subspace_patch.py` |
 | Attention looks but is not necessary | target mass 0.44/0.48 vs random 0.22 at L15, yet knockout is no worse than random | `attention_mass.py` |
+| A positional adapter amplifies the shortcut | PTA v1: natural AUC +0.074, QP +0.025, front/back -0.018; v2: QP 0.667, vertical 0.615, front/back 0.583; rule alignment 0.127 -> 0.258 | `pta_train.py`, `pta_eval.py` |
 | LoRA changes both towers | 96 text tensors + 108 vision tensors; cross-task subspace cosine 0.19 vs random 0.05 | `lora_profile.py` |
 | Input cues do not fix it | boxes 0.610 vs 0.615; dual crop 0.660 vs random-box 0.633 | `input_cue.py` |
 
@@ -86,6 +87,9 @@ bash experiments/run_confirm.sh
 .venv/bin/python experiments/subspace_patch.py --tag base
 .venv/bin/python experiments/eval_qpairs.py --pairs data/derived/spatial_qpairs_test.jsonl --splitting --batch-size 2 --tag split_base
 .venv/bin/python experiments/qwen_qp_blank.py --model models/Qwen2-VL-2B-Instruct --max-pixels 63504 --out results/other_vlm/qwen2vl_2b_qp_81tok.json
+.venv/bin/python experiments/precompute_depth.py
+.venv/bin/python experiments/pta_train.py --max-steps 1000 --out results/pta/pta_v1.pt
+.venv/bin/python experiments/pta_eval.py --pta results/pta/pta_v1.pt --tag pta_v1
 ```
 
 ## Repository layout
