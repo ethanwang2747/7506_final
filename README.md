@@ -39,11 +39,12 @@ The headline is a measurement correction, not a new module.
 | SFT moves the model toward the single-box rule | Spearman 0.125 -> 0.486 | `shortcut_alignment.py` |
 | Text prior is "right", vision prior is "left" | blank QP 0.333 (left groups 0, right groups 1); side report 960/960 "left" | `blank_qp.py` |
 | LoRA changes both towers | 96 text tensors, 108 vision tensors; cross-task subspace cosine 0.19 vs random 0.05 | `lora_profile.py` |
+| L15 carries a causal direction | alpha=1 restores +0.51 corrupted margin; random -0.09, sign-flipped -0.47; cosine with position axis 0.06 | `stage3_steering.py` |
 | Input cues do not fix it | boxes 0.610 vs 0.615; dual crop 0.660 vs random-box 0.633 | `input_cue.py` |
 
 Position-controlled main table: `results/stage3/main_table.md`.
 Decision-token decomposition: `results/stage3/rel_decomp.md`.
-L15 steering: `results/stage3/steering_rc.md` (when present).
+L15 steering: `results/stage3/steering_rc.md`.
 
 Run with the local checkpoint:
 
