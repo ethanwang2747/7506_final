@@ -208,13 +208,13 @@ images) and evaluated once on the test set.
 
 | adapter | QP pair pref | QP acc | QP AUC | natural AUC | mean margin delta |
 |---|---:|---:|---:|---:|---:|
-| CE on QP | 0.704 | 0.690 | 0.754 | 0.768 | 0.13 |
+| CE on QP | 0.704 | 0.690 | 0.754 | 0.768 | 1.93 |
 | label-aware pairwise | 0.692 | 0.619 | 0.676 | 0.694 | 0.89 |
 | full (natural CE) | 0.725 | 0.701 | 0.771 | 0.799 | — |
 
 Both objectives learn the comparison; neither beats the natural-data adapter.
-The pairwise objective gives better-calibrated margins (0.89 vs 0.13) but a
-slightly lower preference. The data format -- same-image pairs with opposite
+The pairwise objective gives smaller, better-calibrated margins (0.89 vs 1.93)
+but a slightly lower preference. The data format -- same-image pairs with opposite
 questions -- is what matters.
 
 **A cautionary note.** Our first pairwise implementation omitted the label sign:
