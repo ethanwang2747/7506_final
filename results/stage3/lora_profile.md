@@ -74,7 +74,7 @@ alpha/r = 2.0
 
 | pair | text | vision |
 |---|---:|---:|
-| side_only__side_only_s1 | 0.010 | 0.004 |
-| side_only__relation_only | 0.003 | 0.002 |
-| relation_only__full | 0.006 | 0.004 |
-| side_only__full | 0.014 | 0.006 |
+| side_only__side_only_s1 | 0.468 | 0.256 |
+| side_only__relation_only | 0.194 | 0.192 |
+| relation_only__full | 0.285 | 0.243 |
+| side_only__full | 0.651 | 0.308 |

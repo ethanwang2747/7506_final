@@ -84,8 +84,8 @@ def main():
         vals = []
         keys = [k for k in m1 if k[0] == tower and k in m2]
         for key in keys:
-            B1 = m1[key]["B"]  # [d, r]
-            B2 = m2[key]["B"]
+            B1 = np.linalg.qr(m1[key]["B"])[0]  # [d, r], orthonormal
+            B2 = np.linalg.qr(m2[key]["B"])[0]
             s = np.linalg.svd(B1.T @ B2, compute_uv=False)
             s = np.clip(s, -1, 1)
             vals.append(float(np.mean(s)))
@@ -101,8 +101,19 @@ def main():
             cos[f"{a}__{b}"] = {"text": angles(raw[a], raw[b], "text_model"),
                                 "vision": angles(raw[a], raw[b], "vision_model")}
 
+    # random-subspace control: expected mean cosine ~ sqrt(r / d)
+    rng = np.random.default_rng(0)
+    rand = {}
+    for tower, d in (("text", 2048), ("vision", 1152)):
+        vals = []
+        for _ in range(50):
+            Q1 = np.linalg.qr(rng.normal(size=(d, 8)))[0]
+            Q2 = np.linalg.qr(rng.normal(size=(d, 8)))[0]
+            vals.append(float(np.mean(np.linalg.svd(Q1.T @ Q2, compute_uv=False))))
+        rand[tower] = float(np.mean(vals))
+
     out = {"alpha_over_r": alpha_over_r, "summary": summary,
-           "mean_principal_cos": cos}
+           "mean_principal_cos": cos, "random_subspace_cos": rand}
 
     outp = ROOT / "results/stage3/lora_profile.json"
     outp.parent.mkdir(parents=True, exist_ok=True)
