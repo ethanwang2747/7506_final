@@ -201,6 +201,34 @@ Two controls sharpen the picture.
 On the image-disjoint confirmation set the ordering replicates: base 0.619
 [0.573, 0.662], full 0.733 [0.694, 0.771].
 
+### 5.1 What SFT changes mechanistically
+
+We extracted the same 24-layer last-token features for the full adapter and
+repeated the probes, knockout and mediation analyses.
+
+| layer | base relation AUC | full relation AUC | base R^2 (target cx) | full R^2 |
+|---:|---:|---:|---:|---:|
+| 12 | 0.468 | 0.666 | -0.08 | 0.18 |
+| 15 | 0.555 | 0.750 | -0.03 | 0.31 |
+| 19 | 0.591 | 0.754 | 0.04 | 0.31 |
+| 20 | 0.594 | 0.754 | 0.03 | 0.31 |
+
+- SFT makes the relation linearly readable from layer 12 onward (0.468 to
+  0.666) and installs a coordinate code (target-cx R^2 from about 0.03 to 0.31).
+  The same-half XOR label rises from 0.544 to 0.652; after residualising out the
+  two coordinates, the relation AUC rises from 0.408 to 0.511.
+- Linear CKA between base and full is 0.74-0.93 for layers 1-17 and drops to
+  0.42-0.49 for layers 19-23: the representational change is concentrated in the
+  last few layers.
+- Attention knockout after SFT is still non-specific: blocking all layers'
+  text-to-target attention gives preference 0.567 against a random-token control
+  of 0.617.
+- Causal mediation weakens: patching all heads at layer 15 gives median R 0.336
+  (base 0.499); layer 17 gives 0.197 (base 0.212).
+
+The improvement is therefore representational and readout-side, not a stronger
+attention route or a single mediating layer.
+
 ## 6. Training: the data format matters more than the loss
 
 Two adapters are trained on 3,600 same-image pairs (6 groups x 600, 2,954
