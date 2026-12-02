@@ -46,5 +46,17 @@
     "spearman_margin_vs_rule": -0.04687321173004437,
     "sign_agreement": 0.4895833333333333,
     "pair_level_spearman": -0.037981273802797914
+  },
+  "qp_cal": {
+    "n": 480,
+    "spearman_margin_vs_rule": -0.05973618405313581,
+    "sign_agreement": 0.49166666666666664,
+    "pair_level_spearman": -0.08078442128904385
+  },
+  "qp_both": {
+    "n": 480,
+    "spearman_margin_vs_rule": -0.030616872490840868,
+    "sign_agreement": 0.48333333333333334,
+    "pair_level_spearman": -0.08282125596905222
   }
 }
