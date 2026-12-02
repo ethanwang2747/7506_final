@@ -1,0 +1,7 @@
+{
+  "n_objects": 960,
+  "n_pairs": 240,
+  "abs_side_from_target_crop_auc": 0.5193589832627266,
+  "relation_from_target_ref_crop_auc": 0.5140625,
+  "note": "crop-only input has no coordinates and no patch index"
+}
