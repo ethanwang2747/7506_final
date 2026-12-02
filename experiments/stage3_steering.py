@@ -152,9 +152,12 @@ def main():
     ap.add_argument("--dev-per-group", type=int, default=10)
     ap.add_argument("--alphas", default="0,1,2,4")
     ap.add_argument("--directions", default="d,random,orthogonal,neg")
+    ap.add_argument("--layer", type=int, default=15)
     ap.add_argument("--out", default=None)
     args = ap.parse_args()
 
+    global LAYER
+    LAYER = args.layer
     dev = select(read_jsonl(ROOT / args.dev_pairs), args.dev_per_group)
     test = select(read_jsonl(ROOT / args.test_pairs), args.max_per_group)
     qp_rows = read_jsonl(ROOT / args.qpairs)
@@ -169,7 +172,7 @@ def main():
 
     d, scale, p = estimate_direction(model, proc, dev, images, sg, yes, no)
     torch.save({"d": d, "scale": scale, "p": p, "layer": LAYER},
-               ROOT / "results/stage3/direction_L15.pt")
+               ROOT / f"results/stage3/direction_L{LAYER}.pt")
     rng = np.random.default_rng(0)
     rand = torch.tensor(rng.normal(size=d.shape), dtype=torch.float32)
     rand = rand / rand.norm()

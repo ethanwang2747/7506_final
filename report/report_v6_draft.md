@@ -388,6 +388,9 @@ alpha=2, against 0.623 for a random direction. Layer 15 therefore carries a
 direction that controls the reference contrast, but not one that resolves left
 versus right on a single image. This is a sufficiency result for the reference
 contrast, not a deployable fix, and it rules out a single linear readout gate.
+The effect is graded by layer: the same procedure at layer 17 gives +0.247
+(recovery 0.92, flip rate 0.346) against +0.510 at layer 15, matching the causal
+mediation ranking (0.499 vs 0.212).
 
 **Input cues.** Red boxes around the two objects do not help QP (0.610 vs
 0.615); dual crops give 0.660 against a 0.633 random-box control.
