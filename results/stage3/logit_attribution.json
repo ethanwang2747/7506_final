@@ -1,0 +1,173 @@
+{
+  "n_examples": 160,
+  "layers": [
+    {
+      "layer": 0,
+      "base_margin": -11.8489,
+      "full_margin": -11.8489,
+      "base_delta": -11.8489,
+      "full_delta": -11.8489
+    },
+    {
+      "layer": 1,
+      "base_margin": 2.4787206250000002,
+      "full_margin": 2.429069375,
+      "base_delta": 14.327620625,
+      "full_delta": 14.277969375000001
+    },
+    {
+      "layer": 2,
+      "base_margin": 4.02429875,
+      "full_margin": 3.899911875,
+      "base_delta": 1.545578125,
+      "full_delta": 1.4708425
+    },
+    {
+      "layer": 3,
+      "base_margin": 3.7023343749999995,
+      "full_margin": 3.7215149999999992,
+      "base_delta": -0.32196437499999997,
+      "full_delta": -0.17839687499999998
+    },
+    {
+      "layer": 4,
+      "base_margin": 4.97449125,
+      "full_margin": 5.059736249999999,
+      "base_delta": 1.2721568749999999,
+      "full_delta": 1.3382212500000001
+    },
+    {
+      "layer": 5,
+      "base_margin": 3.3237531250000005,
+      "full_margin": 3.5450712499999995,
+      "base_delta": -1.6507381250000002,
+      "full_delta": -1.5146650000000002
+    },
+    {
+      "layer": 6,
+      "base_margin": 4.415940000000001,
+      "full_margin": 3.3323349999999996,
+      "base_delta": 1.092186875,
+      "full_delta": -0.21273625
+    },
+    {
+      "layer": 7,
+      "base_margin": 3.3872362499999995,
+      "full_margin": 2.998875625,
+      "base_delta": -1.02870375,
+      "full_delta": -0.333459375
+    },
+    {
+      "layer": 8,
+      "base_margin": 4.9084,
+      "full_margin": 4.77512625,
+      "base_delta": 1.52116375,
+      "full_delta": 1.776250625
+    },
+    {
+      "layer": 9,
+      "base_margin": 3.3409350000000004,
+      "full_margin": 3.1993025000000004,
+      "base_delta": -1.5674649999999999,
+      "full_delta": -1.57582375
+    },
+    {
+      "layer": 10,
+      "base_margin": 3.86372875,
+      "full_margin": 5.22728875,
+      "base_delta": 0.5227937500000001,
+      "full_delta": 2.02798625
+    },
+    {
+      "layer": 11,
+      "base_margin": 5.809242500000001,
+      "full_margin": 6.101971875,
+      "base_delta": 1.94551375,
+      "full_delta": 0.874683125
+    },
+    {
+      "layer": 12,
+      "base_margin": 4.411706875,
+      "full_margin": 4.374438125,
+      "base_delta": -1.397535625,
+      "full_delta": -1.7275337499999999
+    },
+    {
+      "layer": 13,
+      "base_margin": 3.209630625,
+      "full_margin": 5.920845625,
+      "base_delta": -1.20207625,
+      "full_delta": 1.5464075
+    },
+    {
+      "layer": 14,
+      "base_margin": 5.2885975,
+      "full_margin": 8.23903875,
+      "base_delta": 2.078966875,
+      "full_delta": 2.3181931249999996
+    },
+    {
+      "layer": 15,
+      "base_margin": 3.823884375,
+      "full_margin": 6.017681874999999,
+      "base_delta": -1.464713125,
+      "full_delta": -2.221356875
+    },
+    {
+      "layer": 16,
+      "base_margin": 10.05693375,
+      "full_margin": 9.3289725,
+      "base_delta": 6.233049375,
+      "full_delta": 3.3112906250000003
+    },
+    {
+      "layer": 17,
+      "base_margin": 15.813330625,
+      "full_margin": 16.64912125,
+      "base_delta": 5.756396875,
+      "full_delta": 7.320148750000001
+    },
+    {
+      "layer": 18,
+      "base_margin": 14.731798125000001,
+      "full_margin": 21.15442125,
+      "base_delta": -1.0815325000000002,
+      "full_delta": 4.5053
+    },
+    {
+      "layer": 19,
+      "base_margin": 2.709894375,
+      "full_margin": 3.8435224999999997,
+      "base_delta": -12.021903750000002,
+      "full_delta": -17.31089875
+    },
+    {
+      "layer": 20,
+      "base_margin": 10.964880625000001,
+      "full_margin": 13.330393125,
+      "base_delta": 8.254986249999998,
+      "full_delta": 9.486870625
+    },
+    {
+      "layer": 21,
+      "base_margin": 8.91641125,
+      "full_margin": 11.52633375,
+      "base_delta": -2.048469375,
+      "full_delta": -1.8040593750000002
+    },
+    {
+      "layer": 22,
+      "base_margin": 5.439006875,
+      "full_margin": 7.469703125,
+      "base_delta": -3.4774043750000003,
+      "full_delta": -4.0566306249999995
+    },
+    {
+      "layer": 23,
+      "base_margin": 4.33831,
+      "full_margin": 5.782883125,
+      "base_delta": -1.1006968750000001,
+      "full_delta": -1.6868200000000002
+    }
+  ]
+}
