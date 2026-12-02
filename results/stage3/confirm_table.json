@@ -1,0 +1,43 @@
+{
+  "base": {
+    "qp_pref": 0.55,
+    "qp_ci": [
+      0.5061979166666667,
+      0.59375
+    ],
+    "n": 480,
+    "natural_auc": 0.5308680555555555,
+    "rc_h": null,
+    "rc_v": null,
+    "gap": null,
+    "gap_ci": null,
+    "natural_acc": 0.5104166666666666
+  },
+  "full": {
+    "qp_pref": 0.4625,
+    "qp_ci": [
+      0.41875,
+      0.50625
+    ],
+    "n": 480,
+    "natural_auc": 0.80171875,
+    "rc_h": null,
+    "rc_v": null,
+    "gap": null,
+    "gap_ci": null,
+    "natural_acc": 0.7
+  },
+  "qp_both": {
+    "qp_pref": 1.0,
+    "qp_ci": [
+      1.0,
+      1.0
+    ],
+    "n": 480,
+    "natural_auc": null,
+    "rc_h": null,
+    "rc_v": null,
+    "gap": null,
+    "gap_ci": null
+  }
+}
