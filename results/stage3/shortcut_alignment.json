@@ -58,5 +58,11 @@
     "spearman_margin_vs_rule": -0.030616872490840868,
     "sign_agreement": 0.48333333333333334,
     "pair_level_spearman": -0.08282125596905222
+  },
+  "distill": {
+    "n": 480,
+    "spearman_margin_vs_rule": 0.4040357683323147,
+    "sign_agreement": 0.6666666666666666,
+    "pair_level_spearman": 0.0740609083076779
   }
 }

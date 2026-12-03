@@ -34,6 +34,7 @@ EVALS = {
     "qp_combo": "results/sft/eval_relation_qp_combo.json",
     "qp_cal": "results/sft/eval_relation_qp_cal.json",
     "qp_both": "results/sft/eval_relation_qp_both.json",
+    "distill": "results/sft/eval_relation_distill.json",
 }
 
 

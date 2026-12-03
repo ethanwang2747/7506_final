@@ -315,6 +315,16 @@ amplify the shortcut, cross-attention destabilises the model, and FiLM improves
 position enhancement needs a better injection scheme, supervision that matches
 the depth annotation, and a regression gate, not a 1%-parameter bolt-on.
 
+**Cross-model behaviour distillation.** We used Qwen2-VL-2B margins as a teacher
+on 1,500 QP pairs and 1,500 natural examples, and trained a LoRA student with
+MSE plus natural CE replay. The student reaches QP 0.694 (base 0.629), front/back
+0.717 (base 0.694) and natural AUC 0.759 (base 0.600), but vertical falls to
+0.565 (base 0.579) because the teacher set contained only left/right. Its
+correlation with the single-box rule rises to 0.404, so much of the natural gain
+is still the shortcut. Behaviour distillation is therefore the first cross-model
+signal that transfers, but it is not a clean general win and does not beat our
+own full SFT (QP 0.725, natural 0.799).
+
 ![Case study](../results/figures/case_study.png)
 
 The case study compares two examples where base is wrong and SFT is right:
