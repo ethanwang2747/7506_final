@@ -13,6 +13,7 @@ from transformers import AutoModelForImageTextToText, AutoProcessor
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from experiments.common import ROOT, build_prompt, yes_no_ids
+from experiments.common import load_images as load_val_images
 
 MODEL = "models/Qwen2-VL-2B-Instruct"
 
@@ -36,6 +37,9 @@ def main():
     tbl = pq.read_table(ROOT / "data/derived/sft_images.parquet", columns=["id", "image"])
     images = {row["id"]: Image.open(io.BytesIO(row["image"])).convert("RGB")
               for row in tbl.to_pylist() if row["id"] in ids}
+    missing = ids - set(images)
+    if missing:
+        images.update(load_val_images(sorted(missing)))
 
     proc = AutoProcessor.from_pretrained(MODEL)
     proc.image_processor.max_pixels = 384 * 384

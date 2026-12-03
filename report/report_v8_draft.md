@@ -325,6 +325,20 @@ is still the shortcut. Behaviour distillation is therefore the first cross-model
 signal that transfers, but it is not a clean general win and does not beat our
 own full SFT (QP 0.725, natural 0.799).
 
+Balancing the teacher set (1,200 left/right, 600 above/below, 800 front/back)
+does not fix vertical: the student reaches 0.546 (base 0.579), while Qwen itself
+scores 0.671 on vertical QP. The teacher has the signal; the transfer fails,
+most likely because the balanced vertical groups (man/woman/jacket) do not match
+the building groups used for evaluation. Matching the teacher distribution is
+the next step.
+
+A layer probe on Qwen shows where the signal lives: L15 AUC 0.678, L20 0.755,
+final margin 0.811. The comparison signal strengthens with depth, so L20 is a
+better representation-distillation target than L15.
+
+The regression gate (POPE/TIFA) was not run because the balanced student's
+vertical score fell below base; this follows the pre-registered gate.
+
 ![Case study](../results/figures/case_study.png)
 
 The case study compares two examples where base is wrong and SFT is right:

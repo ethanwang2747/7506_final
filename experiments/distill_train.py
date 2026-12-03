@@ -20,6 +20,7 @@ from peft import LoraConfig, get_peft_model
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from experiments.common import ROOT, build_prompt, load_model, load_processor, yes_no_ids
+from experiments.common import load_images as load_val_images
 
 PROMPT_SUFFIX = 3
 
@@ -77,6 +78,9 @@ def main():
         teacher["qp"] = {k: vals[i] for i, k in enumerate(teacher["qp"])}
 
     images = load_images(args.images)
+    missing = {r["image_id"] for r in qp} - set(images)
+    if missing:
+        images.update(load_val_images(sorted(missing)))
     proc = load_processor(splitting=False)
     model = load_model(attn="sdpa")
     for p in model.parameters():
