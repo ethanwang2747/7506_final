@@ -1,0 +1,27 @@
+{
+  "tag": "l20",
+  "adapter": "results/distill/l20_adapter.pt",
+  "qp": {
+    "n_pairs": 480,
+    "pair_pref": 0.6104166666666667,
+    "consistency": 0.26666666666666666,
+    "direction": 0.59375
+  },
+  "vertical": {
+    "n_pairs": 480,
+    "pair_pref": 0.5354166666666667,
+    "consistency": 0.3729166666666667,
+    "direction": 0.5865921787709497
+  },
+  "frontback": {
+    "n_pairs": 565,
+    "pair_pref": 0.6938053097345133,
+    "consistency": 0.18584070796460178,
+    "direction": 0.7333333333333333
+  },
+  "natural": {
+    "n": 480,
+    "acc": 0.54375,
+    "auc": 0.5841666666666666
+  }
+}

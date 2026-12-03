@@ -341,6 +341,18 @@ better representation-distillation target than L15.
 The regression gate (POPE/TIFA) was not run because the balanced student's
 vertical score fell below base; this follows the pre-registered gate.
 
+**L20 representation distillation.** We added a zero-initialised residual
+adapter at SmolVLM's L20 and a linear projection to Qwen's 1536-d L20 state,
+trained with cosine alignment plus 0.3x natural CE. Alignment converged (cosine
+about 0.85), but CE stayed near 1.5 and behaviour did not improve: QP 0.610
+(base 0.629), vertical 0.535 (0.579), front/back 0.694 (0.694), natural 0.584
+(0.600). Matching the teacher's representation is not sufficient; the readout
+must be preserved.
+
+Across all distillation variants, behaviour distillation is the only one that
+transfers (QP 0.694, front/back 0.743 with a matched teacher), while vertical
+never beats base and L20 alignment gives no behavioural gain.
+
 ![Case study](../results/figures/case_study.png)
 
 The case study compares two examples where base is wrong and SFT is right:
