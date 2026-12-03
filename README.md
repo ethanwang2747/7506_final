@@ -53,7 +53,7 @@ before 2026-12-02 were wrong. The corrected numbers are below; see
 | Attention looks but is not necessary | target mass 0.44/0.48 vs random 0.22 at L15, yet knockout is no worse than random | `attention_mass.py` |
 | A positional adapter amplifies the shortcut | PTA v1: natural AUC +0.074, QP +0.025, front/back -0.018; v2: QP 0.667, vertical 0.615, front/back 0.583; rule alignment 0.127 -> 0.258 | `pta_train.py`, `pta_eval.py` |
 | Coordinate tokens + cross-attention collapse | v3 deadlock (gate=0, output=0); v3b QP 0.475, consistency 0.048, natural 0.537 | `pta_v3_train.py`, `pta_v3_eval.py` |
-| Case-study flow figure | image -> L15 attention -> layer probe -> margin, base vs SFT | `case_study.py` |
+| Case-study gallery | image -> L15 attention -> margin, 8 cases (success / regression / both wrong / front-back) | `case_study_gallery.py` |
 | LoRA changes both towers | 96 text tensors + 108 vision tensors; cross-task subspace cosine 0.19 vs random 0.05 | `lora_profile.py` |
 | Input cues do not fix it | boxes 0.610 vs 0.615; dual crop 0.660 vs random-box 0.633 | `input_cue.py` |
 

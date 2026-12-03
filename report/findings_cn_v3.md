@@ -321,13 +321,15 @@ FiLM 注入：每个视觉 token `h' = h·(1+tanh(s)) + b`，`s,b` 由 `(x,y,d)`
 
 ### 4.10 案例流程图
 
-![case study](../results/figures/case_study.png)
+![case study](../results/figures/case_study_selected.png)
 
-选了两个“base 错、SFT 对”的同图 QP 例子，按 **图像+问题 → base L15 attention → SFT L15 attention → 最终 margin** 排列。可以看到：
+从 8 例案例库（`results/figures/case_study_gallery.png`）里选了 4 个典型同图对照，按 **图像+问题 → base L15 attention → SFT L15 attention → signed margin** 排列；框是目标（蓝）与参照物（橙）：
 
-- base 的 L15 attention 更分散，margin 为负；
-- SFT 的 attention 更集中到目标/参照附近，margin 翻正；
-- 底栏是全局的逐层关系 probe：SFT 从 L12 起明显高于 base，和单例的翻转方向一致。
+- 前两行是“base 错、SFT 对”：base 的 L15 attention 分散在背景和无关区域，margin 为 −1.63 / −1.13；SFT 后注意力收到目标—参照附近，margin 翻到 +4.24 / +2.34。
+- 第三行是回归：base 碰巧答对（+0.50），SFT 后 margin 变成 −3.00。方位监督不是无条件变好，它也会把读出推向训练分布里的方位捷径。
+- 第四行是前后：base −1.49、SFT 只到 −0.12，同一题 Qwen 为 +3.84；2D 方位监督修不了深度顺序。
+
+注意 attention 只取 L15、last prompt token、9×9 patch 的 head 平均，是示意而非因果证据；因果结论来自前面的 patching / steering。
 
 **如果要继续，方向应该是**：
 

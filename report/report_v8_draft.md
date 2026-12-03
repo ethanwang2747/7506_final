@@ -353,13 +353,18 @@ Across all distillation variants, behaviour distillation is the only one that
 transfers (QP 0.694, front/back 0.743 with a matched teacher), while vertical
 never beats base and L20 alignment gives no behavioural gain.
 
-![Case study](../results/figures/case_study.png)
+![Case study](../results/figures/case_study_selected.png)
 
-The case study compares two examples where base is wrong and SFT is right:
-image and question, base L15 attention, SFT L15 attention, and the final margin.
-The SFT attention is more concentrated around the objects and the margin flips
-positive; the footer shows the global layer-wise relation probe, which rises
-from L12.
+Four of the eight cases in `results/figures/case_study_gallery.png`, laid out as
+image+question, base L15 attention, SFT L15 attention, and signed margin (blue
+box: target; orange box: reference). The first two rows are base-wrong /
+SFT-right: base attention is diffuse and the margin is negative (-1.63, -1.13),
+while SFT concentrates on the two objects and flips the margin to +4.24 / +2.34.
+The third row is a regression: base is accidentally right (+0.50) but SFT drives
+the margin to -3.00, so the supervision also pushes a positional shortcut. The
+last row is front/back: base -1.49, SFT -0.12, Qwen +3.84; 2D supervision does
+not recover depth order. Attention is L15, last prompt token, head-averaged 9x9
+patches - illustrative, not causal.
 
 ## 6. Training: the data format matters more than the loss
 
