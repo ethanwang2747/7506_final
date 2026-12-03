@@ -295,6 +295,23 @@ pairs, not only on the natural score. A general fix likely needs coordinate
 tokens with explicit attention, separate depth supervision, and a regression
 battery as a gate.
 
+We tested that redesign: 81 coordinate tokens as a side memory, cross-attention
+at layers 12/15/18, a separate depth-ranking head, and two-stage training. The
+first run was a no-op because gate and output projection were both zero
+(deadlock); with gate=1 the adapter collapsed the model (QP 0.475, consistency
+0.048, natural AUC 0.537). Lightweight plug-in modules are not a free lunch:
+additive residuals amplify the shortcut, and cross-attention destabilises the
+base model. A robust general position enhancement needs a more careful injection
+scheme and a regression gate, not a 1%-parameter bolt-on.
+
+![Case study](../results/figures/case_study.png)
+
+The case study compares two examples where base is wrong and SFT is right:
+image and question, base L15 attention, SFT L15 attention, and the final margin.
+The SFT attention is more concentrated around the objects and the margin flips
+positive; the footer shows the global layer-wise relation probe, which rises
+from L12.
+
 ## 6. Training: the data format matters more than the loss
 
 Two adapters are trained on 3,600 same-image pairs (6 groups x 600, 2,954
