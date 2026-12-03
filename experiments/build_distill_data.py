@@ -24,6 +24,7 @@ def main():
     ap.add_argument("--max-vert", type=int, default=300)
     ap.add_argument("--max-front", type=int, default=800)
     ap.add_argument("--out", default="data/derived/distill_qp.jsonl")
+    ap.add_argument("--vert-groups", default="building|above|pole,building|above|sign,building|above|tree,building|above|window,building|below|pole,building|below|sign")
     args = ap.parse_args()
 
     out = []
@@ -37,10 +38,7 @@ def main():
 
     # vertical from dev pairs
     dev = read_jsonl("data/derived/spatial_pairs_dev.jsonl")
-    counts = collections.Counter(r["group"] for r in dev)
-    groups = [g for g, _ in counts.most_common()
-              if ("|above|" in g or "|below|" in g)]
-    groups = groups[:20]
+    groups = [g for g in args.vert_groups.split(",") if g]
     picked = []
     for r in dev:
         if r["group"] not in groups:

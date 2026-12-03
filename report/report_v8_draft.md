@@ -327,10 +327,12 @@ own full SFT (QP 0.725, natural 0.799).
 
 Balancing the teacher set (1,200 left/right, 600 above/below, 800 front/back)
 does not fix vertical: the student reaches 0.546 (base 0.579), while Qwen itself
-scores 0.671 on vertical QP. The teacher has the signal; the transfer fails,
-most likely because the balanced vertical groups (man/woman/jacket) do not match
-the building groups used for evaluation. Matching the teacher distribution is
-the next step.
+scores 0.671 on vertical QP. Matching the vertical groups to the evaluation
+distribution (building above/below pole/sign/tree/window) raises front/back to
+0.743 but leaves vertical at 0.558, still below base. The vertical signal is
+therefore hard to transfer through behaviour distillation even with a matched
+teacher; different teacher mixes also trade off QP against front/back, so no
+single configuration is best on all axes.
 
 A layer probe on Qwen shows where the signal lives: L15 AUC 0.678, L20 0.755,
 final margin 0.811. The comparison signal strengthens with depth, so L20 is a
