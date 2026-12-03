@@ -12,6 +12,7 @@ from scipy.stats import spearmanr
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from experiments.common import ROOT, build_prompt, load_images, load_model, load_processor, yes_no_ids
 from experiments.pta_train import PTA
+from experiments.pta_v4_train import FiLM
 
 GROUPS = ["chair|to the left of|table", "man|to the left of|person",
           "man|to the right of|woman", "person|to the right of|man",
@@ -22,6 +23,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--pta", default=None)
     ap.add_argument("--tag", default="base")
+    ap.add_argument("--film", action="store_true")
     args = ap.parse_args()
 
     rows = [json.loads(l) for l in open(ROOT / "data/derived/spatial_pairs_test.jsonl")]
@@ -49,10 +51,15 @@ def main():
 
     if args.pta:
         state = torch.load(ROOT / args.pta, map_location="cpu", weights_only=False)
-        pta = PTA(state["hidden"], coord_dim=state.get("coord_dim", 3)).to("cuda")
-        pta.load_state_dict(state["pta"])
+        if args.film:
+            pta = FiLM(state["hidden"]).to("cuda")
+            pta.load_state_dict(state["film"])
+            coord_dim = 3
+        else:
+            pta = PTA(state["hidden"], coord_dim=state.get("coord_dim", 3)).to("cuda")
+            pta.load_state_dict(state["pta"])
+            coord_dim = state.get("coord_dim", 3)
         pta.eval()
-        coord_dim = state.get("coord_dim", 3)
 
         def hook(mod, inp, out):
             if current["pos"] is None:

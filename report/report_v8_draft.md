@@ -299,10 +299,21 @@ We tested that redesign: 81 coordinate tokens as a side memory, cross-attention
 at layers 12/15/18, a separate depth-ranking head, and two-stage training. The
 first run was a no-op because gate and output projection were both zero
 (deadlock); with gate=1 the adapter collapsed the model (QP 0.475, consistency
-0.048, natural AUC 0.537). Lightweight plug-in modules are not a free lunch:
-additive residuals amplify the shortcut, and cross-attention destabilises the
-base model. A robust general position enhancement needs a more careful injection
-scheme and a regression gate, not a 1%-parameter bolt-on.
+0.048, natural AUC 0.537).
+
+A FiLM variant (`h * (1 + tanh(s)) + b`, zero-initialised but non-deadlocking)
+is the best plug-in so far: QP 0.629 to 0.677, direction 0.633 to 0.758,
+consistency 0.227 to 0.508, natural AUC 0.600 to 0.708. But its correlation with
+the single-box rule rises from 0.127 to 0.295, so the natural gain is again
+mostly the absolute-position shortcut, and front/back falls from 0.694 to 0.671.
+The depth-ranking head never learns (loss about 1.08), suggesting GQA's
+"in front of" annotations do not match monocular depth order.
+
+Lightweight plug-in modules are therefore not a free lunch: additive residuals
+amplify the shortcut, cross-attention destabilises the model, and FiLM improves
+2D comparison but not front/back or general calibration. A robust general
+position enhancement needs a better injection scheme, supervision that matches
+the depth annotation, and a regression gate, not a 1%-parameter bolt-on.
 
 ![Case study](../results/figures/case_study.png)
 
