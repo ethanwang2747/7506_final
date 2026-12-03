@@ -32,3 +32,4 @@ results/stage3/*.pt
 !results/stage3/direction_L*.pt
 results/pta/*.pt
 results/distill/adapter_*/
+results/distill/*.pt
