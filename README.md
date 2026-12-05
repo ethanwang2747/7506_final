@@ -1,14 +1,17 @@
-# From Visual Evidence to Decisions
+# Where Position Enters: What Spatial Yes/No Scores Measure in Two Small VLMs
 
-Stage-wise causal tracing of spatial relations in a vision-language model.
+Auditing spatial yes/no benchmarks, locating where position enters two small VLMs, and testing what recovers genuine comparison.
 
-DASE7506 Advanced Machine Learning Methods final project, The University of Hong Kong.
+DASE7506 Advanced Machine Learning Methods final project, The University of Hong Kong (Yucheng Wang, Lihe Wang).
 
 ## Overview
 
-This project studies how `HuggingFaceTB/SmolVLM2-2.2B-Instruct` turns visual evidence into yes/no decisions about object relations. The pipeline builds canonical GQA-derived source/target pairs, measures clean behavior and input dependence, and applies stage-wise regional mean replacement and activation patching at five stages of the vision-to-language path. Supporting experiments cover semantic relations, image splitting, question-context binding, coverage, and a same-image flip counterfactual.
+The final paper audits what a spatial yes/no score measures on a GQA-derived benchmark, then follows the residual ability into two models of the same size (`HuggingFaceTB/SmolVLM2-2.2B-Instruct` and `Qwen/Qwen2-VL-2B-Instruct`) and back out into interventions. A single-box rule that reads only the target's absolute x reaches AUC 0.871, above every fine-tuned adapter; position-matched same-image pairs put genuine comparison at 0.619 (SmolVLM2) and 0.744 (Qwen2-VL). A blank-image probe inverts between the two models (0.994 vs 0.487), showing position enters as an additive grid index in one and as content-relative rotation in the other. Token budget does not close the gap at matched budgets, and of five interventions only supervision on same-image pairs recovers the ability (0.569 → 0.721).
+
+This repository contains the full project history. The earlier phase (before 2026-12-02) was a single-model study of how SmolVLM2 turns visual evidence into yes/no decisions: stage-wise regional mean replacement and activation patching at five stages of the vision-to-language path, semantic relations, image splitting, question-context binding, coverage, and a same-image flip counterfactual.
 
 - Progress and plan: [`docs/plan_v2.md`](docs/plan_v2.md)
+- Final paper PDF: [`7506_final_report.pdf`](7506_final_report.pdf) (submission copy)
 - Compiled paper: [`report/latex/main.pdf`](report/latex/main.pdf) (IEEE conference format, 7 pages, source in `report/latex/`)
 - Report: [`report/report_v9_draft.md`](report/report_v9_draft.md)
 - Combined result tables: [`results/summary.md`](results/summary.md); v9 tables and figure captions: [`results/tokenbudget/RESULTS_FOR_PAPER.md`](results/tokenbudget/RESULTS_FOR_PAPER.md)
@@ -47,7 +50,7 @@ before 2026-12-02 were wrong. The corrected numbers are below; see
 | L15 carries a causal direction for the reference contrast | alpha=1 restores +0.51 corrupted margin; random -0.09; QP only +0.025 | `stage3_steering.py` |
 | SFT makes the relation linearly readable | decision-token relation probe 0.594 -> 0.754; coordinate R^2 0.03 -> 0.31; XOR 0.544 -> 0.652 | `extract_all_layers.py --adapter`, `rel_decomp.py` |
 | SFT changes late-layer geometry, not routing | CKA 0.74-0.93 for L1-17, 0.42-0.49 for L19-23; knockout still non-specific; L15 mediation 0.499 -> 0.336 | `cka_compare.py`, `stage1_attention_knockout.py --adapter`, `stage2_head_cma.py --adapter` |
-| Front/back is a cleaner scene-understanding probe | 2D proxy 0.667; base 0.661, full 0.792, Qwen 0.899 (168 pairs, human annotations) | `build_frontback_qp.py`, `frontback_proxy.py` |
+| Front/back is a cleaner scene-understanding probe | 2D proxy combined AUC 0.692 (pair preference 0.652); base 0.661, full 0.792, Qwen 0.899 (168 pairs, human annotations) | `build_frontback_qp.py`, `frontback_proxy.py` |
 | Token budget is a causal lever | SmolVLM split 0.627 -> 0.715; full split 0.715 (no gain on top of SFT); Qwen 165 -> 81 tokens: QP 0.742 -> 0.673, front/back 0.899 -> 0.875 | `eval_qpairs.py --splitting`, `qwen_qp_blank.py --max-pixels` |
 | SFT amplifies an existing relation direction | base-trained probe transfers to full at L15 with AUC 0.705 (base itself 0.561); full-trained to base 0.582 | `probe_transfer.py` |
 | The relation code is distributed | patching top-1 PCA direction at L15 recovers R 0.006 (base) / 0.122 (SFT); top-16 ~0.33; full space 0.499 / 0.336 | `subspace_patch.py` |
@@ -104,7 +107,7 @@ bash experiments/run_confirm.sh
 | `data/derived/` | Generated pairs and mean vectors; not tracked except `manifest.json` and `experiment_config.json` |
 | `results/` | Experiment JSONs, summary tables, and figures |
 | `logs/` | Stdout logs from experiment runs |
-| `report/` | Report draft |
+| `report/` | Report drafts and the IEEE LaTeX source (`report/latex/`) |
 | `project_proposal_v*.md` | Proposal and design notes |
 
 ## Environment
