@@ -1,0 +1,36 @@
+{
+ "model": "models/Qwen2-VL-2B-Instruct",
+ "n": 480,
+ "layers": [
+  8,
+  12,
+  16,
+  20,
+  24,
+  27
+ ],
+ "probes": {
+  "visual_target_left": 0.8357698451281339,
+  "visual_reference_left": 0.805594624160025,
+  "decision_target_left_L8": 0.4884540593096742,
+  "decision_reference_left_L8": 0.5581080377142261,
+  "decision_target_left_L12": 0.5985485103132162,
+  "decision_reference_left_L12": 0.5588199545067807,
+  "decision_target_left_L16": 0.7549656226126813,
+  "decision_reference_left_L16": 0.7415742043027557,
+  "decision_target_left_L20": 0.7801757066462949,
+  "decision_reference_left_L20": 0.745168515913945,
+  "decision_target_left_L24": 0.7873637058129037,
+  "decision_reference_left_L24": 0.7161188380128839,
+  "decision_target_left_L27": 0.776130286825474,
+  "decision_reference_left_L27": 0.7099373165946069
+ },
+ "lens": {
+  "L8": 0.5352777777777777,
+  "L12": 0.5766493055555555,
+  "L16": 0.5813888888888888,
+  "L20": 0.7292708333333334,
+  "L24": 0.7332118055555557,
+  "L27": 0.7352777777777779
+ }
+}
