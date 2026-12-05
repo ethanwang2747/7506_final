@@ -31,7 +31,7 @@ This repository contains the full project history. The earlier phase (before 202
 - Learnable region reader: [`results/region_reader_summary.md`](results/region_reader_summary.md) (token-mask supervision does not learn transferable localization)
 - Full experiment commands: [`experiments/README.md`](experiments/README.md)
 
-## Current findings (2026-12-02)
+## Key findings
 
 **Important:** an earlier QP evaluation assumed the original question always has
 label 1. For target-role pairs the label is 0, so all QP pair-preference numbers
