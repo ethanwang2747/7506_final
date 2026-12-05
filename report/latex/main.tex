@@ -183,7 +183,11 @@ and re-encoding it alone, which removes the grid entirely, puts both at chance
 (0.519, 0.541). Content alone carries no position in either model.
 
 The two models differ only in how position is attached, and that difference is
-large enough to invert the sign of a standard control.
+large enough to invert the sign of a standard control. The signature
+replicates within families: SmolVLM2-500M shows the same inversion (0.952
+original, 0.990 gray, 0.499 cropped), and Qwen2.5-VL-3B shows the same
+collapse at the merger (0.866 original, 0.488 gray, 0.515 cropped), while its
+decoder layers carry position explicitly (0.96+ on gray), as M-RoPE provides.
 
 \begin{figure*}[t]
 \centering

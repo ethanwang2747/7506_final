@@ -46,6 +46,16 @@ the labelled concept rather than probe capacity. The SmolVLM2 numbers also
 exactly reproduce the stored 0.949/0.994 from a fresh capture, confirming the
 oracle-box to token-grid mapping.
 
+## Family replication (`smol_arbiter_500m.json`, `qwen25_arbiter.json`)
+
+SmolVLM2-500M (8x8 grid, same interface): original 0.952 / gray 0.990 /
+shuffled 0.941 / target_gray 0.971 / crop 0.499 — same inversion as the 2.2B.
+
+Qwen2.5-VL-3B: merger V original 0.866 / gray 0.488 / shuffled 0.819 /
+target_gray 0.832 / crop 0.515 — same collapse as Qwen2-VL (0.998/0.487).
+Decoder layers L8-L20 stay high on gray (0.96+), consistent with M-RoPE
+carrying explicit coordinates. Reported in Section IV-A.
+
 ## Front/back depth cue (input repair attempt)
 
 `results/tokenbudget/depth_cue_fb.json`, SmolVLM2 on the paper's 168-pair

@@ -1,0 +1,99 @@
+{
+ "n": 480,
+ "max_pixels": 147456,
+ "conditions": {
+  "original": {
+   "V": {
+    "target_left": 0.8657198416556706,
+    "reference_left": 0.8646142626452049
+   },
+   "L8": {
+    "target_left": 0.9928120008333913,
+    "reference_left": 0.9829660884513206
+   },
+   "L12": {
+    "target_left": 0.9924994791304951,
+    "reference_left": 0.9809866124915352
+   },
+   "L16": {
+    "target_left": 0.9937842905757345,
+    "reference_left": 0.9830181799239465
+   },
+   "L20": {
+    "target_left": 0.9931071602194598,
+    "reference_left": 0.9840600093764651
+   }
+  },
+  "gray": {
+   "V": {
+    "target_left": 0.48753385651781367,
+    "reference_left": 0.5031081245333473
+   },
+   "L8": {
+    "target_left": 0.9726369886797694,
+    "reference_left": 0.9625983226545815
+   },
+   "L12": {
+    "target_left": 0.966299743037711,
+    "reference_left": 0.9565383480057648
+   },
+   "L16": {
+    "target_left": 0.9630182651573027,
+    "reference_left": 0.9617301314441493
+   },
+   "L20": {
+    "target_left": 0.9611778595735815,
+    "reference_left": 0.9537427723081732
+   }
+  },
+  "shuffled": {
+   "V": {
+    "target_left": 0.8185637891520245,
+    "reference_left": 0.8242260075358996
+   },
+   "L8": {
+    "target_left": 0.9898083200222237,
+    "reference_left": 0.970273132954802
+   },
+   "L12": {
+    "target_left": 0.9905375373289813,
+    "reference_left": 0.9702904967790107
+   },
+   "L16": {
+    "target_left": 0.9921001458434614,
+    "reference_left": 0.9713496900557379
+   },
+   "L20": {
+    "target_left": 0.9936453920411139,
+    "reference_left": 0.9738153530933653
+   }
+  },
+  "target_gray": {
+   "V": {
+    "target_left": 0.8315160775053823,
+    "reference_left": 0.8748415551040961
+   },
+   "L8": {
+    "target_left": 0.9883846100423641,
+    "reference_left": 0.9858484832699553
+   },
+   "L12": {
+    "target_left": 0.9887318563789153,
+    "reference_left": 0.9856922088520776
+   },
+   "L16": {
+    "target_left": 0.9903291895270505,
+    "reference_left": 0.985970030039416
+   },
+   "L20": {
+    "target_left": 0.9907979720813945,
+    "reference_left": 0.986890312722474
+   }
+  }
+ },
+ "crop_reencode": {
+  "abs_side_from_target_crop": 0.5148274185707341,
+  "abs_side_from_reference_crop": 0.5445989824799014,
+  "relation_from_target_ref_crop": 0.4565451388888889
+ }
+}

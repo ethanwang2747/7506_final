@@ -1,0 +1,26 @@
+{
+ "n": 480,
+ "model": "smolvlm",
+ "conditions": {
+  "original": {
+   "target_left": 0.951941107021321,
+   "reference_left": 0.9333229150388083
+  },
+  "gray": {
+   "target_left": 0.9903205083686367,
+   "reference_left": 0.983113680957094
+  },
+  "shuffled": {
+   "target_left": 0.9409854851031323,
+   "reference_left": 0.9129030577694431
+  },
+  "target_gray": {
+   "target_left": 0.9707618584623933,
+   "reference_left": 0.9286694101508917
+  }
+ },
+ "crop_reencode": {
+  "abs_side_from_target_crop": 0.49850684075283,
+  "abs_side_from_reference_crop": 0.5229115660433054
+ }
+}
