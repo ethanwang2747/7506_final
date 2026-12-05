@@ -33,3 +33,7 @@ results/stage3/*.pt
 results/pta/*.pt
 results/distill/adapter_*/
 results/distill/*.pt
+
+# token-budget probe caches (regenerable)
+results/tokenbudget/*.pt
+results/tokenbudget/_smoke*

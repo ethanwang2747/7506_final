@@ -1,5 +1,7 @@
 # Seeing Is Not Answering: What Spatial Yes/No Benchmarks Measure in a Small Vision-Language Model
 
+*Superseded by report_v9_draft.md (2026-12-05); the numbers below were re-measured and the claim set was narrowed.*
+
 *Draft v8 — 2026-12-02, after fixing a QP label bug. Supersedes v7.*
 
 ## Abstract

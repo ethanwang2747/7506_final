@@ -9,8 +9,9 @@ DASE7506 Advanced Machine Learning Methods final project, The University of Hong
 This project studies how `HuggingFaceTB/SmolVLM2-2.2B-Instruct` turns visual evidence into yes/no decisions about object relations. The pipeline builds canonical GQA-derived source/target pairs, measures clean behavior and input dependence, and applies stage-wise regional mean replacement and activation patching at five stages of the vision-to-language path. Supporting experiments cover semantic relations, image splitting, question-context binding, coverage, and a same-image flip counterfactual.
 
 - Progress and plan: [`docs/plan_v2.md`](docs/plan_v2.md)
-- Report: [`report/report_v8_draft.md`](report/report_v8_draft.md) (English), [`report/findings_cn_v3.md`](report/findings_cn_v3.md) (Chinese, corrected)
-- Combined result tables: [`results/summary.md`](results/summary.md)
+- Compiled paper: [`report/latex/main.pdf`](report/latex/main.pdf) (IEEE conference format, 7 pages, source in `report/latex/`)
+- Report: [`report/report_v9_draft.md`](report/report_v9_draft.md)
+- Combined result tables: [`results/summary.md`](results/summary.md); v9 tables and figure captions: [`results/tokenbudget/RESULTS_FOR_PAPER.md`](results/tokenbudget/RESULTS_FOR_PAPER.md)
 - Experiment dashboard: [`results/dashboard.md`](results/dashboard.md)
 - Readout-gap experiments: [`results/readout_summary.md`](results/readout_summary.md) and report section [`report/readout_gap_section.md`](report/readout_gap_section.md) (training-free flip-consistency readout: test AUC 0.600 → 0.690; strict test 0.633 → 0.813)
 - Fine-grained extension: [`results/finegrained_summary.md`](results/finegrained_summary.md) (same-image existence / attribute / behavior pairs, with blank-image and flip controls)
@@ -32,7 +33,7 @@ This project studies how `HuggingFaceTB/SmolVLM2-2.2B-Instruct` turns visual evi
 **Important:** an earlier QP evaluation assumed the original question always has
 label 1. For target-role pairs the label is 0, so all QP pair-preference numbers
 before 2026-12-02 were wrong. The corrected numbers are below; see
-`report/findings_cn_v3.md` and `report/report_v8_draft.md`.
+`report/report_v9_draft.md`.
 
 | Claim | Evidence | Script |
 |---|---|---|
@@ -58,8 +59,7 @@ before 2026-12-02 were wrong. The corrected numbers are below; see
 | Input cues do not fix it | boxes 0.610 vs 0.615; dual crop 0.660 vs random-box 0.633 | `input_cue.py` |
 
 Position-controlled main table: `results/stage3/main_table.md`.
-Corrected Chinese report: `report/findings_cn_v3.md`. English draft:
-`report/report_v8_draft.md`. Both supersede the earlier v2/v7 files.
+The English draft `report/report_v9_draft.md` supersedes the earlier versions.
 
 Run with the local checkpoint:
 
