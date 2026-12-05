@@ -418,8 +418,10 @@ patching~\cite{meng2022rome,wang2023ioi,geiger2023das}.
 \section{Limitations}
 
 \begin{itemize}
-\item Two model families, one checkpoint each. The mechanism is consistent with
-the configs but not proven by them.
+\item Two model families, two checkpoints each. The blank-image signature
+replicates within each family, but the mechanism is consistent with the
+configs rather than proven by them, and the four checkpoints cannot separate
+architecture from pretraining data.
 \item The content ablation is not specific enough to serve as causal evidence;
 we report it as a consistency check.
 \item The core test set is 240 pairs in six groups and has been used for
