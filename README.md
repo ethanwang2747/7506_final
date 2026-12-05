@@ -97,6 +97,23 @@ bash experiments/run_confirm.sh
 .venv/bin/python experiments/pta_eval.py --pta results/pta/pta_v1.pt --tag pta_v1
 ```
 
+## Case studies
+
+![Paper case panel](results/figures/paper_fig6_cases.png)
+
+Left/right question pairs: the same image is asked the original and the flipped
+question, and a small separation Δ means the answer barely depends on which
+question is asked. SmolVLM2 (blue) separates the pairs weakly; Qwen2-VL (red)
+separates them decisively, except in the shared failure (bottom row).
+
+![Case gallery](results/figures/case_study_selected.png)
+
+image → L15 attention → signed margin, base versus SFT adapter. The bottom row
+is a front/back case ("Is the trees behind the fence?", human-annotation set;
+the annotation is a loose foreground label): base and SFT both fail while
+Qwen2-VL answers correctly, illustrating that the front/back boundary is an
+input boundary rather than an interface boundary.
+
 ## Repository layout
 
 | Path | Contents |
