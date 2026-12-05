@@ -46,6 +46,25 @@ the labelled concept rather than probe capacity. The SmolVLM2 numbers also
 exactly reproduce the stored 0.949/0.994 from a fresh capture, confirming the
 oracle-box to token-grid mapping.
 
+## Front/back depth cue (input repair attempt)
+
+`results/tokenbudget/depth_cue_fb.json`, SmolVLM2 on the paper's 168-pair
+front/back set, Depth Anything V2 Small as the cue source:
+
+| condition | pair pref | 95% CI |
+|---|---:|---|
+| base | 0.649 | [0.576, 0.718] |
+| nums (median depth per box) | 0.649 | [0.583, 0.714] |
+| order (map's depth order in words) | 0.738 | [0.674, 0.798] |
+| swap (values swapped) | 0.637 | [0.572, 0.699] |
+| placebo (random values) | 0.649 | [0.578, 0.720] |
+
+The depth map agrees with the GQA annotation on only 49.4% of pairs, so the
+input cue is uninformative; the annotation is not strict depth order. The
+model ignores numeric depth (same as left/right coordinate text) but follows
+stated order — net +0.095, fixing 48 wrong pairs while breaking 32 correct
+ones. Reported in Section V-C.
+
 ## Table 2. Where position lives (oracle-box pooled probe, target on left half)
 
 | condition | SmolVLM2 (connector) | Qwen2-VL (merger) |
