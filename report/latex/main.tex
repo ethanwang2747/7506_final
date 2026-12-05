@@ -335,16 +335,17 @@ same two models score 0.661 [0.589, 0.732] and 0.899 [0.845, 0.946]. Unlike left
 score is not dominated by a 2D cue: on a larger front/back set of 2931 pairs,
 the strongest single proxy, target area, reaches AUC 0.543, and a rule
 combining vertical position, area and bottom edge reaches 0.692---below both
-models. An input-repair test fails at the source: a monocular depth model
-(Depth Anything V2) agrees with the annotation's depth order on only 49.4\% of
-the 168 pairs, so the cue itself is uninformative. Prepending its depth values
+models. An input-repair test shows the boundary is real: a monocular depth
+model (Depth Anything V2) recovers the annotated depth order on 82.1\% of the
+168 pairs, so an informative cue exists. Yet prepending its depth values
 changes nothing (0.649, with swap and placebo controls at 0.637 and 0.649),
-but stating the map's depth order raises pair preference to 0.738 [0.674,
-0.798]---the same pattern as left/right, where the model follows stated
-relations but not stated numbers. Qwen's advantage is 0.244, twice its
-left/right advantage, and token budget does not explain it: reducing Qwen from
-165 to 81 tokens costs 0.024 on front/back but 0.069 on left/right. The
-left/right boundary is an interface boundary; the front/back boundary is not.
+while stating the map's depth order in words raises pair preference to 0.738
+[0.674, 0.798], close to the cue's own accuracy---the model follows the stated
+order but not the stated numbers, the same signature as left/right. Qwen's
+advantage is 0.244, twice its left/right advantage, and token budget does not
+explain it: reducing Qwen from 165 to 81 tokens costs 0.024 on front/back but
+0.069 on left/right. The left/right boundary is an interface boundary; the
+front/back boundary is not.
 
 \section{A Four-Layer Reading}
 

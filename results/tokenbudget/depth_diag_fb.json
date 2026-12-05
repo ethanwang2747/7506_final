@@ -1,0 +1,16 @@
+{
+ "n": 168,
+ "stats": {
+  "median": 0.49404761904761907,
+  "p10": 0.4880952380952381,
+  "center": 0.49404761904761907,
+  "nonoverlap": 0.49404761904761907,
+  "bottom2d": 0.49404761904761907,
+  "median_no_overlap": 0.484375,
+  "p10_no_overlap": 0.484375,
+  "center_no_overlap": 0.484375,
+  "nonoverlap_no_overlap": 0.484375
+ },
+ "overlap_mean": 0.5073784953896928,
+ "overlap_frac_gt30": 0.6190476190476191
+}

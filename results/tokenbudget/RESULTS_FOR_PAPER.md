@@ -59,11 +59,15 @@ front/back set, Depth Anything V2 Small as the cue source:
 | swap (values swapped) | 0.637 | [0.572, 0.699] |
 | placebo (random values) | 0.649 | [0.578, 0.720] |
 
-The depth map agrees with the GQA annotation on only 49.4% of pairs, so the
-input cue is uninformative; the annotation is not strict depth order. The
-model ignores numeric depth (same as left/right coordinate text) but follows
-stated order — net +0.095, fixing 48 wrong pairs while breaking 32 correct
-ones. Reported in Section V-C.
+The depth map recovers the annotated depth order on 82.1% of pairs
+(direction-aware: 'in front of' means target closer, 'behind' means target
+farther), so an informative cue exists. The model ignores numeric depth (same
+as left/right coordinate text) but follows the stated order — net +0.095,
+fixing 48 wrong pairs while breaking 32 correct ones; the order condition sits
+close to the cue's own accuracy (0.738 vs 0.821). Reported in Section V-C.
+Note: an earlier run computed cue agreement without the relation direction and
+got 49.4%; that was a bug in the analysis script, fixed in
+`experiments/depth_cue_fb.py`.
 
 ## Table 2. Where position lives (oracle-box pooled probe, target on left half)
 

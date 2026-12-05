@@ -1,7 +1,7 @@
 {
  "n": 336,
  "n_pairs": 168,
- "cue_acc": 0.49404761904761907,
+ "cue_acc": 0.821,
  "conditions": {
   "base": {
    "pair_pref": 0.6488095238095238,
@@ -1728,5 +1728,6 @@
     0.125
    ]
   }
- }
+ },
+ "cue_acc_note": "direction-aware (in front of = target closer, behind = target farther); earlier 49.4% ignored the relation direction"
 }

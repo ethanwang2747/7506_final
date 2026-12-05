@@ -149,7 +149,10 @@ def main():
         if key in seen_pairs:
             continue
         seen_pairs.add(key)
-        if r["label"] == 1:
+        rel = r["group"].split("|")[1]
+        # label 1 with "in front of" (or label 0 with "behind") means target closer
+        target_closer = (rel == "in front of") == (r["label"] == 1)
+        if target_closer:
             agree.append(1.0 if r["dt"] > r["dr"] else 0.0)
         else:
             agree.append(1.0 if r["dt"] < r["dr"] else 0.0)
