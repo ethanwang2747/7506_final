@@ -1,0 +1,2766 @@
+{
+ "adapter": "results/sft/adapter_fb_qp",
+ "n": 336,
+ "margins": [
+  -1.101,
+  -3.2432,
+  -2.375,
+  -2.8784,
+  0.5062,
+  -3.0,
+  1.7783,
+  -3.8614,
+  -1.2453,
+  -3.5,
+  -1.2512,
+  -3.6223,
+  -1.625,
+  -2.9961,
+  -0.994,
+  -3.4978,
+  -0.8616,
+  -2.8731,
+  -2.2479,
+  -3.75,
+  -0.2261,
+  -3.0063,
+  1.1301,
+  -2.2523,
+  1.4019,
+  -1.856,
+  2.3834,
+  -3.7243,
+  -2.1339,
+  -2.8823,
+  0.4053,
+  -3.3687,
+  0.1177,
+  -2.4984,
+  -1.0017,
+  -2.75,
+  0.375,
+  -2.8738,
+  2.1265,
+  -0.8724,
+  0.1239,
+  -2.7485,
+  0.4995,
+  -2.873,
+  0.876,
+  -2.8706,
+  -0.6229,
+  -1.9973,
+  0.7524,
+  -1.2434,
+  0.2484,
+  -3.3757,
+  1.0023,
+  -2.7571,
+  2.3763,
+  -0.9991,
+  2.7539,
+  -1.1228,
+  3.1322,
+  -2.7484,
+  -0.7644,
+  -2.255,
+  1.5039,
+  -2.1168,
+  -1.6205,
+  -2.6185,
+  1.8768,
+  1.0025,
+  -0.1223,
+  -1.4906,
+  -1.8784,
+  -2.6176,
+  -1.4843,
+  -2.9833,
+  -1.7476,
+  -2.2418,
+  -1.875,
+  -2.6173,
+  -0.4965,
+  -0.982,
+  1.375,
+  -1.0238,
+  0.6286,
+  -0.11,
+  -1.3699,
+  -1.8653,
+  -2.5821,
+  -3.981,
+  -0.1127,
+  -3.1137,
+  -0.504,
+  -3.4543,
+  -2.4587,
+  -3.2558,
+  -2.9575,
+  -4.5822,
+  -2.3162,
+  -3.3649,
+  -2.7092,
+  -2.7706,
+  -0.731,
+  -2.3711,
+  -0.1331,
+  -1.1487,
+  -0.8706,
+  -1.8801,
+  -2.875,
+  -3.8775,
+  -2.8726,
+  -2.8643,
+  -1.9968,
+  -2.8682,
+  -2.125,
+  -3.2417,
+  -1.75,
+  -2.1109,
+  -1.3768,
+  -2.2436,
+  -1.4961,
+  -2.9927,
+  -1.1188,
+  -3.7249,
+  -1.8738,
+  -2.4936,
+  -3.1243,
+  -3.3705,
+  -0.2533,
+  -2.8692,
+  -2.2506,
+  -3.1178,
+  -1.245,
+  -2.481,
+  -1.2492,
+  -2.6152,
+  -1.873,
+  -2.6186,
+  -0.6219,
+  -2.2302,
+  -0.8744,
+  -1.622,
+  -2.6262,
+  -2.8632,
+  -0.7503,
+  -2.2481,
+  -3.248,
+  -3.6143,
+  -1.3726,
+  -2.4962,
+  -0.7489,
+  -2.4979,
+  -1.1037,
+  -2.2358,
+  -1.5774,
+  -2.5673,
+  -0.9894,
+  -3.7449,
+  -2.0979,
+  -1.6211,
+  -0.857,
+  -2.3646,
+  -1.0942,
+  -2.6011,
+  -1.7833,
+  -4.6386,
+  -3.6994,
+  -4.9887,
+  -3.1173,
+  -3.9969,
+  -1.2499,
+  -3.733,
+  -3.2394,
+  -3.8716,
+  -1.9386,
+  -3.1005,
+  -1.091,
+  -2.3673,
+  -0.8711,
+  -2.9923,
+  -2.0422,
+  -3.7954,
+  -1.4805,
+  -3.2286,
+  -3.7051,
+  -5.0407,
+  -0.7657,
+  -1.75,
+  -1.3269,
+  -2.86,
+  -1.726,
+  -1.4902,
+  -1.088,
+  -2.2229,
+  0.3734,
+  -2.8739,
+  0.2494,
+  -3.3732,
+  -1.0055,
+  -3.2461,
+  0.2482,
+  -3.1228,
+  1.25,
+  -2.7484,
+  0.749,
+  -3.4996,
+  -0.7532,
+  -3.1216,
+  -1.0015,
+  -2.9996,
+  0.8723,
+  -2.7485,
+  0.7481,
+  -1.625,
+  1.269,
+  -1.6149,
+  1.1582,
+  -2.2306,
+  -1.7469,
+  -3.125,
+  0.7558,
+  -3.1176,
+  0.3893,
+  -2.3703,
+  1.2573,
+  -0.7381,
+  -1.866,
+  -3.1152,
+  0.1315,
+  -2.9958,
+  1.0083,
+  -2.9937,
+  0.632,
+  -2.5,
+  -0.7535,
+  -1.2492,
+  -0.8851,
+  -1.25,
+  -1.5029,
+  -1.4979,
+  -1.1277,
+  -1.1226,
+  -0.7614,
+  -0.9979,
+  -2.0026,
+  -2.3744,
+  -1.377,
+  -1.8731,
+  -1.7542,
+  -1.875,
+  -0.6277,
+  -1.375,
+  -1.1342,
+  -1.6235,
+  -1.2564,
+  -1.8719,
+  -1.1362,
+  -1.623,
+  -1.5028,
+  -2.1244,
+  -1.3795,
+  -1.6223,
+  -1.2509,
+  -1.129,
+  -1.2549,
+  -1.2578,
+  -1.6268,
+  -1.5144,
+  -1.1264,
+  -2.0011,
+  -0.6362,
+  -1.0172,
+  -1.5,
+  -1.6303,
+  -1.1264,
+  -1.6274,
+  -1.377,
+  -1.6375,
+  -2.1267,
+  -3.1257,
+  -2.1192,
+  -2.127,
+  -1.627,
+  -1.8833,
+  -1.3719,
+  -1.5168,
+  -1.5022,
+  -1.3805,
+  -1.6299,
+  -2.0044,
+  -3.1267,
+  -3.3726,
+  -3.126,
+  -3.3692,
+  -1.4917,
+  -3.3556,
+  -3.746,
+  -2.9866,
+  -2.3735,
+  -2.8705,
+  -1.8771,
+  -3.4978,
+  -2.4947,
+  -2.9811,
+  -3.8715,
+  -3.7403,
+  -1.7479,
+  -2.8581,
+  -2.4981,
+  -3.7479,
+  -2.3676,
+  -3.2369,
+  -3.3735,
+  -3.4905,
+  -3.37,
+  -3.7491,
+  -2.492,
+  -3.8685,
+  -1.6114,
+  -4.6021,
+  -2.1155,
+  -2.37,
+  -2.3611,
+  -3.0,
+  -2.7499,
+  -4.125,
+  -2.8045,
+  -4.0975,
+  -2.598,
+  -2.9918,
+  -1.8415,
+  -3.3652,
+  -2.9786,
+  -4.6097,
+  -3.5951,
+  -4.7306,
+  -4.114,
+  -4.5
+ ],
+ "meta": [
+  {
+   "pair_id": "fb:2325221:2765199:2982161:true",
+   "group": "wall|behind|man",
+   "image_id": "2325221",
+   "question": "Is the wall behind the man?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2325221:2765199:2982161:opp",
+   "group": "wall|behind|man",
+   "image_id": "2325221",
+   "question": "Is the wall in front of the man?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2371601:738961:738952:true",
+   "group": "wall|behind|man",
+   "image_id": "2371601",
+   "question": "Is the wall behind the man?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2371601:738961:738952:opp",
+   "group": "wall|behind|man",
+   "image_id": "2371601",
+   "question": "Is the wall in front of the man?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2396850:1194552:3821792:true",
+   "group": "wall|behind|man",
+   "image_id": "2396850",
+   "question": "Is the wall behind the man?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2396850:1194552:3821792:opp",
+   "group": "wall|behind|man",
+   "image_id": "2396850",
+   "question": "Is the wall in front of the man?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2379589:1356202:1356199:true",
+   "group": "wall|behind|man",
+   "image_id": "2379589",
+   "question": "Is the wall behind the man?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2379589:1356202:1356199:opp",
+   "group": "wall|behind|man",
+   "image_id": "2379589",
+   "question": "Is the wall in front of the man?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:3521:4342658:4342618:true",
+   "group": "wall|behind|man",
+   "image_id": "3521",
+   "question": "Is the wall behind the man?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:3521:4342658:4342618:opp",
+   "group": "wall|behind|man",
+   "image_id": "3521",
+   "question": "Is the wall in front of the man?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2383270:694673:694670:true",
+   "group": "wall|behind|man",
+   "image_id": "2383270",
+   "question": "Is the wall behind the man?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2383270:694673:694670:opp",
+   "group": "wall|behind|man",
+   "image_id": "2383270",
+   "question": "Is the wall in front of the man?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2358081:806250:806241:true",
+   "group": "wall|behind|man",
+   "image_id": "2358081",
+   "question": "Is the wall behind the man?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2358081:806250:806241:opp",
+   "group": "wall|behind|man",
+   "image_id": "2358081",
+   "question": "Is the wall in front of the man?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2399290:1170727:1170714:true",
+   "group": "wall|behind|man",
+   "image_id": "2399290",
+   "question": "Is the wall behind the man?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2399290:1170727:1170714:opp",
+   "group": "wall|behind|man",
+   "image_id": "2399290",
+   "question": "Is the wall in front of the man?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2411136:1082315:1082303:true",
+   "group": "wall|behind|man",
+   "image_id": "2411136",
+   "question": "Is the wall behind the man?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2411136:1082315:1082303:opp",
+   "group": "wall|behind|man",
+   "image_id": "2411136",
+   "question": "Is the wall in front of the man?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2336858:4580813:4580849:true",
+   "group": "wall|behind|man",
+   "image_id": "2336858",
+   "question": "Is the wall behind the man?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2336858:4580813:4580849:opp",
+   "group": "wall|behind|man",
+   "image_id": "2336858",
+   "question": "Is the wall in front of the man?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2351868:857673:857670:true",
+   "group": "wall|behind|man",
+   "image_id": "2351868",
+   "question": "Is the wall behind the man?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2351868:857673:857670:opp",
+   "group": "wall|behind|man",
+   "image_id": "2351868",
+   "question": "Is the wall in front of the man?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2411492:1079314:1079308:true",
+   "group": "wall|behind|man",
+   "image_id": "2411492",
+   "question": "Is the wall behind the man?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2411492:1079314:1079308:opp",
+   "group": "wall|behind|man",
+   "image_id": "2411492",
+   "question": "Is the wall in front of the man?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2380840:708830:708814:true",
+   "group": "wall|behind|man",
+   "image_id": "2380840",
+   "question": "Is the wall behind the man?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2380840:708830:708814:opp",
+   "group": "wall|behind|man",
+   "image_id": "2380840",
+   "question": "Is the wall in front of the man?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2399407:1169886:1169881:true",
+   "group": "wall|behind|man",
+   "image_id": "2399407",
+   "question": "Is the wall behind the man?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2399407:1169886:1169881:opp",
+   "group": "wall|behind|man",
+   "image_id": "2399407",
+   "question": "Is the wall in front of the man?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2361815:779171:779168:true",
+   "group": "wall|behind|man",
+   "image_id": "2361815",
+   "question": "Is the wall behind the man?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2361815:779171:779168:opp",
+   "group": "wall|behind|man",
+   "image_id": "2361815",
+   "question": "Is the wall in front of the man?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2322236:992841:992838:true",
+   "group": "wall|behind|man",
+   "image_id": "2322236",
+   "question": "Is the wall behind the man?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2322236:992841:992838:opp",
+   "group": "wall|behind|man",
+   "image_id": "2322236",
+   "question": "Is the wall in front of the man?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2325221:2982161:2765199:true",
+   "group": "man|in front of|wall",
+   "image_id": "2325221",
+   "question": "Is the man in front of the wall?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2325221:2982161:2765199:opp",
+   "group": "man|in front of|wall",
+   "image_id": "2325221",
+   "question": "Is the man behind the wall?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2371601:738952:738961:true",
+   "group": "man|in front of|wall",
+   "image_id": "2371601",
+   "question": "Is the man in front of the wall?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2371601:738952:738961:opp",
+   "group": "man|in front of|wall",
+   "image_id": "2371601",
+   "question": "Is the man behind the wall?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2396850:3821792:1194552:true",
+   "group": "man|in front of|wall",
+   "image_id": "2396850",
+   "question": "Is the man in front of the wall?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2396850:3821792:1194552:opp",
+   "group": "man|in front of|wall",
+   "image_id": "2396850",
+   "question": "Is the man behind the wall?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2379589:1356199:1356202:true",
+   "group": "man|in front of|wall",
+   "image_id": "2379589",
+   "question": "Is the man in front of the wall?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2379589:1356199:1356202:opp",
+   "group": "man|in front of|wall",
+   "image_id": "2379589",
+   "question": "Is the man behind the wall?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:3521:4342618:4342658:true",
+   "group": "man|in front of|wall",
+   "image_id": "3521",
+   "question": "Is the man in front of the wall?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:3521:4342618:4342658:opp",
+   "group": "man|in front of|wall",
+   "image_id": "3521",
+   "question": "Is the man behind the wall?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2383270:694670:694673:true",
+   "group": "man|in front of|wall",
+   "image_id": "2383270",
+   "question": "Is the man in front of the wall?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2383270:694670:694673:opp",
+   "group": "man|in front of|wall",
+   "image_id": "2383270",
+   "question": "Is the man behind the wall?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2358081:806241:806250:true",
+   "group": "man|in front of|wall",
+   "image_id": "2358081",
+   "question": "Is the man in front of the wall?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2358081:806241:806250:opp",
+   "group": "man|in front of|wall",
+   "image_id": "2358081",
+   "question": "Is the man behind the wall?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2399290:1170714:1170727:true",
+   "group": "man|in front of|wall",
+   "image_id": "2399290",
+   "question": "Is the man in front of the wall?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2399290:1170714:1170727:opp",
+   "group": "man|in front of|wall",
+   "image_id": "2399290",
+   "question": "Is the man behind the wall?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2411136:1082303:1082315:true",
+   "group": "man|in front of|wall",
+   "image_id": "2411136",
+   "question": "Is the man in front of the wall?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2411136:1082303:1082315:opp",
+   "group": "man|in front of|wall",
+   "image_id": "2411136",
+   "question": "Is the man behind the wall?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2336858:4580849:4580813:true",
+   "group": "man|in front of|wall",
+   "image_id": "2336858",
+   "question": "Is the man in front of the wall?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2336858:4580849:4580813:opp",
+   "group": "man|in front of|wall",
+   "image_id": "2336858",
+   "question": "Is the man behind the wall?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2351868:857670:857673:true",
+   "group": "man|in front of|wall",
+   "image_id": "2351868",
+   "question": "Is the man in front of the wall?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2351868:857670:857673:opp",
+   "group": "man|in front of|wall",
+   "image_id": "2351868",
+   "question": "Is the man behind the wall?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2411492:1079308:1079314:true",
+   "group": "man|in front of|wall",
+   "image_id": "2411492",
+   "question": "Is the man in front of the wall?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2411492:1079308:1079314:opp",
+   "group": "man|in front of|wall",
+   "image_id": "2411492",
+   "question": "Is the man behind the wall?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2380840:708814:708830:true",
+   "group": "man|in front of|wall",
+   "image_id": "2380840",
+   "question": "Is the man in front of the wall?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2380840:708814:708830:opp",
+   "group": "man|in front of|wall",
+   "image_id": "2380840",
+   "question": "Is the man behind the wall?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2399407:1169881:1169886:true",
+   "group": "man|in front of|wall",
+   "image_id": "2399407",
+   "question": "Is the man in front of the wall?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2399407:1169881:1169886:opp",
+   "group": "man|in front of|wall",
+   "image_id": "2399407",
+   "question": "Is the man behind the wall?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2361815:779168:779171:true",
+   "group": "man|in front of|wall",
+   "image_id": "2361815",
+   "question": "Is the man in front of the wall?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2361815:779168:779171:opp",
+   "group": "man|in front of|wall",
+   "image_id": "2361815",
+   "question": "Is the man behind the wall?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2322236:992838:992841:true",
+   "group": "man|in front of|wall",
+   "image_id": "2322236",
+   "question": "Is the man in front of the wall?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2322236:992838:992841:opp",
+   "group": "man|in front of|wall",
+   "image_id": "2322236",
+   "question": "Is the man behind the wall?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2405227:1109666:1109662:true",
+   "group": "fence|in front of|building",
+   "image_id": "2405227",
+   "question": "Is the fence in front of the building?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2405227:1109666:1109662:opp",
+   "group": "fence|in front of|building",
+   "image_id": "2405227",
+   "question": "Is the fence behind the building?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2403961:347699:347694:true",
+   "group": "fence|in front of|building",
+   "image_id": "2403961",
+   "question": "Is the fence in front of the building?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2403961:347699:347694:opp",
+   "group": "fence|in front of|building",
+   "image_id": "2403961",
+   "question": "Is the fence behind the building?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2379492:1357082:1357081:true",
+   "group": "fence|in front of|building",
+   "image_id": "2379492",
+   "question": "Is the fence in front of the building?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2379492:1357082:1357081:opp",
+   "group": "fence|in front of|building",
+   "image_id": "2379492",
+   "question": "Is the fence behind the building?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2331455:2866194:2866193:true",
+   "group": "fence|in front of|building",
+   "image_id": "2331455",
+   "question": "Is the fence in front of the building?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2331455:2866194:2866193:opp",
+   "group": "fence|in front of|building",
+   "image_id": "2331455",
+   "question": "Is the fence behind the building?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2406998:1099527:1099528:true",
+   "group": "fence|in front of|building",
+   "image_id": "2406998",
+   "question": "Is the fence in front of the building?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2406998:1099527:1099528:opp",
+   "group": "fence|in front of|building",
+   "image_id": "2406998",
+   "question": "Is the fence behind the building?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2337015:3104305:3923181:true",
+   "group": "fence|in front of|building",
+   "image_id": "2337015",
+   "question": "Is the fence in front of the building?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2337015:3104305:3923181:opp",
+   "group": "fence|in front of|building",
+   "image_id": "2337015",
+   "question": "Is the fence behind the building?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2324094:4048690:4048691:true",
+   "group": "fence|in front of|building",
+   "image_id": "2324094",
+   "question": "Is the fence in front of the building?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2324094:4048690:4048691:opp",
+   "group": "fence|in front of|building",
+   "image_id": "2324094",
+   "question": "Is the fence behind the building?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2409884:231185:231182:true",
+   "group": "fence|in front of|building",
+   "image_id": "2409884",
+   "question": "Is the fence in front of the building?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2409884:231185:231182:opp",
+   "group": "fence|in front of|building",
+   "image_id": "2409884",
+   "question": "Is the fence behind the building?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:1159303:4579861:4579851:true",
+   "group": "fence|in front of|building",
+   "image_id": "1159303",
+   "question": "Is the fence in front of the building?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:1159303:4579861:4579851:opp",
+   "group": "fence|in front of|building",
+   "image_id": "1159303",
+   "question": "Is the fence behind the building?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2361163:783689:783705:true",
+   "group": "fence|in front of|building",
+   "image_id": "2361163",
+   "question": "Is the fence in front of the building?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2361163:783689:783705:opp",
+   "group": "fence|in front of|building",
+   "image_id": "2361163",
+   "question": "Is the fence behind the building?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2347030:1706712:1706711:true",
+   "group": "fence|in front of|building",
+   "image_id": "2347030",
+   "question": "Is the fence in front of the building?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2347030:1706712:1706711:opp",
+   "group": "fence|in front of|building",
+   "image_id": "2347030",
+   "question": "Is the fence behind the building?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2405227:1109662:1109666:true",
+   "group": "building|behind|fence",
+   "image_id": "2405227",
+   "question": "Is the building behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2405227:1109662:1109666:opp",
+   "group": "building|behind|fence",
+   "image_id": "2405227",
+   "question": "Is the building in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2403961:347694:347699:true",
+   "group": "building|behind|fence",
+   "image_id": "2403961",
+   "question": "Is the building behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2403961:347694:347699:opp",
+   "group": "building|behind|fence",
+   "image_id": "2403961",
+   "question": "Is the building in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2379492:1357081:1357082:true",
+   "group": "building|behind|fence",
+   "image_id": "2379492",
+   "question": "Is the building behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2379492:1357081:1357082:opp",
+   "group": "building|behind|fence",
+   "image_id": "2379492",
+   "question": "Is the building in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2331455:2866193:2866194:true",
+   "group": "building|behind|fence",
+   "image_id": "2331455",
+   "question": "Is the building behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2331455:2866193:2866194:opp",
+   "group": "building|behind|fence",
+   "image_id": "2331455",
+   "question": "Is the building in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2406998:1099528:1099527:true",
+   "group": "building|behind|fence",
+   "image_id": "2406998",
+   "question": "Is the building behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2406998:1099528:1099527:opp",
+   "group": "building|behind|fence",
+   "image_id": "2406998",
+   "question": "Is the building in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2337015:3923181:3104305:true",
+   "group": "building|behind|fence",
+   "image_id": "2337015",
+   "question": "Is the building behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2337015:3923181:3104305:opp",
+   "group": "building|behind|fence",
+   "image_id": "2337015",
+   "question": "Is the building in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2324094:4048691:4048690:true",
+   "group": "building|behind|fence",
+   "image_id": "2324094",
+   "question": "Is the building behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2324094:4048691:4048690:opp",
+   "group": "building|behind|fence",
+   "image_id": "2324094",
+   "question": "Is the building in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2409884:231182:231185:true",
+   "group": "building|behind|fence",
+   "image_id": "2409884",
+   "question": "Is the building behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2409884:231182:231185:opp",
+   "group": "building|behind|fence",
+   "image_id": "2409884",
+   "question": "Is the building in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:1159303:4579851:4579861:true",
+   "group": "building|behind|fence",
+   "image_id": "1159303",
+   "question": "Is the building behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:1159303:4579851:4579861:opp",
+   "group": "building|behind|fence",
+   "image_id": "1159303",
+   "question": "Is the building in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2361163:783705:783689:true",
+   "group": "building|behind|fence",
+   "image_id": "2361163",
+   "question": "Is the building behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2361163:783705:783689:opp",
+   "group": "building|behind|fence",
+   "image_id": "2361163",
+   "question": "Is the building in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2347030:1706711:1706712:true",
+   "group": "building|behind|fence",
+   "image_id": "2347030",
+   "question": "Is the building behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2347030:1706711:1706712:opp",
+   "group": "building|behind|fence",
+   "image_id": "2347030",
+   "question": "Is the building in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2346579:1981550:1825080:true",
+   "group": "fence|in front of|trees",
+   "image_id": "2346579",
+   "question": "Is the fence in front of the trees?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2346579:1981550:1825080:opp",
+   "group": "fence|in front of|trees",
+   "image_id": "2346579",
+   "question": "Is the fence behind the trees?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2352881:851220:851229:true",
+   "group": "fence|in front of|trees",
+   "image_id": "2352881",
+   "question": "Is the fence in front of the trees?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2352881:851220:851229:opp",
+   "group": "fence|in front of|trees",
+   "image_id": "2352881",
+   "question": "Is the fence behind the trees?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2412542:192145:192146:true",
+   "group": "fence|in front of|trees",
+   "image_id": "2412542",
+   "question": "Is the fence in front of the trees?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2412542:192145:192146:opp",
+   "group": "fence|in front of|trees",
+   "image_id": "2412542",
+   "question": "Is the fence behind the trees?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2387671:1273845:1273846:true",
+   "group": "fence|in front of|trees",
+   "image_id": "2387671",
+   "question": "Is the fence in front of the trees?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2387671:1273845:1273846:opp",
+   "group": "fence|in front of|trees",
+   "image_id": "2387671",
+   "question": "Is the fence behind the trees?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2376925:2427571:2421013:true",
+   "group": "fence|in front of|trees",
+   "image_id": "2376925",
+   "question": "Is the fence in front of the trees?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2376925:2427571:2421013:opp",
+   "group": "fence|in front of|trees",
+   "image_id": "2376925",
+   "question": "Is the fence behind the trees?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2316296:1054803:1054804:true",
+   "group": "fence|in front of|trees",
+   "image_id": "2316296",
+   "question": "Is the fence in front of the trees?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2316296:1054803:1054804:opp",
+   "group": "fence|in front of|trees",
+   "image_id": "2316296",
+   "question": "Is the fence behind the trees?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2354705:836303:836309:true",
+   "group": "fence|in front of|trees",
+   "image_id": "2354705",
+   "question": "Is the fence in front of the trees?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2354705:836303:836309:opp",
+   "group": "fence|in front of|trees",
+   "image_id": "2354705",
+   "question": "Is the fence behind the trees?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2408984:2612877:2612876:true",
+   "group": "fence|in front of|trees",
+   "image_id": "2408984",
+   "question": "Is the fence in front of the trees?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2408984:2612877:2612876:opp",
+   "group": "fence|in front of|trees",
+   "image_id": "2408984",
+   "question": "Is the fence behind the trees?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2396017:1201284:1201301:true",
+   "group": "fence|in front of|trees",
+   "image_id": "2396017",
+   "question": "Is the fence in front of the trees?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2396017:1201284:1201301:opp",
+   "group": "fence|in front of|trees",
+   "image_id": "2396017",
+   "question": "Is the fence behind the trees?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2375821:2568530:2568531:true",
+   "group": "fence|in front of|trees",
+   "image_id": "2375821",
+   "question": "Is the fence in front of the trees?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2375821:2568530:2568531:opp",
+   "group": "fence|in front of|trees",
+   "image_id": "2375821",
+   "question": "Is the fence behind the trees?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2372873:735062:735077:true",
+   "group": "fence|in front of|trees",
+   "image_id": "2372873",
+   "question": "Is the fence in front of the trees?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2372873:735062:735077:opp",
+   "group": "fence|in front of|trees",
+   "image_id": "2372873",
+   "question": "Is the fence behind the trees?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2410700:1086165:1086177:true",
+   "group": "fence|in front of|trees",
+   "image_id": "2410700",
+   "question": "Is the fence in front of the trees?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2410700:1086165:1086177:opp",
+   "group": "fence|in front of|trees",
+   "image_id": "2410700",
+   "question": "Is the fence behind the trees?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2410223:1619406:223153:true",
+   "group": "fence|in front of|trees",
+   "image_id": "2410223",
+   "question": "Is the fence in front of the trees?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2410223:1619406:223153:opp",
+   "group": "fence|in front of|trees",
+   "image_id": "2410223",
+   "question": "Is the fence behind the trees?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2334561:2326902:2326901:true",
+   "group": "fence|in front of|trees",
+   "image_id": "2334561",
+   "question": "Is the fence in front of the trees?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2334561:2326902:2326901:opp",
+   "group": "fence|in front of|trees",
+   "image_id": "2334561",
+   "question": "Is the fence behind the trees?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2388064:509812:509815:true",
+   "group": "fence|in front of|trees",
+   "image_id": "2388064",
+   "question": "Is the fence in front of the trees?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2388064:509812:509815:opp",
+   "group": "fence|in front of|trees",
+   "image_id": "2388064",
+   "question": "Is the fence behind the trees?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2362914:770098:770100:true",
+   "group": "fence|in front of|trees",
+   "image_id": "2362914",
+   "question": "Is the fence in front of the trees?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2362914:770098:770100:opp",
+   "group": "fence|in front of|trees",
+   "image_id": "2362914",
+   "question": "Is the fence behind the trees?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2329061:975111:975114:true",
+   "group": "fence|in front of|trees",
+   "image_id": "2329061",
+   "question": "Is the fence in front of the trees?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2329061:975111:975114:opp",
+   "group": "fence|in front of|trees",
+   "image_id": "2329061",
+   "question": "Is the fence behind the trees?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2356314:1921290:1921291:true",
+   "group": "fence|in front of|trees",
+   "image_id": "2356314",
+   "question": "Is the fence in front of the trees?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2356314:1921290:1921291:opp",
+   "group": "fence|in front of|trees",
+   "image_id": "2356314",
+   "question": "Is the fence behind the trees?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2397819:1186092:1186093:true",
+   "group": "fence|in front of|trees",
+   "image_id": "2397819",
+   "question": "Is the fence in front of the trees?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2397819:1186092:1186093:opp",
+   "group": "fence|in front of|trees",
+   "image_id": "2397819",
+   "question": "Is the fence behind the trees?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2338974:4588579:4588580:true",
+   "group": "fence|in front of|trees",
+   "image_id": "2338974",
+   "question": "Is the fence in front of the trees?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2338974:4588579:4588580:opp",
+   "group": "fence|in front of|trees",
+   "image_id": "2338974",
+   "question": "Is the fence behind the trees?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2385372:1297727:1297731:true",
+   "group": "fence|in front of|trees",
+   "image_id": "2385372",
+   "question": "Is the fence in front of the trees?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2385372:1297727:1297731:opp",
+   "group": "fence|in front of|trees",
+   "image_id": "2385372",
+   "question": "Is the fence behind the trees?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2346579:1825080:1981550:true",
+   "group": "trees|behind|fence",
+   "image_id": "2346579",
+   "question": "Is the trees behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2346579:1825080:1981550:opp",
+   "group": "trees|behind|fence",
+   "image_id": "2346579",
+   "question": "Is the trees in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2352881:851229:851220:true",
+   "group": "trees|behind|fence",
+   "image_id": "2352881",
+   "question": "Is the trees behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2352881:851229:851220:opp",
+   "group": "trees|behind|fence",
+   "image_id": "2352881",
+   "question": "Is the trees in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2412542:192146:192145:true",
+   "group": "trees|behind|fence",
+   "image_id": "2412542",
+   "question": "Is the trees behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2412542:192146:192145:opp",
+   "group": "trees|behind|fence",
+   "image_id": "2412542",
+   "question": "Is the trees in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2387671:1273846:1273845:true",
+   "group": "trees|behind|fence",
+   "image_id": "2387671",
+   "question": "Is the trees behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2387671:1273846:1273845:opp",
+   "group": "trees|behind|fence",
+   "image_id": "2387671",
+   "question": "Is the trees in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2376925:2421013:2427571:true",
+   "group": "trees|behind|fence",
+   "image_id": "2376925",
+   "question": "Is the trees behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2376925:2421013:2427571:opp",
+   "group": "trees|behind|fence",
+   "image_id": "2376925",
+   "question": "Is the trees in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2316296:1054804:1054803:true",
+   "group": "trees|behind|fence",
+   "image_id": "2316296",
+   "question": "Is the trees behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2316296:1054804:1054803:opp",
+   "group": "trees|behind|fence",
+   "image_id": "2316296",
+   "question": "Is the trees in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2354705:836309:836303:true",
+   "group": "trees|behind|fence",
+   "image_id": "2354705",
+   "question": "Is the trees behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2354705:836309:836303:opp",
+   "group": "trees|behind|fence",
+   "image_id": "2354705",
+   "question": "Is the trees in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2408984:2612876:2612877:true",
+   "group": "trees|behind|fence",
+   "image_id": "2408984",
+   "question": "Is the trees behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2408984:2612876:2612877:opp",
+   "group": "trees|behind|fence",
+   "image_id": "2408984",
+   "question": "Is the trees in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2396017:1201301:1201284:true",
+   "group": "trees|behind|fence",
+   "image_id": "2396017",
+   "question": "Is the trees behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2396017:1201301:1201284:opp",
+   "group": "trees|behind|fence",
+   "image_id": "2396017",
+   "question": "Is the trees in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2375821:2568531:2568530:true",
+   "group": "trees|behind|fence",
+   "image_id": "2375821",
+   "question": "Is the trees behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2375821:2568531:2568530:opp",
+   "group": "trees|behind|fence",
+   "image_id": "2375821",
+   "question": "Is the trees in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2372873:735077:735062:true",
+   "group": "trees|behind|fence",
+   "image_id": "2372873",
+   "question": "Is the trees behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2372873:735077:735062:opp",
+   "group": "trees|behind|fence",
+   "image_id": "2372873",
+   "question": "Is the trees in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2410700:1086177:1086165:true",
+   "group": "trees|behind|fence",
+   "image_id": "2410700",
+   "question": "Is the trees behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2410700:1086177:1086165:opp",
+   "group": "trees|behind|fence",
+   "image_id": "2410700",
+   "question": "Is the trees in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2410223:223153:1619406:true",
+   "group": "trees|behind|fence",
+   "image_id": "2410223",
+   "question": "Is the trees behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2410223:223153:1619406:opp",
+   "group": "trees|behind|fence",
+   "image_id": "2410223",
+   "question": "Is the trees in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2334561:2326901:2326902:true",
+   "group": "trees|behind|fence",
+   "image_id": "2334561",
+   "question": "Is the trees behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2334561:2326901:2326902:opp",
+   "group": "trees|behind|fence",
+   "image_id": "2334561",
+   "question": "Is the trees in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2388064:509815:509812:true",
+   "group": "trees|behind|fence",
+   "image_id": "2388064",
+   "question": "Is the trees behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2388064:509815:509812:opp",
+   "group": "trees|behind|fence",
+   "image_id": "2388064",
+   "question": "Is the trees in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2362914:770100:770098:true",
+   "group": "trees|behind|fence",
+   "image_id": "2362914",
+   "question": "Is the trees behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2362914:770100:770098:opp",
+   "group": "trees|behind|fence",
+   "image_id": "2362914",
+   "question": "Is the trees in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2329061:975114:975111:true",
+   "group": "trees|behind|fence",
+   "image_id": "2329061",
+   "question": "Is the trees behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2329061:975114:975111:opp",
+   "group": "trees|behind|fence",
+   "image_id": "2329061",
+   "question": "Is the trees in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2356314:1921291:1921290:true",
+   "group": "trees|behind|fence",
+   "image_id": "2356314",
+   "question": "Is the trees behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2356314:1921291:1921290:opp",
+   "group": "trees|behind|fence",
+   "image_id": "2356314",
+   "question": "Is the trees in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2397819:1186093:1186092:true",
+   "group": "trees|behind|fence",
+   "image_id": "2397819",
+   "question": "Is the trees behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2397819:1186093:1186092:opp",
+   "group": "trees|behind|fence",
+   "image_id": "2397819",
+   "question": "Is the trees in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2338974:4588580:4588579:true",
+   "group": "trees|behind|fence",
+   "image_id": "2338974",
+   "question": "Is the trees behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2338974:4588580:4588579:opp",
+   "group": "trees|behind|fence",
+   "image_id": "2338974",
+   "question": "Is the trees in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2385372:1297731:1297727:true",
+   "group": "trees|behind|fence",
+   "image_id": "2385372",
+   "question": "Is the trees behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2385372:1297731:1297727:opp",
+   "group": "trees|behind|fence",
+   "image_id": "2385372",
+   "question": "Is the trees in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2371601:738952:738964:true",
+   "group": "man|in front of|trees",
+   "image_id": "2371601",
+   "question": "Is the man in front of the trees?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2371601:738952:738964:opp",
+   "group": "man|in front of|trees",
+   "image_id": "2371601",
+   "question": "Is the man behind the trees?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2383719:1317883:1317903:true",
+   "group": "man|in front of|trees",
+   "image_id": "2383719",
+   "question": "Is the man in front of the trees?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2383719:1317883:1317903:opp",
+   "group": "man|in front of|trees",
+   "image_id": "2383719",
+   "question": "Is the man behind the trees?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2403045:1128491:1128504:true",
+   "group": "man|in front of|trees",
+   "image_id": "2403045",
+   "question": "Is the man in front of the trees?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2403045:1128491:1128504:opp",
+   "group": "man|in front of|trees",
+   "image_id": "2403045",
+   "question": "Is the man behind the trees?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2388260:1269604:1269610:true",
+   "group": "man|in front of|trees",
+   "image_id": "2388260",
+   "question": "Is the man in front of the trees?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2388260:1269604:1269610:opp",
+   "group": "man|in front of|trees",
+   "image_id": "2388260",
+   "question": "Is the man behind the trees?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2345013:3627919:2593786:true",
+   "group": "man|in front of|trees",
+   "image_id": "2345013",
+   "question": "Is the man in front of the trees?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2345013:3627919:2593786:opp",
+   "group": "man|in front of|trees",
+   "image_id": "2345013",
+   "question": "Is the man behind the trees?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2336858:4580849:4580818:true",
+   "group": "man|in front of|trees",
+   "image_id": "2336858",
+   "question": "Is the man in front of the trees?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2336858:4580849:4580818:opp",
+   "group": "man|in front of|trees",
+   "image_id": "2336858",
+   "question": "Is the man behind the trees?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2360121:2006663:3535337:true",
+   "group": "man|in front of|trees",
+   "image_id": "2360121",
+   "question": "Is the man in front of the trees?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2360121:2006663:3535337:opp",
+   "group": "man|in front of|trees",
+   "image_id": "2360121",
+   "question": "Is the man behind the trees?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2408244:265505:265513:true",
+   "group": "man|in front of|trees",
+   "image_id": "2408244",
+   "question": "Is the man in front of the trees?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2408244:265505:265513:opp",
+   "group": "man|in front of|trees",
+   "image_id": "2408244",
+   "question": "Is the man behind the trees?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2399406:1169900:1169903:true",
+   "group": "man|in front of|trees",
+   "image_id": "2399406",
+   "question": "Is the man in front of the trees?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2399406:1169900:1169903:opp",
+   "group": "man|in front of|trees",
+   "image_id": "2399406",
+   "question": "Is the man behind the trees?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2405464:1107536:1107546:true",
+   "group": "man|in front of|trees",
+   "image_id": "2405464",
+   "question": "Is the man in front of the trees?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2405464:1107536:1107546:opp",
+   "group": "man|in front of|trees",
+   "image_id": "2405464",
+   "question": "Is the man behind the trees?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2371601:738964:738952:true",
+   "group": "trees|behind|man",
+   "image_id": "2371601",
+   "question": "Is the trees behind the man?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2371601:738964:738952:opp",
+   "group": "trees|behind|man",
+   "image_id": "2371601",
+   "question": "Is the trees in front of the man?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2383719:1317903:1317883:true",
+   "group": "trees|behind|man",
+   "image_id": "2383719",
+   "question": "Is the trees behind the man?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2383719:1317903:1317883:opp",
+   "group": "trees|behind|man",
+   "image_id": "2383719",
+   "question": "Is the trees in front of the man?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2403045:1128504:1128491:true",
+   "group": "trees|behind|man",
+   "image_id": "2403045",
+   "question": "Is the trees behind the man?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2403045:1128504:1128491:opp",
+   "group": "trees|behind|man",
+   "image_id": "2403045",
+   "question": "Is the trees in front of the man?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2388260:1269610:1269604:true",
+   "group": "trees|behind|man",
+   "image_id": "2388260",
+   "question": "Is the trees behind the man?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2388260:1269610:1269604:opp",
+   "group": "trees|behind|man",
+   "image_id": "2388260",
+   "question": "Is the trees in front of the man?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2345013:2593786:3627919:true",
+   "group": "trees|behind|man",
+   "image_id": "2345013",
+   "question": "Is the trees behind the man?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2345013:2593786:3627919:opp",
+   "group": "trees|behind|man",
+   "image_id": "2345013",
+   "question": "Is the trees in front of the man?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2336858:4580818:4580849:true",
+   "group": "trees|behind|man",
+   "image_id": "2336858",
+   "question": "Is the trees behind the man?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2336858:4580818:4580849:opp",
+   "group": "trees|behind|man",
+   "image_id": "2336858",
+   "question": "Is the trees in front of the man?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2360121:3535337:2006663:true",
+   "group": "trees|behind|man",
+   "image_id": "2360121",
+   "question": "Is the trees behind the man?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2360121:3535337:2006663:opp",
+   "group": "trees|behind|man",
+   "image_id": "2360121",
+   "question": "Is the trees in front of the man?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2408244:265513:265505:true",
+   "group": "trees|behind|man",
+   "image_id": "2408244",
+   "question": "Is the trees behind the man?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2408244:265513:265505:opp",
+   "group": "trees|behind|man",
+   "image_id": "2408244",
+   "question": "Is the trees in front of the man?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2399406:1169903:1169900:true",
+   "group": "trees|behind|man",
+   "image_id": "2399406",
+   "question": "Is the trees behind the man?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2399406:1169903:1169900:opp",
+   "group": "trees|behind|man",
+   "image_id": "2399406",
+   "question": "Is the trees in front of the man?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2405464:1107546:1107536:true",
+   "group": "trees|behind|man",
+   "image_id": "2405464",
+   "question": "Is the trees behind the man?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2405464:1107546:1107536:opp",
+   "group": "trees|behind|man",
+   "image_id": "2405464",
+   "question": "Is the trees in front of the man?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2388962:1265225:1265224:true",
+   "group": "catcher|in front of|umpire",
+   "image_id": "2388962",
+   "question": "Is the catcher in front of the umpire?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2388962:1265225:1265224:opp",
+   "group": "catcher|in front of|umpire",
+   "image_id": "2388962",
+   "question": "Is the catcher behind the umpire?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2389205:506224:506250:true",
+   "group": "catcher|in front of|umpire",
+   "image_id": "2389205",
+   "question": "Is the catcher in front of the umpire?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2389205:506224:506250:opp",
+   "group": "catcher|in front of|umpire",
+   "image_id": "2389205",
+   "question": "Is the catcher behind the umpire?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2407802:273400:273393:true",
+   "group": "catcher|in front of|umpire",
+   "image_id": "2407802",
+   "question": "Is the catcher in front of the umpire?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2407802:273400:273393:opp",
+   "group": "catcher|in front of|umpire",
+   "image_id": "2407802",
+   "question": "Is the catcher behind the umpire?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:1592613:1873428:1873427:true",
+   "group": "catcher|in front of|umpire",
+   "image_id": "1592613",
+   "question": "Is the catcher in front of the umpire?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:1592613:1873428:1873427:opp",
+   "group": "catcher|in front of|umpire",
+   "image_id": "1592613",
+   "question": "Is the catcher behind the umpire?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2374803:585601:585600:true",
+   "group": "catcher|in front of|umpire",
+   "image_id": "2374803",
+   "question": "Is the catcher in front of the umpire?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2374803:585601:585600:opp",
+   "group": "catcher|in front of|umpire",
+   "image_id": "2374803",
+   "question": "Is the catcher behind the umpire?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2362327:775202:775201:true",
+   "group": "catcher|in front of|umpire",
+   "image_id": "2362327",
+   "question": "Is the catcher in front of the umpire?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2362327:775202:775201:opp",
+   "group": "catcher|in front of|umpire",
+   "image_id": "2362327",
+   "question": "Is the catcher behind the umpire?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2378689:1366119:1366122:true",
+   "group": "catcher|in front of|umpire",
+   "image_id": "2378689",
+   "question": "Is the catcher in front of the umpire?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2378689:1366119:1366122:opp",
+   "group": "catcher|in front of|umpire",
+   "image_id": "2378689",
+   "question": "Is the catcher behind the umpire?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2317567:1019680:1019677:true",
+   "group": "catcher|in front of|umpire",
+   "image_id": "2317567",
+   "question": "Is the catcher in front of the umpire?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2317567:1019680:1019677:opp",
+   "group": "catcher|in front of|umpire",
+   "image_id": "2317567",
+   "question": "Is the catcher behind the umpire?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2318746:1050117:1050119:true",
+   "group": "catcher|in front of|umpire",
+   "image_id": "2318746",
+   "question": "Is the catcher in front of the umpire?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2318746:1050117:1050119:opp",
+   "group": "catcher|in front of|umpire",
+   "image_id": "2318746",
+   "question": "Is the catcher behind the umpire?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2394118:467089:467088:true",
+   "group": "catcher|in front of|umpire",
+   "image_id": "2394118",
+   "question": "Is the catcher in front of the umpire?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2394118:467089:467088:opp",
+   "group": "catcher|in front of|umpire",
+   "image_id": "2394118",
+   "question": "Is the catcher behind the umpire?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2380050:1351234:1351236:true",
+   "group": "catcher|in front of|umpire",
+   "image_id": "2380050",
+   "question": "Is the catcher in front of the umpire?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2380050:1351234:1351236:opp",
+   "group": "catcher|in front of|umpire",
+   "image_id": "2380050",
+   "question": "Is the catcher behind the umpire?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2390489:496831:496807:true",
+   "group": "catcher|in front of|umpire",
+   "image_id": "2390489",
+   "question": "Is the catcher in front of the umpire?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2390489:496831:496807:opp",
+   "group": "catcher|in front of|umpire",
+   "image_id": "2390489",
+   "question": "Is the catcher behind the umpire?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2340438:947596:947595:true",
+   "group": "catcher|in front of|umpire",
+   "image_id": "2340438",
+   "question": "Is the catcher in front of the umpire?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2340438:947596:947595:opp",
+   "group": "catcher|in front of|umpire",
+   "image_id": "2340438",
+   "question": "Is the catcher behind the umpire?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2384843:1304218:1304220:true",
+   "group": "catcher|in front of|umpire",
+   "image_id": "2384843",
+   "question": "Is the catcher in front of the umpire?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2384843:1304218:1304220:opp",
+   "group": "catcher|in front of|umpire",
+   "image_id": "2384843",
+   "question": "Is the catcher behind the umpire?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2388962:1265224:1265225:true",
+   "group": "umpire|behind|catcher",
+   "image_id": "2388962",
+   "question": "Is the umpire behind the catcher?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2388962:1265224:1265225:opp",
+   "group": "umpire|behind|catcher",
+   "image_id": "2388962",
+   "question": "Is the umpire in front of the catcher?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2389205:506250:506224:true",
+   "group": "umpire|behind|catcher",
+   "image_id": "2389205",
+   "question": "Is the umpire behind the catcher?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2389205:506250:506224:opp",
+   "group": "umpire|behind|catcher",
+   "image_id": "2389205",
+   "question": "Is the umpire in front of the catcher?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2407802:273393:273400:true",
+   "group": "umpire|behind|catcher",
+   "image_id": "2407802",
+   "question": "Is the umpire behind the catcher?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2407802:273393:273400:opp",
+   "group": "umpire|behind|catcher",
+   "image_id": "2407802",
+   "question": "Is the umpire in front of the catcher?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:1592613:1873427:1873428:true",
+   "group": "umpire|behind|catcher",
+   "image_id": "1592613",
+   "question": "Is the umpire behind the catcher?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:1592613:1873427:1873428:opp",
+   "group": "umpire|behind|catcher",
+   "image_id": "1592613",
+   "question": "Is the umpire in front of the catcher?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2374803:585600:585601:true",
+   "group": "umpire|behind|catcher",
+   "image_id": "2374803",
+   "question": "Is the umpire behind the catcher?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2374803:585600:585601:opp",
+   "group": "umpire|behind|catcher",
+   "image_id": "2374803",
+   "question": "Is the umpire in front of the catcher?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2362327:775201:775202:true",
+   "group": "umpire|behind|catcher",
+   "image_id": "2362327",
+   "question": "Is the umpire behind the catcher?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2362327:775201:775202:opp",
+   "group": "umpire|behind|catcher",
+   "image_id": "2362327",
+   "question": "Is the umpire in front of the catcher?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2378689:1366122:1366119:true",
+   "group": "umpire|behind|catcher",
+   "image_id": "2378689",
+   "question": "Is the umpire behind the catcher?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2378689:1366122:1366119:opp",
+   "group": "umpire|behind|catcher",
+   "image_id": "2378689",
+   "question": "Is the umpire in front of the catcher?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2317567:1019677:1019680:true",
+   "group": "umpire|behind|catcher",
+   "image_id": "2317567",
+   "question": "Is the umpire behind the catcher?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2317567:1019677:1019680:opp",
+   "group": "umpire|behind|catcher",
+   "image_id": "2317567",
+   "question": "Is the umpire in front of the catcher?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2318746:1050119:1050117:true",
+   "group": "umpire|behind|catcher",
+   "image_id": "2318746",
+   "question": "Is the umpire behind the catcher?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2318746:1050119:1050117:opp",
+   "group": "umpire|behind|catcher",
+   "image_id": "2318746",
+   "question": "Is the umpire in front of the catcher?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2394118:467088:467089:true",
+   "group": "umpire|behind|catcher",
+   "image_id": "2394118",
+   "question": "Is the umpire behind the catcher?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2394118:467088:467089:opp",
+   "group": "umpire|behind|catcher",
+   "image_id": "2394118",
+   "question": "Is the umpire in front of the catcher?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2380050:1351236:1351234:true",
+   "group": "umpire|behind|catcher",
+   "image_id": "2380050",
+   "question": "Is the umpire behind the catcher?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2380050:1351236:1351234:opp",
+   "group": "umpire|behind|catcher",
+   "image_id": "2380050",
+   "question": "Is the umpire in front of the catcher?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2390489:496807:496831:true",
+   "group": "umpire|behind|catcher",
+   "image_id": "2390489",
+   "question": "Is the umpire behind the catcher?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2390489:496807:496831:opp",
+   "group": "umpire|behind|catcher",
+   "image_id": "2390489",
+   "question": "Is the umpire in front of the catcher?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2340438:947595:947596:true",
+   "group": "umpire|behind|catcher",
+   "image_id": "2340438",
+   "question": "Is the umpire behind the catcher?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2340438:947595:947596:opp",
+   "group": "umpire|behind|catcher",
+   "image_id": "2340438",
+   "question": "Is the umpire in front of the catcher?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2384843:1304220:1304218:true",
+   "group": "umpire|behind|catcher",
+   "image_id": "2384843",
+   "question": "Is the umpire behind the catcher?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2384843:1304220:1304218:opp",
+   "group": "umpire|behind|catcher",
+   "image_id": "2384843",
+   "question": "Is the umpire in front of the catcher?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2414571:155918:155917:true",
+   "group": "fence|in front of|tree",
+   "image_id": "2414571",
+   "question": "Is the fence in front of the tree?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2414571:155918:155917:opp",
+   "group": "fence|in front of|tree",
+   "image_id": "2414571",
+   "question": "Is the fence behind the tree?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2346093:902605:902606:true",
+   "group": "fence|in front of|tree",
+   "image_id": "2346093",
+   "question": "Is the fence in front of the tree?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2346093:902605:902606:opp",
+   "group": "fence|in front of|tree",
+   "image_id": "2346093",
+   "question": "Is the fence behind the tree?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2374155:587329:587330:true",
+   "group": "fence|in front of|tree",
+   "image_id": "2374155",
+   "question": "Is the fence in front of the tree?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2374155:587329:587330:opp",
+   "group": "fence|in front of|tree",
+   "image_id": "2374155",
+   "question": "Is the fence behind the tree?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2416195:3546204:3546205:true",
+   "group": "fence|in front of|tree",
+   "image_id": "2416195",
+   "question": "Is the fence in front of the tree?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2416195:3546204:3546205:opp",
+   "group": "fence|in front of|tree",
+   "image_id": "2416195",
+   "question": "Is the fence behind the tree?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2382232:1330099:1330096:true",
+   "group": "fence|in front of|tree",
+   "image_id": "2382232",
+   "question": "Is the fence in front of the tree?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2382232:1330099:1330096:opp",
+   "group": "fence|in front of|tree",
+   "image_id": "2382232",
+   "question": "Is the fence behind the tree?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2342152:936715:936724:true",
+   "group": "fence|in front of|tree",
+   "image_id": "2342152",
+   "question": "Is the fence in front of the tree?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2342152:936715:936724:opp",
+   "group": "fence|in front of|tree",
+   "image_id": "2342152",
+   "question": "Is the fence behind the tree?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2405899:1105492:1105497:true",
+   "group": "fence|in front of|tree",
+   "image_id": "2405899",
+   "question": "Is the fence in front of the tree?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2405899:1105492:1105497:opp",
+   "group": "fence|in front of|tree",
+   "image_id": "2405899",
+   "question": "Is the fence behind the tree?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2363905:761203:761204:true",
+   "group": "fence|in front of|tree",
+   "image_id": "2363905",
+   "question": "Is the fence in front of the tree?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2363905:761203:761204:opp",
+   "group": "fence|in front of|tree",
+   "image_id": "2363905",
+   "question": "Is the fence behind the tree?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2346877:895745:895744:true",
+   "group": "fence|in front of|tree",
+   "image_id": "2346877",
+   "question": "Is the fence in front of the tree?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2346877:895745:895744:opp",
+   "group": "fence|in front of|tree",
+   "image_id": "2346877",
+   "question": "Is the fence behind the tree?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2368905:1966710:1966709:true",
+   "group": "fence|in front of|tree",
+   "image_id": "2368905",
+   "question": "Is the fence in front of the tree?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2368905:1966710:1966709:opp",
+   "group": "fence|in front of|tree",
+   "image_id": "2368905",
+   "question": "Is the fence behind the tree?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2327820:4126056:3965732:true",
+   "group": "fence|in front of|tree",
+   "image_id": "2327820",
+   "question": "Is the fence in front of the tree?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2327820:4126056:3965732:opp",
+   "group": "fence|in front of|tree",
+   "image_id": "2327820",
+   "question": "Is the fence behind the tree?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2402361:658357:658356:true",
+   "group": "fence|in front of|tree",
+   "image_id": "2402361",
+   "question": "Is the fence in front of the tree?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2402361:658357:658356:opp",
+   "group": "fence|in front of|tree",
+   "image_id": "2402361",
+   "question": "Is the fence behind the tree?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2414571:155917:155918:true",
+   "group": "tree|behind|fence",
+   "image_id": "2414571",
+   "question": "Is the tree behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2414571:155917:155918:opp",
+   "group": "tree|behind|fence",
+   "image_id": "2414571",
+   "question": "Is the tree in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2346093:902606:902605:true",
+   "group": "tree|behind|fence",
+   "image_id": "2346093",
+   "question": "Is the tree behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2346093:902606:902605:opp",
+   "group": "tree|behind|fence",
+   "image_id": "2346093",
+   "question": "Is the tree in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2374155:587330:587329:true",
+   "group": "tree|behind|fence",
+   "image_id": "2374155",
+   "question": "Is the tree behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2374155:587330:587329:opp",
+   "group": "tree|behind|fence",
+   "image_id": "2374155",
+   "question": "Is the tree in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2416195:3546205:3546204:true",
+   "group": "tree|behind|fence",
+   "image_id": "2416195",
+   "question": "Is the tree behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2416195:3546205:3546204:opp",
+   "group": "tree|behind|fence",
+   "image_id": "2416195",
+   "question": "Is the tree in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2382232:1330096:1330099:true",
+   "group": "tree|behind|fence",
+   "image_id": "2382232",
+   "question": "Is the tree behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2382232:1330096:1330099:opp",
+   "group": "tree|behind|fence",
+   "image_id": "2382232",
+   "question": "Is the tree in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2342152:936724:936715:true",
+   "group": "tree|behind|fence",
+   "image_id": "2342152",
+   "question": "Is the tree behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2342152:936724:936715:opp",
+   "group": "tree|behind|fence",
+   "image_id": "2342152",
+   "question": "Is the tree in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2405899:1105497:1105492:true",
+   "group": "tree|behind|fence",
+   "image_id": "2405899",
+   "question": "Is the tree behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2405899:1105497:1105492:opp",
+   "group": "tree|behind|fence",
+   "image_id": "2405899",
+   "question": "Is the tree in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2363905:761204:761203:true",
+   "group": "tree|behind|fence",
+   "image_id": "2363905",
+   "question": "Is the tree behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2363905:761204:761203:opp",
+   "group": "tree|behind|fence",
+   "image_id": "2363905",
+   "question": "Is the tree in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2346877:895744:895745:true",
+   "group": "tree|behind|fence",
+   "image_id": "2346877",
+   "question": "Is the tree behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2346877:895744:895745:opp",
+   "group": "tree|behind|fence",
+   "image_id": "2346877",
+   "question": "Is the tree in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2368905:1966709:1966710:true",
+   "group": "tree|behind|fence",
+   "image_id": "2368905",
+   "question": "Is the tree behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2368905:1966709:1966710:opp",
+   "group": "tree|behind|fence",
+   "image_id": "2368905",
+   "question": "Is the tree in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2327820:3965732:4126056:true",
+   "group": "tree|behind|fence",
+   "image_id": "2327820",
+   "question": "Is the tree behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2327820:3965732:4126056:opp",
+   "group": "tree|behind|fence",
+   "image_id": "2327820",
+   "question": "Is the tree in front of the fence?",
+   "label": 0
+  },
+  {
+   "pair_id": "fb:2402361:658356:658357:true",
+   "group": "tree|behind|fence",
+   "image_id": "2402361",
+   "question": "Is the tree behind the fence?",
+   "label": 1
+  },
+  {
+   "pair_id": "fb:2402361:658356:658357:opp",
+   "group": "tree|behind|fence",
+   "image_id": "2402361",
+   "question": "Is the tree in front of the fence?",
+   "label": 0
+  }
+ ],
+ "acc": 0.6071428571428571,
+ "auc": 0.8152281746031746,
+ "pair_pref_acc": 0.9404761904761905,
+ "mean_delta": 1.5420866555401258,
+ "per_group": {
+  "building|behind|fence": {
+   "n": 22,
+   "acc": 0.5,
+   "auc": 0.8429752066115702
+  },
+  "catcher|in front of|umpire": {
+   "n": 28,
+   "acc": 0.5,
+   "auc": 0.7295918367346939
+  },
+  "fence|in front of|building": {
+   "n": 22,
+   "acc": 0.5909090909090909,
+   "auc": 0.7107438016528926
+  },
+  "fence|in front of|tree": {
+   "n": 24,
+   "acc": 0.5,
+   "auc": 0.7291666666666667
+  },
+  "fence|in front of|trees": {
+   "n": 42,
+   "acc": 0.5,
+   "auc": 0.836734693877551
+  },
+  "man|in front of|trees": {
+   "n": 20,
+   "acc": 0.85,
+   "auc": 1.0
+  },
+  "man|in front of|wall": {
+   "n": 32,
+   "acc": 0.90625,
+   "auc": 0.9921875
+  },
+  "trees|behind|fence": {
+   "n": 42,
+   "acc": 0.5,
+   "auc": 0.8503401360544218
+  },
+  "trees|behind|man": {
+   "n": 20,
+   "acc": 0.9,
+   "auc": 0.9600000000000001
+  },
+  "tree|behind|fence": {
+   "n": 24,
+   "acc": 0.5,
+   "auc": 0.8611111111111112
+  },
+  "umpire|behind|catcher": {
+   "n": 28,
+   "acc": 0.5,
+   "auc": 0.6785714285714286
+  },
+  "wall|behind|man": {
+   "n": 32,
+   "acc": 0.6875,
+   "auc": 0.984375
+  }
+ },
+ "pair_pref_ci": [
+  0.8988095238095238,
+  0.9759036144578314
+ ]
+}

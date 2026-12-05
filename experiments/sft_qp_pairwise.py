@@ -89,8 +89,10 @@ def main():
     torch.manual_seed(args.seed)
 
     pairs = read_jsonl(ROOT / args.pairs)
-    natural = [e for e in read_jsonl(ROOT / args.natural_examples)
-               if e["task"] == "relation"]
+    natural = []
+    if args.mode == "both":
+        natural = [e for e in read_jsonl(ROOT / args.natural_examples)
+                   if e["task"] == "relation"]
     rng = random.Random(args.seed)
     rng.shuffle(natural)
     rng.shuffle(pairs)

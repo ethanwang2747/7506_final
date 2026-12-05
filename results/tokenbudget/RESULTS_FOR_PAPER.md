@@ -75,6 +75,24 @@ layout RGB|second, all conditions token-matched): canvas_gray 0.673 [0.594,
 0.720]. Giving the depth map as an image does not help — the cue is consumable
 only through the text pathway.
 
+## Front/back SFT (data lever at the input boundary)
+
+LoRA pairwise SFT on 2432 image-disjoint front/back pairs
+(`results/sft/adapter_fb_qp`, same recipe as the left/right repair), evaluated
+on the paper's 168-pair test set (`results/sft/eval_qpairs_fb_qp.json`,
+blank controls `eval_blank_fb_qp.json` / `eval_blank_fb_base168.json`):
+
+| | real pair pref | blank pair pref |
+|---|---:|---:|
+| base | 0.649 [0.576, 0.718] | 0.560 [0.488, 0.637] |
+| fb SFT | 0.940 [0.899, 0.976] | 0.774 [0.708, 0.833] |
+
+Most of the +0.29 gain is a wording prior (+0.21 blank); the vision-dependent
+gain is only +0.08. Unlike left/right, where SFT's blank control stayed at
+0.500, supervision at the input boundary largely learns a group-direction
+shortcut (train and test share the six relation groups). Val pair acc during
+training: 0.859 at step 2000.
+
 ## Table 2. Where position lives (oracle-box pooled probe, target on left half)
 
 | condition | SmolVLM2 (connector) | Qwen2-VL (merger) |
