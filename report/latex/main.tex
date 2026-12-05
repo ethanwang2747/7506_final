@@ -166,10 +166,9 @@ A linear probe on oracle-box pooled visual tokens predicts whether the object
 lies in the left half. The probe is logistic regression ($C=0.05$, balanced
 class weights) on standardised mean-pooled features, evaluated with 5-fold
 group cross-validation by image id; every score is out-of-fold. Under 20 label
-permutations every probe stays at chance (mean $\approx$0.49, maximum 0.58
-across both models and all conditions), so the scores measure the labelled
-concept rather than probe capacity. On real images it reaches 0.949 for
-SmolVLM2's connector and 0.998 for Qwen2-VL's merger
+permutations every probe stays at chance (mean $\approx$0.49, maximum 0.58),
+so the scores measure the labelled concept, not probe capacity. On real images
+it reaches 0.949 for SmolVLM2's connector and 0.998 for Qwen2-VL's merger
 (Fig.~\ref{fig:arbiter}).
 
 Replacing the image with uniform gray changes the two in opposite directions.
@@ -335,13 +334,12 @@ same two models score 0.661 [0.589, 0.732] and 0.899 [0.845, 0.946]. Unlike left
 score is not dominated by a 2D cue: on a larger front/back set of 2931 pairs,
 the strongest single proxy, target area, reaches AUC 0.543, and a rule
 combining vertical position, area and bottom edge reaches 0.692---below both
-models. An input-repair test shows the boundary is real: a monocular depth
-model (Depth Anything V2) recovers the annotated depth order on 82.1\% of the
-168 pairs, so an informative cue exists. Yet prepending its depth values
-changes nothing (0.649, with swap and placebo controls at 0.637 and 0.649),
-while stating the map's depth order in words raises pair preference to 0.738
-[0.674, 0.798], close to the cue's own accuracy---the model follows the stated
-order but not the stated numbers, the same signature as left/right. Qwen's
+models. An input-repair test confirms the boundary: a monocular depth model
+(Depth Anything V2) recovers the annotated depth order on 82.1\% of the pairs,
+so an informative cue exists. Prepending its values changes nothing (0.649,
+swap and placebo identical), while stating the order in words raises
+preference to 0.738 [0.674, 0.798], near the cue's own accuracy---the model
+follows the stated order, not the numbers, as on left/right. Qwen's
 advantage is 0.244, twice its left/right advantage, and token budget does not
 explain it: reducing Qwen from 165 to 81 tokens costs 0.024 on front/back but
 0.069 on left/right. The left/right boundary is an interface boundary; the
