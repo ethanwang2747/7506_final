@@ -331,21 +331,20 @@ Blue box: target; orange box: reference.}
 
 On front/back pairs built from human scene-graph annotations (168 pairs), the
 same two models score 0.661 [0.589, 0.732] and 0.899 [0.845, 0.946]. Unlike left/right, this
-score is not dominated by a 2D cue: on a larger front/back set of 2931 pairs,
-the strongest single proxy, target area, reaches AUC 0.543, and a rule
+score is not dominated by a 2D cue: on a larger set of 2931 pairs the
+strongest proxy, target area, reaches AUC 0.543, and a rule
 combining vertical position, area and bottom edge reaches 0.692---below both
 models. A monocular depth model (Depth Anything V2) recovers the annotated
 order on 82.1\% of the pairs, so an informative cue exists. Prepending its
 values changes nothing (0.649, swap and placebo identical), while stating the
 order in words raises preference to 0.738 [0.674, 0.798], near the cue's
-accuracy---the model follows stated order, not numbers, as on left/right.
-Giving the depth
-map as a second image does not help either (0.679 vs a gray-canvas control of
+accuracy---the model follows stated order, not numbers, as on left/right, and
+the depth map as a second image does not help either (0.679 vs gray-canvas
 0.673): the cue is consumable only through text. Supervision on same-image
 front/back pairs raises preference to 0.940 [0.899, 0.976], but the blank
-control shows most of the gain is a wording prior (blank 0.774 vs 0.560 for
-base); the vision-dependent gain is only $+0.08$. The data lever that
-repaired left/right largely learns a shortcut at the input boundary,
+control shows most of the gain is a wording prior (blank 0.774 vs 0.560);
+the vision-dependent gain is only $+0.08$. The data lever that
+repaired left/right largely learns a shortcut here,
 consistent with the variable being absent rather than unused. Qwen's
 advantage is 0.244, twice its left/right advantage, and token budget does not
 explain it: reducing Qwen from 165 to 81 tokens costs 0.024 on front/back but
@@ -512,6 +511,7 @@ support the main claim.
 
 \begin{thebibliography}{99}
 \footnotesize
+\setlength{\itemsep}{0pt}
 
 \bibitem{hudson2019gqa}
 D.~A. Hudson and C.~D. Manning, ``GQA: A new dataset for real-world visual
@@ -571,18 +571,17 @@ K.~Meng, D.~Bau, A.~Andonian, and Y.~Belinkov, ``Locating and editing factual
 associations in GPT,'' in \emph{NeurIPS}, 2022.
 
 \bibitem{wang2023ioi}
-K.~Wang, A.~Variengien, A.~Conmy, B.~Shlegeris, and J.~Steinhardt,
+K.~Wang \emph{et al.},
 ``Interpretability in the wild: A circuit for indirect object identification in
 GPT-2 small,'' in \emph{ICLR}, 2023.
 
 \bibitem{geiger2023das}
-A.~Geiger, Z.~Wu, C.~Potts, T.~Icard, and N.~Goodman, ``Finding alignments
+A.~Geiger \emph{et al.}, ``Finding alignments
 between interpretable causal variables and distributed neural
 representations,'' in \emph{Causal Representation Learning Workshop}, 2023.
 
 \bibitem{belrose2023tuned}
-N.~Belrose, Z.~Furman, L.~Smith, D.~Halawi, I.~Ostrovsky, L.~McKinney,
-S.~Biderman, and J.~Steinhardt, ``Eliciting latent predictions from
+N.~Belrose \emph{et al.}, ``Eliciting latent predictions from
 transformers with the tuned lens,'' arXiv:2303.08112, 2023.
 
 \bibitem{qwen2vl}
