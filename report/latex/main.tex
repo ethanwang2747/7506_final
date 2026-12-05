@@ -163,8 +163,14 @@ bootstrap intervals over pairs (2000 draws).}
 \subsection{The Blank Image Separates Two Codes}
 
 A linear probe on oracle-box pooled visual tokens predicts whether the object
-lies in the left half. On real images it reaches 0.949 for SmolVLM2's connector
-and 0.998 for Qwen2-VL's merger (Fig.~\ref{fig:arbiter}).
+lies in the left half. The probe is logistic regression ($C=0.05$, balanced
+class weights) on standardised mean-pooled features, evaluated with 5-fold
+group cross-validation by image id; every score is out-of-fold. Under 20 label
+permutations every probe stays at chance (mean $\approx$0.49, maximum 0.58
+across both models and all conditions), so the scores measure the labelled
+concept rather than probe capacity. On real images it reaches 0.949 for
+SmolVLM2's connector and 0.998 for Qwen2-VL's merger
+(Fig.~\ref{fig:arbiter}).
 
 Replacing the image with uniform gray changes the two in opposite directions.
 SmolVLM2 \emph{rises} to 0.994: with no content left, the probe can only be
@@ -325,7 +331,7 @@ Blue box: target; orange box: reference.}
 \subsection{The Boundary Is Task-Specific}
 
 On front/back pairs built from human scene-graph annotations (168 pairs), the
-same two models score 0.661 [0.589, 0.732] and 0.899. Unlike left/right, this
+same two models score 0.661 [0.589, 0.732] and 0.899 [0.845, 0.946]. Unlike left/right, this
 score is not dominated by a 2D cue: on a larger front/back set of 2931 pairs,
 the strongest single proxy, target area, reaches AUC 0.543, and a rule
 combining vertical position, area and bottom edge reaches 0.692---below both
@@ -406,9 +412,9 @@ several comparisons. Intervals are reported, but per-group claims are
 underpowered.
 \item The single-box rule uses ground-truth boxes; the input-cue control
 addresses this but does not eliminate it.
-\item The SFT and Qwen natural accuracies in Fig.~\ref{fig:recovery} are taken
-from the original repository; the adapter was not retrained here. The pair
-preferences for both were re-measured.
+\item The SFT adapter was not retrained for this study; its natural accuracy in
+Fig.~\ref{fig:recovery} comes from an earlier evaluation on the same machine
+and environment. The pair preferences for both models were re-measured.
 \item Front/back has 168 pairs and GQA's annotation is sometimes a loose
 foreground label rather than strict depth order.
 \end{itemize}

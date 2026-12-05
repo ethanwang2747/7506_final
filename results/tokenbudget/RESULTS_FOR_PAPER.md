@@ -24,7 +24,27 @@ reaches 0.721 and the full adapter 0.701
 Front/back 2D proxy baselines (`results/stage3/frontback_proxy.md`, 2931 pairs):
 target cy AUC 0.319, target area 0.543, target bottom edge 0.346, combined
 (grouped CV) 0.692, combined pair preference 0.652. Front/back has no strong
-single 2D shortcut; reported in Section V-C.
+single 2D shortcut; reported in Section V-C. Qwen front/back pair preference
+0.899 [0.845, 0.946] — CI recomputed from stored margins in
+`results/other_vlm/qwen2vl_2b_fb.json` (2000 bootstrap draws over pairs).
+
+## Probe selectivity (Hewitt & Liang control task)
+
+Same protocol as the arbiter probe, 20 label permutations
+(`results/tokenbudget/selectivity_smol_arbiter.json`,
+`selectivity_arbiter.json`):
+
+| probe | real AUC | permuted mean | permuted max | selectivity |
+|---|---:|---:|---:|---:|
+| SmolVLM2 S1, original | 0.949 | 0.493 | 0.565 | 0.456 |
+| SmolVLM2 S1, gray | 0.994 | 0.494 | 0.570 | 0.501 |
+| Qwen2-VL merger, original | 0.998 | 0.488 | 0.547 | 0.510 |
+| Qwen2-VL merger, gray | 0.487 | 0.492 | 0.559 | -0.005 |
+
+Every real probe is far above its permutation ceiling, so the scores measure
+the labelled concept rather than probe capacity. The SmolVLM2 numbers also
+exactly reproduce the stored 0.949/0.994 from a fresh capture, confirming the
+oracle-box to token-grid mapping.
 
 ## Table 2. Where position lives (oracle-box pooled probe, target on left half)
 

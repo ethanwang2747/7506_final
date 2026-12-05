@@ -1,0 +1,35 @@
+{
+ "n": 480,
+ "permutations": 20,
+ "protocol": "S1 connector, oracle-box mean pooling; StandardScaler + LogisticRegression(C=0.05, balanced), GroupKFold(5) by image_id, out-of-fold AUC",
+ "conditions": {
+  "original": {
+   "target_left": {
+    "real_auc": 0.9490242377942912,
+    "permuted_auc_mean": 0.49305941384818397,
+    "permuted_auc_max": 0.5654472532814778,
+    "selectivity": 0.45596482394610727
+   },
+   "reference_left": {
+    "real_auc": 0.929381326943446,
+    "permuted_auc_mean": 0.4965263669670608,
+    "permuted_auc_max": 0.5508586411071175,
+    "selectivity": 0.4328549599763852
+   }
+  },
+  "gray": {
+   "target_left": {
+    "real_auc": 0.9944180151399403,
+    "permuted_auc_mean": 0.4936545072574484,
+    "permuted_auc_max": 0.5698486005972637,
+    "selectivity": 0.5007635078824919
+   },
+   "reference_left": {
+    "real_auc": 0.9835651403865188,
+    "permuted_auc_mean": 0.4880623708565574,
+    "permuted_auc_max": 0.5517876057022799,
+    "selectivity": 0.49550276952996136
+   }
+  }
+ }
+}
