@@ -125,7 +125,7 @@ input boundary rather than an interface boundary.
 | `results/` | Experiment JSONs, summary tables, and figures |
 | `logs/` | Stdout logs from experiment runs |
 | `report/` | Report drafts and the IEEE LaTeX source (`report/latex/`) |
-| `project_proposal_v*.md` | Proposal and design notes |
+| `docs/` | Plans and design notes (`plan_v2.md`, `progress_and_plan.md`, `project_proposal_v*.md`, `research_direction_notes.md`), diagnostic handbook |
 
 ## Environment
 
