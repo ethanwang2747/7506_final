@@ -69,6 +69,12 @@ Note: an earlier run computed cue agreement without the relation direction and
 got 49.4%; that was a bug in the analysis script, fixed in
 `experiments/depth_cue_fb.py`.
 
+Visual-channel version (`results/tokenbudget/depth_image_fb.json`, canvas
+layout RGB|second, all conditions token-matched): canvas_gray 0.673 [0.594,
+0.747], canvas_depth 0.679 [0.608, 0.747], canvas_shuffle 0.649 [0.577,
+0.720]. Giving the depth map as an image does not help — the cue is consumable
+only through the text pathway.
+
 ## Table 2. Where position lives (oracle-box pooled probe, target on left half)
 
 | condition | SmolVLM2 (connector) | Qwen2-VL (merger) |

@@ -339,7 +339,9 @@ models. An input-repair test confirms the boundary: a monocular depth model
 so an informative cue exists. Prepending its values changes nothing (0.649,
 swap and placebo identical), while stating the order in words raises
 preference to 0.738 [0.674, 0.798], near the cue's own accuracy---the model
-follows the stated order, not the numbers, as on left/right. Qwen's
+follows the stated order, not the numbers, as on left/right. Nor does giving
+the depth map as a second image help (0.679 against a gray-canvas control of
+0.673): SmolVLM2 can consume the cue only through the text pathway. Qwen's
 advantage is 0.244, twice its left/right advantage, and token budget does not
 explain it: reducing Qwen from 165 to 81 tokens costs 0.024 on front/back but
 0.069 on left/right. The left/right boundary is an interface boundary; the
