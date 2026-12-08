@@ -10,7 +10,7 @@
 
 \begin{document}
 
-\title{Where Position Enters: What Spatial Yes/No Scores Measure in Two Small VLMs}
+\title{Where Position Enters: What Spatial Yes/No Scores Measure in Small VLMs}
 
 \author{\IEEEauthorblockN{Yucheng Wang, Lihe Wang}
 \IEEEauthorblockA{Department of Data and Systems Engineering\\
@@ -83,7 +83,8 @@ of this class, the lever is data, not the interface and not the prompt.
 
 We do not claim that architecture causes the difference. We claim that the form
 in which position enters predicts what a probe can tell you and which
-intervention can work, and we demonstrate the prediction on one pair of models.
+intervention can work, and we demonstrate the prediction on one pair of models
+and replicate the signature across three families.
 
 \section{Controlled Data and Four Controls}
 
@@ -295,10 +296,10 @@ content. Supervision on same-image pairs gives 0.721.
 
 The ordering is the result. A model that can follow a stated relation but
 cannot compare two stated positions lacks the operation, not the format.
-Vision-side modules fail for the same reason from the other direction: a
-positional residual adapter improves the natural score but raises its
-correlation with the single-box rule from 0.127 to 0.295 and does not improve
-same-image pairs (Appendix~\ref{app:patches}).
+Vision-side modules fail for the same reason from the other direction: they
+improve the natural score while raising its correlation with the single-box
+rule (0.127 at base, up to 0.404), and none reaches the same-image level of
+plain SFT (Appendix~\ref{app:patches}).
 
 \begin{figure*}[t]
 \centering
@@ -344,7 +345,7 @@ strongest proxy, target area, reaches AUC 0.543, and a rule
 combining vertical position, area and bottom edge reaches 0.692---below both
 models. A monocular depth model (Depth Anything V2) recovers the annotated
 order on 82.1\% of the pairs, so an informative cue exists. Prepending its
-values changes nothing (0.649, swap and placebo identical), while stating the
+values changes nothing (0.649; swap 0.637, placebo 0.649), while stating the
 order in words raises preference to 0.738 [0.674, 0.798], near the cue's
 accuracy---the model follows stated order, not numbers, as on left/right, and
 the depth map as a second image does not help either (0.679 vs gray-canvas
@@ -437,7 +438,9 @@ addresses this but does not eliminate it.
 Fig.~\ref{fig:recovery} comes from an earlier evaluation on the same machine
 and environment. The pair preferences for both models were re-measured.
 \item Front/back has 168 pairs and GQA's annotation is sometimes a loose
-foreground label rather than strict depth order.
+foreground label rather than strict depth order; its SFT train and test sets
+share the six relation groups, so the wording-prior result is specific to
+that design.
 \item The substrate is single-image yes/no; the four-layer claims are
 demonstrated there, and the transfer to multi-frame or action-conditioned
 tasks is conjecture, not measurement.
