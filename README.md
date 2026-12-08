@@ -1,6 +1,6 @@
-# Where Position Enters: What Spatial Yes/No Scores Measure in Two Small VLMs
+# Where Position Enters: What Spatial Yes/No Scores Measure in Small VLMs
 
-Auditing spatial yes/no benchmarks, locating where position enters two small VLMs, and testing what recovers genuine comparison.
+Auditing spatial yes/no benchmarks, locating where position enters small VLMs, and testing what recovers genuine comparison.
 
 DASE7506 Advanced Machine Learning Methods final project, The University of Hong Kong (Yucheng Wang, Lihe Wang).
 
