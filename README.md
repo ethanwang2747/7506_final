@@ -12,7 +12,7 @@ This repository contains the full project history. The earlier phase (before 202
 
 - Progress and plan: [`docs/plan_v2.md`](docs/plan_v2.md)
 - Final paper PDF: [`7506_final_report.pdf`](7506_final_report.pdf) (submission copy)
-- Compiled paper: [`report/latex/main.pdf`](report/latex/main.pdf) (IEEE conference format, 8 pages, source in `report/latex/`)
+- Compiled paper: [`report/latex/main.pdf`](report/latex/main.pdf) (IEEE conference format, 7 pages, source in `report/latex/`)
 - Report: [`report/report_v9_draft.md`](report/report_v9_draft.md)
 - Combined result tables: [`results/summary.md`](results/summary.md); v9 tables and figure captions: [`results/tokenbudget/RESULTS_FOR_PAPER.md`](results/tokenbudget/RESULTS_FOR_PAPER.md)
 - Experiment dashboard: [`results/dashboard.md`](results/dashboard.md)
