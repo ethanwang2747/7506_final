@@ -194,7 +194,7 @@ gray, 0.515 cropped), while its decoder layers carry position explicitly
 
 \begin{figure*}[t]
 \centering
-\includegraphics[width=0.9\textwidth]{fig2.png}
+\includegraphics[width=0.85\textwidth]{fig2.png}
 \caption{A linear probe on oracle-box pooled visual tokens predicts whether the
 object lies in the left half, for five models in three families. Replacing the
 image with uniform gray raises the probe in the additive-PE models
@@ -302,7 +302,7 @@ same-image pairs (Appendix~\ref{app:patches}).
 
 \begin{figure*}[t]
 \centering
-\includegraphics[width=0.72\textwidth]{fig5.png}
+\includegraphics[width=0.62\textwidth]{fig5.png}
 \caption{Natural-question accuracy under four interventions on the same 480
 examples, with the base model and Qwen2-VL as reference points. Verbalising
 coordinates or column indices does not help; stating the relation explicitly
@@ -326,7 +326,7 @@ compare produces a small separation, not a confident wrong answer.
 
 \begin{figure*}[t]
 \centering
-\includegraphics[width=0.8\textwidth]{fig6.png}
+\includegraphics[width=0.72\textwidth]{fig6.png}
 \caption{Four cases chosen by rule (legible boxes, distinct groups, one source
 and one target role, one easy success and one shared failure). For each case
 the same image is asked the original and the flipped question. A small
@@ -438,6 +438,9 @@ Fig.~\ref{fig:recovery} comes from an earlier evaluation on the same machine
 and environment. The pair preferences for both models were re-measured.
 \item Front/back has 168 pairs and GQA's annotation is sometimes a loose
 foreground label rather than strict depth order.
+\item The substrate is single-image yes/no; the four-layer claims are
+demonstrated there, and the transfer to multi-frame or action-conditioned
+tasks is conjecture, not measurement.
 \end{itemize}
 
 \section{Conclusion}
@@ -450,6 +453,16 @@ they spend but where position enters: as an additive index that a probe reads
 easily and the decoder cannot use, or as a rotation the decoder can compute
 with. The repair follows the diagnosis: not a position module, not a coordinate
 prompt, but supervision on same-image pairs.
+
+Two extensions follow directly. The audit transfers to multi-frame input: a
+same-clip question pair, frame shuffling (the temporal analog of patch
+shuffling), and a black-video control test whether a video score measures
+temporal reasoning or static priors; our pilot suggests the latter is
+nontrivial, as a black video reaches 0.377 on TempCompass-style questions
+(Appendix~\ref{app:external}). For VLA-style systems, the four-layer reading
+applies before the action head is trained: an additive-PE backbone that loses
+the reference at the decision token will predictably fail on two-object
+relational tasks, and a blank-image probe is a cheap pre-training screen.
 
 \appendices
 
