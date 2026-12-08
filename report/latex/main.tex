@@ -150,7 +150,7 @@ a different model, is what removes it.
 
 \begin{figure*}[t]
 \centering
-\includegraphics[width=0.9\textwidth]{fig1.png}
+\includegraphics[width=\textwidth]{fig1.png}
 \caption{(A) On the natural question a rule that reads only the target box's
 absolute $x$ reaches AUC 0.871, above the best fine-tuned adapter (0.799) and
 far above base. (B) On same-image question pairs, where absolute position
@@ -191,11 +191,34 @@ CLIP tower and learned absolute position embeddings---shows the additive
 signature as well (0.960 original, 0.992 gray, 0.449 cropped), and
 Qwen2.5-VL-3B shows the same collapse at the merger (0.866 original, 0.488
 gray, 0.515 cropped), while its decoder layers carry position explicitly
-(0.96+ on gray), as M-RoPE provides.
+(0.96+ on gray), as M-RoPE provides. Table~\ref{tab:families} summarises the
+arbitration across all five checkpoints.
+
+\begin{table*}[t]
+\centering
+\caption{Visual-token probe AUC (target on the left half), five models in
+three families. Gray raises the probe in additive-PE models and collapses it
+in M-RoPE models; crop re-encoding removes the grid and puts all at chance.}
+\label{tab:families}
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}llccccc@{}}
+\toprule
+Model & Interface & original & gray & shuffled & target gray & crop \\
+\midrule
+SmolVLM2-2.2B & SigLIP + additive PE & 0.949 & \textbf{0.994} & 0.983 & 0.976 & 0.519 \\
+SmolVLM2-500M & SigLIP + additive PE & 0.952 & \textbf{0.990} & 0.941 & 0.971 & 0.499 \\
+LLaVA-1.5-7B & CLIP + learned absolute PE & 0.960 & \textbf{0.992} & 0.965 & 0.947 & 0.449 \\
+\midrule
+Qwen2-VL-2B & merger + M-RoPE & 0.998 & \textbf{0.487} & 0.991 & 0.996 & 0.541 \\
+Qwen2.5-VL-3B & merger + M-RoPE & 0.866 & \textbf{0.488} & 0.819 & 0.832 & 0.515 \\
+\bottomrule
+\end{tabular}
+\end{table*}
 
 \begin{figure*}[t]
 \centering
-\includegraphics[width=0.85\textwidth]{fig2.png}
+\includegraphics[width=0.95\textwidth]{fig2.png}
 \caption{A linear probe on oracle-box pooled visual tokens predicts whether the
 object lies in the left half, for five models in three families. Replacing the
 image with uniform gray raises the probe in the additive-PE models
@@ -303,7 +326,7 @@ plain SFT (Appendix~\ref{app:patches}).
 
 \begin{figure*}[t]
 \centering
-\includegraphics[width=0.62\textwidth]{fig5.png}
+\includegraphics[width=0.72\textwidth]{fig5.png}
 \caption{Natural-question accuracy under four interventions on the same 480
 examples, with the base model and Qwen2-VL as reference points. Verbalising
 coordinates or column indices does not help; stating the relation explicitly
@@ -327,7 +350,7 @@ compare produces a small separation, not a confident wrong answer.
 
 \begin{figure*}[t]
 \centering
-\includegraphics[width=0.72\textwidth]{fig6.png}
+\includegraphics[width=0.85\textwidth]{fig6.png}
 \caption{Four cases chosen by rule (legible boxes, distinct groups, one source
 and one target role, one easy success and one shared failure). For each case
 the same image is asked the original and the flipped question. A small
@@ -354,11 +377,39 @@ front/back pairs raises preference to 0.940 [0.899, 0.976], but the blank
 control shows most of the gain is a wording prior (blank 0.774 vs 0.560);
 the vision-dependent gain is only $+0.08$. The data lever that
 repaired left/right largely learns a shortcut here,
-consistent with the variable being absent rather than unused. Qwen's
+consistent with the variable being absent rather than unused.
+Table~\ref{tab:fb} summarises the front/back interventions. Qwen's
 advantage is 0.244, twice its left/right advantage, and token budget does not
 explain it: reducing Qwen from 165 to 81 tokens costs 0.024 on front/back but
 0.069 on left/right. The left/right boundary is an interface boundary; the
 front/back boundary is not.
+
+\begin{table}[t]
+\centering
+\caption{Front/back pair preference (168 pairs) under interventions on
+SmolVLM2. The depth cue comes from Depth Anything V2 (agreement with the
+annotation 82.1\%). Only a stated order helps; the SFT gain is mostly a
+wording prior (blank control).}
+\label{tab:fb}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llcc@{}}
+\toprule
+Condition & & pair pref & blank \\
+\midrule
+base & & 0.649 [0.576, 0.718] & 0.560 \\
++ depth values (text) & & 0.649 [0.583, 0.714] & -- \\
++ depth values, swapped & & 0.637 [0.572, 0.699] & -- \\
++ depth values, random & & 0.649 [0.578, 0.720] & -- \\
++ depth order (text) & & 0.738 [0.674, 0.798] & -- \\
++ depth map (image) & & 0.679 [0.608, 0.747] & -- \\
++ gray canvas (control) & & 0.673 [0.594, 0.747] & -- \\
++ shuffled depth map & & 0.649 [0.577, 0.720] & -- \\
+\midrule
+same-image SFT & & \textbf{0.940} [0.899, 0.976] & 0.774 \\
+\bottomrule
+\end{tabular}
+\end{table}
 
 \section{A Four-Layer Reading}
 
@@ -393,6 +444,15 @@ cleared both. On front/back both are limited by the first.
 The practical form of the rule is: before spending on an intervention, run the
 test that identifies the layer. In our case the tests cost two GPU-hours; the
 interventions they ruled out had already cost two weeks.
+
+A note on what a shortcut is. A wording prior is not intrinsically harmful:
+group-direction regularities (a fence is usually in front of trees) are real
+statistics of the world, and exploiting them helps in-distribution. It becomes
+harmful in two specific ways: it fails silently on counter-prior instances,
+and it makes the score uninterpretable by mixing prior knowledge with
+comparison. A benchmark that wants to measure comparison must therefore make
+the prior unreliable by construction---position matching does this for
+absolute position; counter-prior sampling would do it for wording.
 
 \section{Related Work}
 
@@ -466,6 +526,11 @@ nontrivial, as a black video reaches 0.377 on TempCompass-style questions
 applies before the action head is trained: an additive-PE backbone that loses
 the reference at the decision token will predictably fail on two-object
 relational tasks, and a blank-image probe is a cheap pre-training screen.
+
+\section*{Author Contributions}
+Y.W. conceived and designed the study, built the benchmark, implemented the
+pipeline, ran all experiments and analyses, and wrote the manuscript. L.W.
+contributed to data validation, figure preparation, and manuscript review.
 
 \appendices
 

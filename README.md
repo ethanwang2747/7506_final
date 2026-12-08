@@ -31,6 +31,39 @@ This repository contains the full project history. The earlier phase (before 202
 - Learnable region reader: [`results/region_reader_summary.md`](results/region_reader_summary.md) (token-mask supervision does not learn transferable localization)
 - Full experiment commands: [`experiments/README.md`](experiments/README.md)
 
+## Reproduce the paper
+
+One CUDA GPU (48 GB), Python 3.12. Setup:
+
+```bash
+python -m venv .venv && source .venv/bin/activate
+pip install torch==2.11.0 torchvision==0.26.0 transformers==5.18.0 \
+    accelerate==1.15.0 datasets==5.1.0 pyarrow==26.0.1 pandas==3.1.1 \
+    numpy==2.5.4 pillow==10.2.0 scikit-learn==1.9.1 matplotlib==3.11.2
+python prepare_fixed_subsets.py          # downloads GQA/TextVQA/CV-Bench via HF
+```
+
+Headline claims and the commands that produce them (results land in
+`results/`; expected values in `results/tokenbudget/RESULTS_FOR_PAPER.md`):
+
+| Claim (paper) | Command | Output |
+|---|---|---|
+| Single-box rule AUC 0.871 / acc 0.804 | `python experiments/single_box_rule.py` | `results/stats/` |
+| Base QP 0.619 [0.573, 0.662] | `python experiments/eval_qpairs.py --tag base` | `results/sft/` |
+| Arbiter: gray raises SmolVLM probe 0.949→0.994, collapses Qwen 0.998→0.487 | `python experiments/smol_arbiter.py`; `python experiments/qwen_arbiter.py` | `results/tokenbudget/` |
+| Probe selectivity (label permutation) | `python experiments/selectivity_smol_arbiter.py` | `results/tokenbudget/` |
+| Budget sweep (Qwen flat above ~120 tokens) | `python experiments/qwen_qp_blank.py --max-pixels {63504,100000,147456,317520}` | `results/tokenbudget/` |
+| Interventions (coords 0.540, columns 0.554, relation 0.740) | `python experiments/verbalize_probe.py` | `results/tokenbudget/` |
+| Same-image SFT 0.569→0.721 | `python experiments/sft_qp_pairwise.py --mode pairwise --blank-reg 1 --max-steps 2000` | `results/sft/` |
+| Family replication (SmolVLM2-500M, Qwen2.5-VL-3B, LLaVA-1.5-7B) | `SMOLVLM_MODEL=models/SmolVLM2-500M python experiments/smol_arbiter.py --out ...`; `python experiments/qwen_arbiter.py --model models/Qwen2.5-VL-3B-Instruct`; `python experiments/llava_arbiter.py` | `results/tokenbudget/` |
+| Front/back: proxy, depth cue, SFT 0.940 with blank 0.774 | `python experiments/frontback_proxy.py`; `python experiments/depth_cue_fb.py`; `python experiments/depth_image_fb.py`; `python experiments/build_fb_sft.py` then SFT + `eval_qpairs.py` | `results/stage3/`, `results/tokenbudget/`, `results/sft/` |
+
+Model weights: SmolVLM2-2.2B and Qwen2-VL-2B under `models/` (HF or ModelScope;
+set `SMOLVLM_MODEL` / pass `--model`). Extra models (SmolVLM2-500M,
+Qwen2.5-VL-3B, LLaVA-1.5-7B, Depth-Anything-V2-Small) download on first use.
+The paper figures rebuild from the result JSONs with
+`python experiments/make_paper_figures.py`.
+
 ## Key findings
 
 **Important:** an earlier QP evaluation assumed the original question always has
