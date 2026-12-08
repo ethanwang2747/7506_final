@@ -196,10 +196,11 @@ gray, 0.515 cropped), while its decoder layers carry position explicitly
 \centering
 \includegraphics[width=0.9\textwidth]{fig2.png}
 \caption{A linear probe on oracle-box pooled visual tokens predicts whether the
-object lies in the left half. Replacing the image with uniform gray leaves the
-SmolVLM2 connector probe at 0.994 but collapses the Qwen2-VL merger probe to
-0.487: the first carries an additive position code, the second carries position
-only relative to content. Crop re-encoding puts both at chance.}
+object lies in the left half, for five models in three families. Replacing the
+image with uniform gray raises the probe in the additive-PE models
+(SmolVLM2-2.2B/500M, LLaVA-1.5) and collapses it to chance in the M-RoPE
+models (Qwen2-VL, Qwen2.5-VL): the first carry an additive position code, the
+second carry position only relative to content.}
 \label{fig:arbiter}
 \end{figure*}
 

@@ -95,26 +95,38 @@ def fig1():
 def fig2():
     smol = j(ROOT / "results/diagnostics/probe_arbiter.json")["results"]
     qw = j(TB / "qwen_arbiter.json")["conditions"]
+    s500 = j(TB / "smol_arbiter_500m.json")["conditions"]
+    llava = j(TB / "llava_arbiter.json")["conditions"]
+    qw25 = j(TB / "qwen25_arbiter.json")["conditions"]
     conds = ["original", "gray", "shuffled", "target_gray"]
     labels = ["original", "uniform gray", "shuffled 16x16", "target box gray"]
-    sv = [smol[c]["S1"]["target_left"] for c in conds]
-    qv = [qw[c]["V"]["target_left"] for c in conds]
+    models = [
+        ("SmolVLM2-2.2B", [smol[c]["S1"]["target_left"] for c in conds], "#4C72B0"),
+        ("SmolVLM2-500M", [s500[c]["target_left"] for c in conds], "#8FAADC"),
+        ("LLaVA-1.5-7B", [llava[c]["target_left"] for c in conds], "#2E4E79"),
+        ("Qwen2-VL-2B", [qw[c]["V"]["target_left"] for c in conds], "#C44E52"),
+        ("Qwen2.5-VL-3B", [qw25[c]["V"]["target_left"] for c in conds], "#E5989B"),
+    ]
     x = np.arange(len(conds))
-    w = 0.36
-    fig, ax = plt.subplots(figsize=(6.2, 2.7))
-    ax.bar(x - w / 2, sv, w, color=C_SMOL, label="SmolVLM2 (connector)")
-    ax.bar(x + w / 2, qv, w, color=C_QWEN, label="Qwen2-VL (merger)")
-    box = dict(facecolor="white", edgecolor="none", pad=0.6)
-    for i, (a, b) in enumerate(zip(sv, qv)):
-        ax.text(i - w / 2, a + 0.018, f"{a:.2f}", ha="center", fontsize=7.5, bbox=box)
-        ax.text(i + w / 2, b + 0.018, f"{b:.2f}", ha="center", fontsize=7.5, bbox=box)
+    n = len(models)
+    w = 0.8 / n
+    fig, ax = plt.subplots(figsize=(7.2, 2.9))
+    for k, (name, vals, color) in enumerate(models):
+        off = (k - (n - 1) / 2) * w
+        ax.bar(x + off, vals, w, color=color, label=name)
+        for i, v in enumerate(vals):
+            box = dict(facecolor="white", edgecolor="none", pad=0.4)
+            ax.text(x[i] + off, v + 0.015, f"{v:.2f}", ha="center", fontsize=5.5,
+                    bbox=box)
     ax.axhline(0.5, color="k", lw=0.8, ls="--")
     ax.set_xticks(x)
     ax.set_xticklabels(labels)
-    ax.set_ylim(0.4, 1.08)
+    ax.set_ylim(0.4, 1.1)
     ax.set_ylabel("probe AUC: object on the left half")
-    ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.5, -0.14), ncol=2)
-    ax.set_title("Position survives a blank image in one model, not the other")
+    ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.5, -0.16),
+              ncol=3, columnspacing=1.2)
+    ax.set_title("Gray image raises the probe in additive-PE models,\n"
+                 "collapses it in M-RoPE models")
     fig.savefig(FIG / "paper_fig2_arbiter.png")
     plt.close(fig)
 
@@ -210,9 +222,13 @@ def fig5():
 
 
 if __name__ == "__main__":
-    fig1()
-    fig2()
-    fig3()
-    fig4()
-    fig5()
-    print("saved paper_fig1..5")
+    import sys
+    if len(sys.argv) > 1 and sys.argv[1] == "fig2":
+        fig2()
+    else:
+        fig1()
+        fig2()
+        fig3()
+        fig4()
+        fig5()
+        print("saved paper_fig1..5")
