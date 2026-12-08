@@ -184,10 +184,13 @@ and re-encoding it alone, which removes the grid entirely, puts both at chance
 
 The two models differ only in how position is attached, and that difference is
 large enough to invert the sign of a standard control. The signature
-replicates within families: SmolVLM2-500M shows the same inversion (0.952
-original, 0.990 gray, 0.499 cropped), and Qwen2.5-VL-3B shows the same
-collapse at the merger (0.866 original, 0.488 gray, 0.515 cropped), while its
-decoder layers carry position explicitly (0.96+ on gray), as M-RoPE provides.
+replicates across families: SmolVLM2-500M shows the same inversion (0.952
+original, 0.990 gray, 0.499 cropped), LLaVA-1.5-7B---a third family with a
+CLIP tower and learned absolute position embeddings---shows the additive
+signature as well (0.960 original, 0.992 gray, 0.449 cropped), and
+Qwen2.5-VL-3B shows the same collapse at the merger (0.866 original, 0.488
+gray, 0.515 cropped), while its decoder layers carry position explicitly
+(0.96+ on gray), as M-RoPE provides.
 
 \begin{figure*}[t]
 \centering
@@ -418,10 +421,10 @@ patching~\cite{meng2022rome,wang2023ioi,geiger2023das}.
 \section{Limitations}
 
 \begin{itemize}
-\item Two model families, two checkpoints each. The blank-image signature
-replicates within each family, but the mechanism is consistent with the
-configs rather than proven by them, and the four checkpoints cannot separate
-architecture from pretraining data.
+\item Three model families (two checkpoints each for SmolVLM and Qwen, one for
+LLaVA). The blank-image signature replicates within each family, but the
+mechanism is consistent with the configs rather than proven by them, and the
+checkpoints cannot separate architecture from pretraining data.
 \item The content ablation is not specific enough to serve as causal evidence;
 we report it as a consistency check.
 \item The core test set is 240 pairs in six groups and has been used for

@@ -1,0 +1,26 @@
+{
+ "n": 480,
+ "model": "models/llava-1.5-7b-hf",
+ "conditions": {
+  "original": {
+   "target_left": 0.9604312799499966,
+   "reference_left": 0.9341737424250317
+  },
+  "gray": {
+   "target_left": 0.9924473921800125,
+   "reference_left": 0.9787119515202028
+  },
+  "shuffled": {
+   "target_left": 0.9653795402458504,
+   "reference_left": 0.936691496935285
+  },
+  "target_gray": {
+   "target_left": 0.9469754844086395,
+   "reference_left": 0.9219669740063552
+  }
+ },
+ "crop_reencode": {
+  "abs_side_from_target_crop": 0.4494062087644975,
+  "abs_side_from_reference_crop": 0.4943307113958778
+ }
+}

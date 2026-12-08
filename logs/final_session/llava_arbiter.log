@@ -1,0 +1,19 @@
+Loading weights:   0%|          | 0/686 [00:00<?, ?it/s]Loading weights:   3%|▎         | 22/686 [00:00<00:03, 208.25it/s]Loading weights:   6%|▋         | 44/686 [00:00<00:03, 194.89it/s]Loading weights:  10%|▉         | 68/686 [00:00<00:02, 214.08it/s]Loading weights:  13%|█▎        | 91/686 [00:00<00:02, 216.81it/s]Loading weights:  16%|█▋        | 113/686 [00:00<00:02, 213.76it/s]Loading weights:  20%|██        | 139/686 [00:00<00:02, 221.83it/s]Loading weights:  24%|██▍       | 163/686 [00:00<00:02, 223.56it/s]Loading weights:  27%|██▋       | 186/686 [00:00<00:02, 219.18it/s]Loading weights:  31%|███       | 211/686 [00:00<00:02, 223.79it/s]Loading weights:  34%|███▍      | 234/686 [00:01<00:02, 224.35it/s]Loading weights:  37%|███▋      | 257/686 [00:01<00:02, 214.14it/s]Loading weights:  41%|████▏     | 283/686 [00:01<00:01, 225.82it/s]Loading weights:  89%|████████▊ | 608/686 [00:01<00:00, 1096.66it/s]Loading weights: 100%|██████████| 686/686 [00:01<00:00, 489.26it/s] 
+  40/480
+  80/480
+  120/480
+  160/480
+  200/480
+  240/480
+  280/480
+  320/480
+  360/480
+  400/480
+  440/480
+  480/480
+original {'target_left': 0.96, 'reference_left': 0.934}
+gray {'target_left': 0.992, 'reference_left': 0.979}
+shuffled {'target_left': 0.965, 'reference_left': 0.937}
+target_gray {'target_left': 0.947, 'reference_left': 0.922}
+crop {'abs_side_from_target_crop': 0.449, 'abs_side_from_reference_crop': 0.494}
+saved /home/abc/7506_final/results/tokenbudget/llava_arbiter.json

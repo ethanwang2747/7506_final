@@ -56,6 +56,12 @@ target_gray 0.832 / crop 0.515 — same collapse as Qwen2-VL (0.998/0.487).
 Decoder layers L8-L20 stay high on gray (0.96+), consistent with M-RoPE
 carrying explicit coordinates. Reported in Section IV-A.
 
+LLaVA-1.5-7B (`llava_arbiter.json`, CLIP tower + learned absolute PE, 24x24
+grid, projector output): original 0.960 / gray 0.992 / shuffled 0.965 /
+target_gray 0.947 / crop 0.449 — additive signature, third family. Note the
+CLIP processor resizes shortest side to 336 and center-crops, so box->cell
+mapping accounts for scale and crop offset (`llava_arbiter.py:geom`).
+
 ## Front/back depth cue (input repair attempt)
 
 `results/tokenbudget/depth_cue_fb.json`, SmolVLM2 on the paper's 168-pair

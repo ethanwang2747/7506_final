@@ -1,0 +1,21 @@
+Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:   4%|▎         | 30/824 [00:00<00:02, 264.81it/s]Loading weights:  20%|█▉        | 163/824 [00:00<00:00, 764.89it/s]Loading weights:  33%|███▎      | 275/824 [00:00<00:00, 906.29it/s]Loading weights:  45%|████▍     | 367/824 [00:00<00:00, 874.31it/s]Loading weights:  75%|███████▌  | 619/824 [00:00<00:00, 1428.67it/s]Loading weights: 100%|██████████| 824/824 [00:00<00:00, 1353.37it/s]
+/home/abc/venv/py312/lib/python3.12/site-packages/transformers/models/qwen2_vl/image_processing_qwen2_vl.py:129: FutureWarning: Passing `min_pixels` and `max_pixels` to a processor call is deprecated and will be removed in v5.23. Pass in `size={'longest_edge': xxx, 'shortest_edge': xxx} to override the target size.`
+  warnings.warn(
+  40/480
+  80/480
+  120/480
+  160/480
+  200/480
+  240/480
+  280/480
+  320/480
+  360/480
+  400/480
+  440/480
+  480/480
+original {'V': 0.866, 'L8': 0.993, 'L12': 0.992, 'L16': 0.994, 'L20': 0.993}
+gray {'V': 0.488, 'L8': 0.973, 'L12': 0.966, 'L16': 0.963, 'L20': 0.961}
+shuffled {'V': 0.819, 'L8': 0.99, 'L12': 0.991, 'L16': 0.992, 'L20': 0.994}
+target_gray {'V': 0.832, 'L8': 0.988, 'L12': 0.989, 'L16': 0.99, 'L20': 0.991}
+crop {'abs_side_from_target_crop': 0.515, 'abs_side_from_reference_crop': 0.545, 'relation_from_target_ref_crop': 0.457}
+saved /home/abc/7506_final/results/tokenbudget/qwen25_arbiter.json
