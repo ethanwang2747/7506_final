@@ -37,18 +37,37 @@ One CUDA GPU (48 GB), Python 3.12. Setup:
 
 ```bash
 python -m venv .venv && source .venv/bin/activate
-pip install torch==2.11.0 torchvision==0.26.0 transformers==5.18.0 \
-    accelerate==1.15.0 datasets==5.1.0 pyarrow==26.0.1 pandas==3.1.1 \
-    numpy==2.5.4 pillow==10.2.0 scikit-learn==1.9.1 matplotlib==3.11.2
-python prepare_fixed_subsets.py          # downloads GQA/TextVQA/CV-Bench via HF
+pip install -r requirements.txt
 ```
+
+The pair files used by the paper are committed under `data/derived/`
+(byte-identical to the paper's test set, sha256 `d8c7854c`), so the headline
+results reproduce without downloading raw datasets. Model weights (not tracked,
+too large for GitHub):
+
+```bash
+# Hugging Face, or ModelScope (faster in mainland China; same repos)
+huggingface-cli download HuggingFaceTB/SmolVLM2-2.2B-Instruct --local-dir models/SmolVLM2-2.2B-Instruct
+huggingface-cli download Qwen/Qwen2-VL-2B-Instruct --local-dir models/Qwen2-VL-2B-Instruct
+# optional, for the family-replication and front/back rows:
+# HuggingFaceTB/SmolVLM2-500M-Video-Instruct, Qwen/Qwen2.5-VL-3B-Instruct,
+# llava-hf/llava-1.5-7b-hf, depth-anything/Depth-Anything-V2-Small-hf
+```
+
+The front/back LoRA adapter is committed (`results/sft/adapter_fb_qp/`, 10 MB).
+The left/right SFT adapter is not; retrain it with
+`python experiments/sft_qp_pairwise.py --mode pairwise --blank-reg 1 --max-steps 2000`
+(~20 min on one 4090). GQA images are needed only for model runs: see
+"Data not tracked in Git" below for the raw download layout, or rebuild the
+derived files from scratch with `prepare_fixed_subsets.py`,
+`build_relation_pairs.py`, `build_qpairs.py`.
 
 Headline claims and the commands that produce them (results land in
 `results/`; expected values in `results/tokenbudget/RESULTS_FOR_PAPER.md`):
 
 | Claim (paper) | Command | Output |
 |---|---|---|
-| Single-box rule AUC 0.871 / acc 0.804 | `python experiments/single_box_rule.py` | `results/stats/` |
+| Single-box rule AUC 0.871 / acc 0.804 (no GPU) | `python experiments/single_box_rule.py` | `results/diagnostics/single_box_rule.json` |
 | Base QP 0.619 [0.573, 0.662] | `python experiments/eval_qpairs.py --tag base` | `results/sft/` |
 | Arbiter: gray raises SmolVLM probe 0.949→0.994, collapses Qwen 0.998→0.487 | `python experiments/smol_arbiter.py`; `python experiments/qwen_arbiter.py` | `results/tokenbudget/` |
 | Probe selectivity (label permutation) | `python experiments/selectivity_smol_arbiter.py` | `results/tokenbudget/` |
@@ -185,7 +204,9 @@ export SMOLVLM_MODEL=$PWD/models/SmolVLM2-2.2B-Instruct
 
 `experiments/common.py` reads `SMOLVLM_MODEL`; `models/` is ignored by Git.
 
-> `requirement.txt` is the course project brief, not a Python dependency file.
+> `requirements.txt` is the pinned Python dependency file (install with
+> `pip install -r requirements.txt`). The course project brief lives at
+> `docs/course_brief.txt`.
 
 ## Data not tracked in Git
 

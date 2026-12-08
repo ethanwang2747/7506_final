@@ -15,10 +15,10 @@ data/raw/
 data/fixed/images/
 models/
 
-# Generated at run time from data/fixed + data/raw
-data/derived/*
-!data/derived/manifest.json
-!data/derived/experiment_config.json
+# Generated at run time from data/fixed + data/raw; the pair files used by the
+# paper are committed so the headline results reproduce without raw downloads
+data/derived/*.parquet
+data/derived/*.pt
 
 # Cached readout features
 results/readout/*.pt
@@ -26,8 +26,10 @@ results/readout/*.pt
 # Diagnostic feature caches (regenerable)
 results/diagnostics/*.pt
 
-# LoRA adapters (regenerable from the logged commands)
+# LoRA adapters (regenerable from the logged commands; the front/back adapter
+# is committed because it is small and used by a headline result)
 results/sft/adapter*/
+!results/sft/adapter_fb_qp/
 results/stage3/*.pt
 !results/stage3/direction_L*.pt
 results/pta/*.pt
